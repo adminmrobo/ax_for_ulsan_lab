@@ -48,7 +48,8 @@
     "manufacturing_ch29",
     "manufacturing_ch30",
     "manufacturing_ch31",
-    "manufacturing_ch32"
+    "manufacturing_ch32",
+    "manufacturing_ch33"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -135,7 +136,8 @@
     "manufacturing_ch29",
     "manufacturing_ch30",
     "manufacturing_ch31",
-    "manufacturing_ch32"
+    "manufacturing_ch32",
+    "manufacturing_ch33"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2603,6 +2605,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch32"
+   ]
+  },
+  "lab:topic/manufacturing-ch33": {
+   "ko": "강의 시연 준비 ① — 강의 스크립트와 전달력",
+   "en": "Lecture scripts and delivery design",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:concept/lecture-script-structure": {
+   "ko": "강의 스크립트 구조",
+   "en": "lecture script structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:concept/script-length-and-speaking-rate": {
+   "ko": "말하기 속도와 분량",
+   "en": "script length and speaking rate",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:concept/questioning-and-wait-time": {
+   "ko": "발문과 대기 시간",
+   "en": "questioning and wait time",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:concept/facilitating-group-activities": {
+   "ko": "조별 활동 퍼실리테이션",
+   "en": "facilitating group activities",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:term/transition": {
+   "ko": "전환 문장",
+   "en": "transition",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:term/wait-time": {
+   "ko": "대기 시간",
+   "en": "wait time",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:work/rowe": {
+   "ko": "Wait time: Slowing down may be a way of speeding up",
+   "en": "Wait time: Slowing down may be a way of speeding up",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:method/manufacturing_ch33-fly": {
+   "ko": "네 부분 스크립트 → 글자 수 예산 → 확인 · 생각 · 연결 질문 → 다섯 걸음",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch33"
+   ]
+  },
+  "lab:method/manufacturing_ch33-robo": {
+   "ko": "즉흥으로 말하고 “질문 있으세요?”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch33"
    ]
   }
  }
