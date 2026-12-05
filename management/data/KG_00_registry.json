@@ -18,7 +18,8 @@
    "type": "Area",
    "pages": [
     "management_ch01",
-    "management_ch02"
+    "management_ch02",
+    "management_ch03"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -75,7 +76,8 @@
    "type": "Work",
    "pages": [
     "management_ch01",
-    "management_ch02"
+    "management_ch02",
+    "management_ch03"
    ]
   },
   "lab:work/p1": {
@@ -84,7 +86,8 @@
    "type": "Work",
    "pages": [
     "management_ch01",
-    "management_ch02"
+    "management_ch02",
+    "management_ch03"
    ]
   },
   "lab:method/management_ch01-fly": {
@@ -181,6 +184,86 @@
    "type": "Method",
    "pages": [
     "management_ch02"
+   ]
+  },
+  "lab:topic/management-ch03": {
+   "ko": "프롬프트 엔지니어링 기본",
+   "en": "Prompt basics for back office",
+   "type": "Topic",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:concept/role-context-format": {
+   "ko": "지시서 세 요소",
+   "en": "role context format",
+   "type": "Concept",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:concept/role-prompting": {
+   "ko": "역할 지정",
+   "en": "role prompting",
+   "type": "Concept",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:concept/output-format-specification": {
+   "ko": "출력 형식 지정",
+   "en": "output format specification",
+   "type": "Concept",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:concept/back-office-prompt-patterns": {
+   "ko": "업무 지시서 패턴",
+   "en": "back-office prompt patterns",
+   "type": "Concept",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:term/context": {
+   "ko": "맥락",
+   "en": "context",
+   "type": "Term",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:term/output-format": {
+   "ko": "출력 형식",
+   "en": "output format",
+   "type": "Term",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:term/prompt-template": {
+   "ko": "지시서 틀",
+   "en": "prompt template",
+   "type": "Term",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:method/management_ch03-fly": {
+   "ko": "역할 · 맥락 · 형식 · 제약 네 줄",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch03"
+   ]
+  },
+  "lab:method/management_ch03-robo": {
+   "ko": "“공지문 써 줘” 한 줄",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch03"
    ]
   }
  }
