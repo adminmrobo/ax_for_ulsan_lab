@@ -1,0 +1,4 @@
+﻿세트,Tenure_Years,Commute_Km,Overtime_Hours,Training_Hours,Salary_Grade,Job_Satisfaction,Last_Eval_Grade,Dept_Transfers,Night_Shift_Ratio,Project_Count,기대 판정
+세트1(안정),12.0,8,16,32,3,4.4,4,0,0.1,5,낮음
+세트2(주의),5.0,26,31,18,3,3.0,3,1,0.25,4,보통
+세트3(위험),2.5,42,48,10,4,1.8,2,2,0.45,2,높음

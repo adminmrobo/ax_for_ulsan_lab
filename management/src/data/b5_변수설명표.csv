@@ -1,0 +1,12 @@
+﻿컬럼명,뜻(일상어),형식,값 범위
+Tenure_Years,근속연수(년),숫자,1~25
+Commute_Km,통근거리(km),숫자,3~60
+Overtime_Hours,월 초과근무시간,숫자,2~62
+Training_Hours,연간 교육시간,숫자,4~50
+Salary_Grade,급여등급,1~5,1~5
+Job_Satisfaction,직무만족도,1~5 점수,1.0~5.0
+Last_Eval_Grade,최근 평가등급,1~5,1~5
+Dept_Transfers,부서이동 횟수,숫자,0~3
+Night_Shift_Ratio,야간근무 비율,0~1,0~0.7
+Project_Count,담당 프로젝트 수,숫자,1~7
+Target,재직0 / 이직1,0 또는 1,"0=108명, 1=12명"

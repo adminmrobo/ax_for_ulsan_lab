@@ -1,0 +1,4 @@
+﻿앱,근거 데이터,핵심 판독 논리,잡는 이슈,제작 모듈
+①채용 규모 예측기,workforce_retire_hiring.csv (48행),추세 확인→총 감소 산출→채용 규모 계산,채용(미래),B3
+②경비 이상 감시기,expense_anomaly_monthly.csv (36행),3시그마→드리프트·스파이크→계절성 구분,경비(원인),B4
+③이직 리스크 판정기,"attrition_risk_small.csv (120행, 90:10)",판정 규칙→혼동행렬→Recall,이직(결과),B5

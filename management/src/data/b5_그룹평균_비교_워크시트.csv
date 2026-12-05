@@ -1,0 +1,11 @@
+﻿변수,재직(0) 평균(빈칸),이직(1) 평균(빈칸),차이(빈칸),신호 후보 O/X
+Tenure_Years,,,,
+Commute_Km,,,,
+Overtime_Hours,,,,
+Training_Hours,,,,
+Salary_Grade,,,,
+Job_Satisfaction,,,,
+Last_Eval_Grade,,,,
+Dept_Transfers,,,,
+Night_Shift_Ratio,,,,
+Project_Count,,,,
