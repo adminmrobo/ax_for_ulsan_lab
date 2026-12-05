@@ -32,7 +32,8 @@
     "management_ch13",
     "management_ch14",
     "management_ch15",
-    "management_ch16"
+    "management_ch16",
+    "management_ch17"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -103,7 +104,8 @@
     "management_ch13",
     "management_ch14",
     "management_ch15",
-    "management_ch16"
+    "management_ch16",
+    "management_ch17"
    ]
   },
   "lab:work/p1": {
@@ -1299,6 +1301,78 @@
    "type": "Method",
    "pages": [
     "management_ch16"
+   ]
+  },
+  "lab:topic/management-ch17": {
+   "ko": "업무 데이터 이해 ② — 스프레드시트 함수와 피벗",
+   "en": "Spreadsheet functions and pivot tables",
+   "type": "Topic",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:concept/question-to-function": {
+   "ko": "함수 고르기",
+   "en": "question to function",
+   "type": "Concept",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:concept/how-sumifs-works": {
+   "ko": "SUMIFS 원리",
+   "en": "how SUMIFS works",
+   "type": "Concept",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:concept/pivot-table": {
+   "ko": "피벗 테이블",
+   "en": "pivot table",
+   "type": "Concept",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:concept/ai-assisted-formulas": {
+   "ko": "AI 수식 도우미",
+   "en": "AI-assisted formulas",
+   "type": "Concept",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:term/sumifs": {
+   "ko": "SUMIFS",
+   "en": "sumifs",
+   "type": "Term",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:term/pivot-table": {
+   "ko": "피벗 테이블",
+   "en": "pivot table",
+   "type": "Term",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:method/management_ch17-fly": {
+   "ko": "깔끔한 표 + 피벗 + 총합계 검산",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch17"
+   ]
+  },
+  "lab:method/management_ch17-robo": {
+   "ko": "셀마다 수식 72개",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch17"
    ]
   }
  }
