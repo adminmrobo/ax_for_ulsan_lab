@@ -21,7 +21,8 @@
     "management_ch02",
     "management_ch03",
     "management_ch04",
-    "management_ch05"
+    "management_ch05",
+    "management_ch06"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -81,7 +82,8 @@
     "management_ch02",
     "management_ch03",
     "management_ch04",
-    "management_ch05"
+    "management_ch05",
+    "management_ch06"
    ]
   },
   "lab:work/p1": {
@@ -412,6 +414,94 @@
    "type": "Method",
    "pages": [
     "management_ch05"
+   ]
+  },
+  "lab:topic/management-ch06": {
+   "ko": "성인학습자(재직자) 교육 특성 이해",
+   "en": "Andragogy for working adults",
+   "type": "Topic",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:concept/andragogy-vs-pedagogy": {
+   "ko": "안드라고지",
+   "en": "andragogy vs pedagogy",
+   "type": "Concept",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:concept/six-principles-in-practice": {
+   "ko": "노울즈 6원리",
+   "en": "six principles in practice",
+   "type": "Concept",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:concept/learner-analysis": {
+   "ko": "학습자 분석",
+   "en": "learner analysis",
+   "type": "Concept",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:concept/arcs-motivation-design": {
+   "ko": "ARCS 모형",
+   "en": "ARCS motivation design",
+   "type": "Concept",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:term/andragogy": {
+   "ko": "안드라고지",
+   "en": "andragogy",
+   "type": "Term",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:term/arcs-model": {
+   "ko": "ARCS",
+   "en": "arcs model",
+   "type": "Term",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:work/knowles": {
+   "ko": "The Adult Learner (성인 학습자)",
+   "en": "The Adult Learner (성인 학습자)",
+   "type": "Work",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:work/keller": {
+   "ko": "Development and Use of the ARCS Model of Instructional Design",
+   "en": "Development and Use of the ARCS Model of Instructional Design",
+   "type": "Work",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:method/management_ch06-fly": {
+   "ko": "업무 문제로 시작(ARCS)",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch06"
+   ]
+  },
+  "lab:method/management_ch06-robo": {
+   "ko": "교재 1장부터 순서대로",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch06"
    ]
   }
  }
