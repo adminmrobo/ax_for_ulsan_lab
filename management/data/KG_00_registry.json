@@ -55,7 +55,8 @@
     "management_ch36",
     "management_ch37",
     "management_ch38",
-    "management_ch39"
+    "management_ch39",
+    "management_ch40"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -149,7 +150,8 @@
     "management_ch36",
     "management_ch37",
     "management_ch38",
-    "management_ch39"
+    "management_ch39",
+    "management_ch40"
    ]
   },
   "lab:work/p1": {
@@ -3077,6 +3079,78 @@
    "type": "Method",
    "pages": [
     "management_ch39"
+   ]
+  },
+  "lab:topic/management-ch40": {
+   "ko": "수료식 · 예비일 — 40일을 돌아보고 강사로 첫걸음",
+   "en": "Graduation and buffer day",
+   "type": "Topic",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:concept/course-retrospective": {
+   "ko": "과정 회고",
+   "en": "course retrospective",
+   "type": "Concept",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:concept/completion-check": {
+   "ko": "수료 요건",
+   "en": "completion check",
+   "type": "Concept",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:concept/using-the-buffer-day": {
+   "ko": "예비일 활용",
+   "en": "using the buffer day",
+   "type": "Concept",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:concept/closing-reflection": {
+   "ko": "수료 소감",
+   "en": "closing reflection",
+   "type": "Concept",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:term/buffer-day": {
+   "ko": "예비일",
+   "en": "buffer day",
+   "type": "Term",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:term/reflection": {
+   "ko": "수료 소감",
+   "en": "reflection",
+   "type": "Term",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:method/management_ch40-fly": {
+   "ko": "40일 지도 + 수료 조건 확인 + 예비일 + 날짜 있는 다음 약속",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch40"
+   ]
+  },
+  "lab:method/management_ch40-robo": {
+   "ko": "“끝! AI는 잊고 푹 쉬기”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch40"
    ]
   }
  }
