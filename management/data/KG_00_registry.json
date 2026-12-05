@@ -26,7 +26,8 @@
     "management_ch07",
     "management_ch08",
     "management_ch09",
-    "management_ch10"
+    "management_ch10",
+    "management_ch11"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -91,7 +92,8 @@
     "management_ch07",
     "management_ch08",
     "management_ch09",
-    "management_ch10"
+    "management_ch10",
+    "management_ch11"
    ]
   },
   "lab:work/p1": {
@@ -822,6 +824,86 @@
    "type": "Method",
    "pages": [
     "management_ch10"
+   ]
+  },
+  "lab:topic/management-ch11": {
+   "ko": "문서 자동화 실무 ① — 템플릿과 변수",
+   "en": "Template-based document generation",
+   "type": "Topic",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:concept/finding-variables": {
+   "ko": "변수화",
+   "en": "finding variables",
+   "type": "Concept",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:concept/data-table-design": {
+   "ko": "데이터 표 설계",
+   "en": "data table design",
+   "type": "Concept",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:concept/conditional-blocks": {
+   "ko": "조건 분기",
+   "en": "conditional blocks",
+   "type": "Concept",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:concept/spot-checking-output": {
+   "ko": "표본 검사",
+   "en": "spot-checking output",
+   "type": "Concept",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:term/template": {
+   "ko": "템플릿",
+   "en": "template",
+   "type": "Term",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:term/conditional-block": {
+   "ko": "조건부 문단",
+   "en": "conditional block",
+   "type": "Term",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:term/spot-check": {
+   "ko": "표본 검사",
+   "en": "spot check",
+   "type": "Term",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:method/management_ch11-fly": {
+   "ko": "템플릿 + 변수 표 + 표본 검사",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch11"
+   ]
+  },
+  "lab:method/management_ch11-robo": {
+   "ko": "AI에게 120번 각각 작성",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch11"
    ]
   }
  }
