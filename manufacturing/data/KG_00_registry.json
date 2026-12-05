@@ -32,7 +32,8 @@
     "manufacturing_ch13",
     "manufacturing_ch14",
     "manufacturing_ch15",
-    "manufacturing_ch16"
+    "manufacturing_ch16",
+    "manufacturing_ch17"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -103,7 +104,8 @@
     "manufacturing_ch13",
     "manufacturing_ch14",
     "manufacturing_ch15",
-    "manufacturing_ch16"
+    "manufacturing_ch16",
+    "manufacturing_ch17"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1320,6 +1322,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch16"
+   ]
+  },
+  "lab:topic/manufacturing-ch17": {
+   "ko": "데이터 시각화 ① — 말로 지시해 그림 만들기",
+   "en": "Charts from natural-language instructions",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:concept/choosing-a-chart-type": {
+   "ko": "차트 선택",
+   "en": "choosing a chart type",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:concept/natural-language-chart-prompting": {
+   "ko": "자연어 시각화 지시",
+   "en": "natural-language chart prompting",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:concept/truncated-axis": {
+   "ko": "축 자르기와 왜곡",
+   "en": "truncated axis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:concept/chart-verification": {
+   "ko": "시각화 검토",
+   "en": "chart verification",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:term/assertion-title": {
+   "ko": "결론형 제목",
+   "en": "assertion title",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:term/truncated-axis": {
+   "ko": "축 자르기",
+   "en": "truncated axis",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:work/tufte": {
+   "ko": "The Visual Display of Quantitative Information",
+   "en": "The Visual Display of Quantitative Information",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:method/manufacturing_ch17-fly": {
+   "ko": "목적 → 다섯 요소 지시문 → 축 0부터 → 숫자 대조",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch17"
+   ]
+  },
+  "lab:method/manufacturing_ch17-robo": {
+   "ko": "“예쁘게 그려 줘” + 3D 원그래프",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch17"
    ]
   }
  }
