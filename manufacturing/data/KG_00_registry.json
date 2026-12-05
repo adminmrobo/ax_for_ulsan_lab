@@ -24,7 +24,8 @@
     "manufacturing_ch05",
     "manufacturing_ch06",
     "manufacturing_ch07",
-    "manufacturing_ch08"
+    "manufacturing_ch08",
+    "manufacturing_ch09"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -87,7 +88,8 @@
     "manufacturing_ch05",
     "manufacturing_ch06",
     "manufacturing_ch07",
-    "manufacturing_ch08"
+    "manufacturing_ch08",
+    "manufacturing_ch09"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -664,6 +666,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch08"
+   ]
+  },
+  "lab:topic/manufacturing-ch09": {
+   "ko": "협업 · 자동화 도구 셋업 — 기록 · 대화 · 연결",
+   "en": "Setting up collaboration and automation tools",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:concept/tool-roles": {
+   "ko": "도구 역할 분담",
+   "en": "tool roles",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:concept/workspace-structure": {
+   "ko": "협업 공간 설계",
+   "en": "workspace structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:concept/alert-design": {
+   "ko": "알림 설계",
+   "en": "alert design",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:concept/first-no-code-workflow": {
+   "ko": "노코드 자동화",
+   "en": "first no-code workflow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:term/alert-fatigue": {
+   "ko": "알림 피로",
+   "en": "alert fatigue",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:term/no-code": {
+   "ko": "노코드 자동화",
+   "en": "no code",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:method/manufacturing_ch09-fly": {
+   "ko": "기록 · 대화 · 연결 + 다섯 구역 + 이상만 알림 + 조건 블록",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch09"
+   ]
+  },
+  "lab:method/manufacturing_ch09-robo": {
+   "ko": "모든 걸 대화방 하나에",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch09"
    ]
   }
  }
