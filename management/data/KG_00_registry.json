@@ -34,7 +34,8 @@
     "management_ch15",
     "management_ch16",
     "management_ch17",
-    "management_ch18"
+    "management_ch18",
+    "management_ch19"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -107,7 +108,8 @@
     "management_ch15",
     "management_ch16",
     "management_ch17",
-    "management_ch18"
+    "management_ch18",
+    "management_ch19"
    ]
   },
   "lab:work/p1": {
@@ -1455,6 +1457,86 @@
    "type": "Method",
    "pages": [
     "management_ch18"
+   ]
+  },
+  "lab:topic/management-ch19": {
+   "ko": "데이터 분석 실습 ② — HR · 인사 지표",
+   "en": "HR metrics and people data",
+   "type": "Topic",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:concept/turnover-rate": {
+   "ko": "지표 정의",
+   "en": "turnover rate",
+   "type": "Concept",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:concept/choosing-hr-metrics": {
+   "ko": "인사 지표",
+   "en": "choosing HR metrics",
+   "type": "Concept",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:concept/small-group-caution": {
+   "ko": "작은 집단",
+   "en": "small-group caution",
+   "type": "Concept",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:concept/coding-open-comments": {
+   "ko": "의견 주제 분류",
+   "en": "coding open comments",
+   "type": "Concept",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:term/turnover-rate": {
+   "ko": "이직률",
+   "en": "turnover rate",
+   "type": "Term",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:term/minimum-cell-size": {
+   "ko": "최소 공개 단위",
+   "en": "minimum cell size",
+   "type": "Term",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:term/de-identification": {
+   "ko": "비식별화",
+   "en": "de identification",
+   "type": "Term",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:method/management_ch19-fly": {
+   "ko": "정의 + 건수 + 기간 묶기 + 최소 단위",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch19"
+   ]
+  },
+  "lab:method/management_ch19-robo": {
+   "ko": "비율 높은 순 부서 순위표",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch19"
    ]
   }
  }
