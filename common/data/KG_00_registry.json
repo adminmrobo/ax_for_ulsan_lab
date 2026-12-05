@@ -26,7 +26,8 @@
     "common_ch07",
     "common_ch08",
     "common_ch09",
-    "common_ch10"
+    "common_ch10",
+    "common_ch11"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -432,7 +433,8 @@
    "pages": [
     "common_ch04",
     "common_ch09",
-    "common_ch10"
+    "common_ch10",
+    "common_ch11"
    ]
   },
   "lab:method/common_ch04-fly": {
@@ -1035,6 +1037,102 @@
    "type": "Method",
    "pages": [
     "common_ch10"
+   ]
+  },
+  "lab:topic/common-ch11": {
+   "ko": "프리젠테이션 자동화와 AI",
+   "en": "AI-assisted presentations",
+   "type": "Topic",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:concept/presentation-storyline": {
+   "ko": "발표 구조 설계",
+   "en": "presentation storyline",
+   "type": "Concept",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:concept/outline-driven-generation": {
+   "ko": "개요 기반 슬라이드 생성",
+   "en": "outline-driven generation",
+   "type": "Concept",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:concept/turning-text-into-blocks": {
+   "ko": "슬라이드 블록 변환",
+   "en": "turning text into blocks",
+   "type": "Concept",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:concept/branding-and-contrast": {
+   "ko": "브랜드 적용과 가독성",
+   "en": "branding and contrast",
+   "type": "Concept",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:concept/sharing-and-delivery": {
+   "ko": "협업과 배포",
+   "en": "sharing and delivery",
+   "type": "Concept",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:term/outline": {
+   "ko": "개요",
+   "en": "outline",
+   "type": "Term",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:term/callout": {
+   "ko": "강조 상자",
+   "en": "callout",
+   "type": "Term",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:term/contrast-ratio": {
+   "ko": "명암비",
+   "en": "contrast ratio",
+   "type": "Term",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:work/wcag": {
+   "ko": "Web Content Accessibility Guidelines (WCAG) 2.2 — 1.4.3 Contrast (Minimum)",
+   "en": "Web Content Accessibility Guidelines (WCAG) 2.2 — 1.4.3 Contrast (Minimum)",
+   "type": "Work",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:method/common_ch11-fly": {
+   "ko": "개요 다섯 줄 + 숫자 먼저",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch11"
+   ]
+  },
+  "lab:method/common_ch11-robo": {
+   "ko": "주제 한 줄로 바로 생성",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch11"
    ]
   }
  }
