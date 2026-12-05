@@ -1,7 +1,7 @@
 # 챕터 3 · 프롬프트 엔지니어링 기초 — 사전교육 3차 교안(MODULE 01-03, ChatGPT 대학생 공식 가이드 기반)
 PAGE = dict(
 num='03', slug='prompt_basic', short='프롬프트 기초', scene='slot',
-title='프롬프트 엔지니어링 기초', title_en='Prompt engineering basics', subtitle='AI에게 주는 작업 지시서를 네 칸 양식으로',
+title='프롬프트 엔지니어링 기초', title_en='Prompt engineering basics', subtitle='AI에게 주는 작업 지시서를 네 구역 양식으로',
 kicker='챕터 3 · 기초 이론 · 이론',
 question='“‘인공지능에 대해 알려 줘’와 ‘신입 사원이 이해하게 핵심 3가지와 업무 사례로 설명해 줘’ — 무엇이 결과를 바꿀까?”',
 desc='공통과정 챕터 3 해설 — 프롬프트는 작업 지시서, 좋은 프롬프트의 5가지 원칙, #CONTEXT · #GOAL · #INFORMATION · #OUTPUT 구조, 예시와 형식 지정, 단계별 접근과 후속 질문, 작성 시 주의사항 4가지.',
