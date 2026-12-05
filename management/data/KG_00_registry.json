@@ -19,7 +19,8 @@
    "pages": [
     "management_ch01",
     "management_ch02",
-    "management_ch03"
+    "management_ch03",
+    "management_ch04"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -77,7 +78,8 @@
    "pages": [
     "management_ch01",
     "management_ch02",
-    "management_ch03"
+    "management_ch03",
+    "management_ch04"
    ]
   },
   "lab:work/p1": {
@@ -264,6 +266,78 @@
    "type": "Method",
    "pages": [
     "management_ch03"
+   ]
+  },
+  "lab:topic/management-ch04": {
+   "ko": "생성형 AI 문서 작성 · 자료 정리 기초",
+   "en": "AI-assisted business writing",
+   "type": "Topic",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:concept/structure-before-prose": {
+   "ko": "구조화 먼저",
+   "en": "structure before prose",
+   "type": "Concept",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:concept/bottom-line-up-front-report": {
+   "ko": "두괄식 보고서",
+   "en": "bottom line up front report",
+   "type": "Concept",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:concept/multi-length-summaries": {
+   "ko": "길이별 요약",
+   "en": "multi-length summaries",
+   "type": "Concept",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:concept/tone-adjustment": {
+   "ko": "톤 조절",
+   "en": "tone adjustment",
+   "type": "Concept",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:term/bluf": {
+   "ko": "두괄식",
+   "en": "bluf",
+   "type": "Term",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:term/blank-marking": {
+   "ko": "미정 표시",
+   "en": "blank marking",
+   "type": "Term",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:method/management_ch04-fly": {
+   "ko": "메모 → 표(미정) → 글",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch04"
+   ]
+  },
+  "lab:method/management_ch04-robo": {
+   "ko": "메모 → 바로 글",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch04"
    ]
   }
  }
