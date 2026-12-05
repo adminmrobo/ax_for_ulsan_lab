@@ -25,7 +25,8 @@
     "manufacturing_ch06",
     "manufacturing_ch07",
     "manufacturing_ch08",
-    "manufacturing_ch09"
+    "manufacturing_ch09",
+    "manufacturing_ch10"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -89,7 +90,8 @@
     "manufacturing_ch06",
     "manufacturing_ch07",
     "manufacturing_ch08",
-    "manufacturing_ch09"
+    "manufacturing_ch09",
+    "manufacturing_ch10"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -738,6 +740,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch09"
+   ]
+  },
+  "lab:topic/manufacturing-ch10": {
+   "ko": "공통과정 종합 실습 — 현장 문서 1건 자동화",
+   "en": "Common-track workshop: automate one document",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:concept/prioritizing-what-to-automate": {
+   "ko": "자동화 우선순위",
+   "en": "prioritizing what to automate",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:concept/automation-design-sheet": {
+   "ko": "자동화 설계서",
+   "en": "automation design sheet",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:concept/measuring-the-pilot": {
+   "ko": "효과 측정",
+   "en": "measuring the pilot",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:concept/3-minute-share": {
+   "ko": "결과 공유",
+   "en": "3-minute share",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:term/design-sheet": {
+   "ko": "자동화 설계서",
+   "en": "design sheet",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:term/priority-score": {
+   "ko": "대상 점수",
+   "en": "priority score",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:method/manufacturing_ch10-fly": {
+   "ko": "점수로 고르기 + 설계서 + 세 번 평균 + 3분 공유",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch10"
+   ]
+  },
+  "lab:method/manufacturing_ch10-robo": {
+   "ko": "월말 품질 보고서에 도전",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch10"
    ]
   }
  }
