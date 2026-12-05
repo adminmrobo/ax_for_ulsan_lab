@@ -35,7 +35,8 @@
     "manufacturing_ch16",
     "manufacturing_ch17",
     "manufacturing_ch18",
-    "manufacturing_ch19"
+    "manufacturing_ch19",
+    "manufacturing_ch20"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -109,7 +110,8 @@
     "manufacturing_ch16",
     "manufacturing_ch17",
     "manufacturing_ch18",
-    "manufacturing_ch19"
+    "manufacturing_ch19",
+    "manufacturing_ch20"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1566,6 +1568,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch19"
+   ]
+  },
+  "lab:topic/manufacturing-ch20": {
+   "ko": "AI 기반 현장 보고서 자동화 ② — 월간 품질 보고서",
+   "en": "Automating the monthly quality report",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:concept/quality-report-structure": {
+   "ko": "품질 보고서 구조",
+   "en": "quality report structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:concept/parts-per-million": {
+   "ko": "PPM 계산",
+   "en": "parts per million",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:concept/segment-level-month-over-month": {
+   "ko": "품번별 전월 대비",
+   "en": "segment-level month-over-month",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:concept/separating-facts-interpretation-and-actions": {
+   "ko": "사실과 해석의 분리",
+   "en": "separating facts, interpretation and actions",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:term/ppm": {
+   "ko": "PPM",
+   "en": "ppm",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:term/corrective-action": {
+   "ko": "시정조치",
+   "en": "corrective action",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:method/manufacturing_ch20-fly": {
+   "ko": "다섯 부분 → PPM · 분모 → 품번별 전월 대비 → 사실 · 해석 · 조치",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch20"
+   ]
+  },
+  "lab:method/manufacturing_ch20-robo": {
+   "ko": "전체 불량률로 “품질 개선” 요약",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch20"
    ]
   }
  }
