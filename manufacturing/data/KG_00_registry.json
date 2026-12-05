@@ -22,7 +22,8 @@
     "manufacturing_ch03",
     "manufacturing_ch04",
     "manufacturing_ch05",
-    "manufacturing_ch06"
+    "manufacturing_ch06",
+    "manufacturing_ch07"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -83,7 +84,8 @@
     "manufacturing_ch03",
     "manufacturing_ch04",
     "manufacturing_ch05",
-    "manufacturing_ch06"
+    "manufacturing_ch06",
+    "manufacturing_ch07"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -500,6 +502,94 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch06"
+   ]
+  },
+  "lab:topic/manufacturing-ch07": {
+   "ko": "단기 교육 설계 기초 ① — ADDIE와 7 · 14 · 21시간 구조",
+   "en": "ADDIE and short-course structure",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:concept/addie-model": {
+   "ko": "ADDIE 모형",
+   "en": "ADDIE model",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:concept/abcd-objectives": {
+   "ko": "학습 목표 진술",
+   "en": "ABCD objectives",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:concept/course-length-structure": {
+   "ko": "과정 시간 구성",
+   "en": "course length structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:concept/revised-bloom-s-taxonomy": {
+   "ko": "블룸의 분류(개정판)",
+   "en": "revised Bloom's taxonomy",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:term/addie": {
+   "ko": "ADDIE",
+   "en": "addie",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:term/abcd-objectives": {
+   "ko": "ABCD 목표",
+   "en": "abcd objectives",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:work/mager": {
+   "ko": "Preparing Instructional Objectives",
+   "en": "Preparing Instructional Objectives",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:work/anderson": {
+   "ko": "A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives",
+   "en": "A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:method/manufacturing_ch07-fly": {
+   "ko": "ADDIE 순서 + ABCD 목표 + 실습 늘리는 시간 구조 + 동사 수준",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch07"
+   ]
+  },
+  "lab:method/manufacturing_ch07-robo": {
+   "ko": "슬라이드 100장",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch07"
    ]
   }
  }
