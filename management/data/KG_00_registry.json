@@ -3,5 +3,102 @@
  "series": "경영지원 AX 연구실",
  "updated": "2026-12-05",
  "domain": "ax",
- "ids": {}
+ "ids": {
+  "lab:topic/management-ch01": {
+   "ko": "오리엔테이션 & 디지털 전환(DX) 개념",
+   "en": "Orientation and digital transformation",
+   "type": "Topic",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:topic/back-office-ai-transformation": {
+   "ko": "경영지원 AX",
+   "en": "back office AI transformation",
+   "type": "Area",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:concept/course-roadmap": {
+   "ko": "과정 로드맵",
+   "en": "course roadmap",
+   "type": "Concept",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:concept/stages-of-digital-transformation-in-back-office": {
+   "ko": "DX 단계 구분",
+   "en": "stages of digital transformation in back office",
+   "type": "Concept",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:concept/reading-dx-cases": {
+   "ko": "DX 사례 분석",
+   "en": "reading DX cases",
+   "type": "Concept",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:concept/baseline-self-assessment": {
+   "ko": "출발선 진단",
+   "en": "baseline self-assessment",
+   "type": "Concept",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:term/digital-transformation": {
+   "ko": "디지털 전환",
+   "en": "digital transformation",
+   "type": "Term",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:term/task-card": {
+   "ko": "업무 카드",
+   "en": "task card",
+   "type": "Term",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:work/plan": {
+   "ko": "AI 활용 스마트 경영지원 전문강사 양성과정 — 일자 별 강의 계획",
+   "en": "AI 활용 스마트 경영지원 전문강사 양성과정 — 일자 별 강의 계획",
+   "type": "Work",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:work/p1": {
+   "ko": "사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」",
+   "en": "사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」",
+   "type": "Work",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:method/management_ch01-fly": {
+   "ko": "업무 카드 하나를 끝까지",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch01"
+   ]
+  },
+  "lab:method/management_ch01-robo": {
+   "ko": "매일 새 주제를 따로",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch01"
+   ]
+  }
+ }
 }

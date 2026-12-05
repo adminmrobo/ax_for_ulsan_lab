@@ -354,6 +354,7 @@ def guide_html(P):
 CEO_SEC = CFG['CEO_SEC']; ROI_CFG = CFG['ROI_CFG']
 
 def page_html(P, prev, nxt, fname):
+    import widgets; widgets.expand(P)
     P['links'] = [l for l in P.get('links', []) if 'notion' not in l[1]]  # 노션 링크는 지금은 싣지 않음 (나중에 바로가기만)
     kg = build_kg(P); url = SITE + 'chapters/' + fname
     meta = {'title': P['title'] + ' — ' + P['subtitle'], 'series': SERIES, 'number': P['num'], 'creator': [{'name': AUTHOR + ' (' + AFFIL + ')', 'role': 'author'}],
