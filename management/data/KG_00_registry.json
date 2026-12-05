@@ -41,7 +41,8 @@
     "management_ch22",
     "management_ch23",
     "management_ch24",
-    "management_ch25"
+    "management_ch25",
+    "management_ch26"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -121,7 +122,8 @@
     "management_ch22",
     "management_ch23",
     "management_ch24",
-    "management_ch25"
+    "management_ch25",
+    "management_ch26"
    ]
   },
   "lab:work/p1": {
@@ -1981,6 +1983,78 @@
    "type": "Method",
    "pages": [
     "management_ch25"
+   ]
+  },
+  "lab:topic/management-ch26": {
+   "ko": "재직자 교육사례 설계 ② — 사례를 학습 콘텐츠로",
+   "en": "Turning cases into learning content",
+   "type": "Topic",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:concept/case-to-objectives": {
+   "ko": "목표 도출",
+   "en": "case to objectives",
+   "type": "Concept",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:concept/scaffolded-practice": {
+   "ko": "실습 단계 설계",
+   "en": "scaffolded practice",
+   "type": "Concept",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:concept/practice-materials": {
+   "ko": "실습 자료",
+   "en": "practice materials",
+   "type": "Concept",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:concept/rubric-based-feedback": {
+   "ko": "루브릭",
+   "en": "rubric-based feedback",
+   "type": "Concept",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:term/scaffolded-practice": {
+   "ko": "세 단계 실습",
+   "en": "scaffolded practice",
+   "type": "Term",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:term/rubric": {
+   "ko": "점검표(루브릭)",
+   "en": "rubric",
+   "type": "Term",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:method/management_ch26-fly": {
+   "ko": "ABCD 목표 + 세 단계 실습 + 자료 + 점검표",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch26"
+   ]
+  },
+  "lab:method/management_ch26-robo": {
+   "ko": "성공담 30분 들려주기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch26"
    ]
   }
  }
