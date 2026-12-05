@@ -42,7 +42,8 @@
     "manufacturing_ch23",
     "manufacturing_ch24",
     "manufacturing_ch25",
-    "manufacturing_ch26"
+    "manufacturing_ch26",
+    "manufacturing_ch27"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -123,7 +124,8 @@
     "manufacturing_ch23",
     "manufacturing_ch24",
     "manufacturing_ch25",
-    "manufacturing_ch26"
+    "manufacturing_ch26",
+    "manufacturing_ch27"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -475,7 +477,8 @@
    "en": "learner analysis",
    "type": "Concept",
    "pages": [
-    "manufacturing_ch06"
+    "manufacturing_ch06",
+    "manufacturing_ch27"
    ]
   },
   "lab:concept/scheduling-around-shifts": {
@@ -2125,6 +2128,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch26"
+   ]
+  },
+  "lab:topic/manufacturing-ch27": {
+   "ko": "재직자 교육사례 설계 ② — 교육 니즈 분석과 콘텐츠 구체화",
+   "en": "Training needs analysis and content specification",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:concept/performance-gap-analysis": {
+   "ko": "수행 격차 분석",
+   "en": "performance gap analysis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:concept/needs-prioritization": {
+   "ko": "교육 니즈 우선순위",
+   "en": "needs prioritization",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:concept/module-specification": {
+   "ko": "교육 모듈 명세",
+   "en": "module specification",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:term/training-need": {
+   "ko": "교육 니즈",
+   "en": "training need",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:term/module-spec": {
+   "ko": "모듈 명세서",
+   "en": "module spec",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:work/gilbert": {
+   "ko": "Human Competence: Engineering Worthy Performance",
+   "en": "Human Competence: Engineering Worthy Performance",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:method/manufacturing_ch27-fly": {
+   "ko": "격차 원인 → 빈도 × 영향 → 학습자 조정 → 명세서",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch27"
+   ]
+  },
+  "lab:method/manufacturing_ch27-robo": {
+   "ko": "만든 모듈 그대로 출강",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch27"
    ]
   }
  }
