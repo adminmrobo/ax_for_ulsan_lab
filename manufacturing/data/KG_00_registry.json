@@ -3,5 +3,94 @@
  "series": "제조업 AX 연구실",
  "updated": "2026-12-05",
  "domain": "ax",
- "ids": {}
+ "ids": {
+  "lab:topic/manufacturing-ch01": {
+   "ko": "오리엔테이션 & 제조현장 DX 개념",
+   "en": "Orientation and manufacturing DX",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:topic/manufacturing-digital-transformation": {
+   "ko": "제조현장 DX",
+   "en": "manufacturing digital transformation",
+   "type": "Area",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:concept/course-roadmap": {
+   "ko": "과정 로드맵",
+   "en": "course roadmap",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:concept/digitization-digitalization-transformation": {
+   "ko": "디지털 전환의 수준",
+   "en": "digitization, digitalization, transformation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:concept/measuring-document-time": {
+   "ko": "업무 시간 측정",
+   "en": "measuring document time",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:concept/where-to-draw-the-line": {
+   "ko": "AI 사용 원칙",
+   "en": "where to draw the line",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:term/manufacturing-dx": {
+   "ko": "제조 DX",
+   "en": "manufacturing dx",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:term/mes": {
+   "ko": "MES",
+   "en": "mes",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:work/plan": {
+   "ko": "AI 활용 제조현장 DX 실무 전문강사 양성과정 — 일자 별 강의 계획",
+   "en": "AI 활용 제조현장 DX 실무 전문강사 양성과정 — 일자 별 강의 계획",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:method/manufacturing_ch01-fly": {
+   "ko": "로드맵 + DX 세 수준 + 문서 시간 + 맡길 일의 선",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  },
+  "lab:method/manufacturing_ch01-robo": {
+   "ko": "설비 들여왔으니 DX 끝",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch01"
+   ]
+  }
+ }
 }
