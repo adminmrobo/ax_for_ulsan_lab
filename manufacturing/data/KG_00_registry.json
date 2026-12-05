@@ -30,7 +30,8 @@
     "manufacturing_ch11",
     "manufacturing_ch12",
     "manufacturing_ch13",
-    "manufacturing_ch14"
+    "manufacturing_ch14",
+    "manufacturing_ch15"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -99,7 +100,8 @@
     "manufacturing_ch11",
     "manufacturing_ch12",
     "manufacturing_ch13",
-    "manufacturing_ch14"
+    "manufacturing_ch14",
+    "manufacturing_ch15"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1140,6 +1142,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch14"
+   ]
+  },
+  "lab:topic/manufacturing-ch15": {
+   "ko": "제조 데이터 분석 ① — 생산 데이터 탐색과 추세",
+   "en": "Exploring production data and trends",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:concept/exploratory-data-analysis": {
+   "ko": "탐색적 데이터 분석",
+   "en": "exploratory data analysis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:concept/mean-vs-median": {
+   "ko": "대푯값",
+   "en": "mean vs median",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:concept/moving-average": {
+   "ko": "이동평균",
+   "en": "moving average",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:concept/stratification": {
+   "ko": "층별(세분화)",
+   "en": "stratification",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:term/moving-average": {
+   "ko": "이동평균",
+   "en": "moving average",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:term/stratification": {
+   "ko": "층별",
+   "en": "stratification",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:work/tukey": {
+   "ko": "Exploratory Data Analysis",
+   "en": "Exploratory Data Analysis",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:method/manufacturing_ch15-fly": {
+   "ko": "다섯 질문 + 중앙값 + 7일 이동평균 + 층별",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch15"
+   ]
+  },
+  "lab:method/manufacturing_ch15-robo": {
+   "ko": "월 평균 하나로 결론",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch15"
    ]
   }
  }
