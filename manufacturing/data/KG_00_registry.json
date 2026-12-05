@@ -38,7 +38,8 @@
     "manufacturing_ch19",
     "manufacturing_ch20",
     "manufacturing_ch21",
-    "manufacturing_ch22"
+    "manufacturing_ch22",
+    "manufacturing_ch23"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -115,7 +116,8 @@
     "manufacturing_ch19",
     "manufacturing_ch20",
     "manufacturing_ch21",
-    "manufacturing_ch22"
+    "manufacturing_ch22",
+    "manufacturing_ch23"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1812,6 +1814,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch22"
+   ]
+  },
+  "lab:topic/manufacturing-ch23": {
+   "ko": "현장 사례 기반 교육 시나리오 ① — 사례 발굴과 정리",
+   "en": "Mining and writing up shop-floor cases",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:concept/case-mining-from-records": {
+   "ko": "사례 발굴",
+   "en": "case mining from records",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:concept/de-identification": {
+   "ko": "비식별화",
+   "en": "de-identification",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:concept/star-case-write-up": {
+   "ko": "교육 사례 구조",
+   "en": "STAR case write-up",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:concept/audience-tailored-cases": {
+   "ko": "학습자 맞춤 사례",
+   "en": "audience-tailored cases",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:term/de-identification": {
+   "ko": "비식별화",
+   "en": "de identification",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:term/case-bank": {
+   "ko": "사례 은행",
+   "en": "case bank",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:method/manufacturing_ch23-fly": {
+   "ko": "기록에서 발굴 → 가리기 → STAR + 교훈 → 대상별 버전",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch23"
+   ]
+  },
+  "lab:method/manufacturing_ch23-robo": {
+   "ko": "기억나는 사고를 실명 · 고객사 그대로",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch23"
    ]
   }
  }
