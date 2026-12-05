@@ -39,7 +39,8 @@
     "manufacturing_ch20",
     "manufacturing_ch21",
     "manufacturing_ch22",
-    "manufacturing_ch23"
+    "manufacturing_ch23",
+    "manufacturing_ch24"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -117,7 +118,8 @@
     "manufacturing_ch20",
     "manufacturing_ch21",
     "manufacturing_ch22",
-    "manufacturing_ch23"
+    "manufacturing_ch23",
+    "manufacturing_ch24"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1886,6 +1888,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch23"
+   ]
+  },
+  "lab:topic/manufacturing-ch24": {
+   "ko": "현장 사례 기반 교육 시나리오 ② — 학습자가 고르는 시나리오",
+   "en": "Building branching training scenarios from cases",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:concept/scenario-based-learning-design": {
+   "ko": "시나리오 기반 학습 설계",
+   "en": "scenario-based learning design",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:concept/branching-scenario": {
+   "ko": "갈림길 시나리오",
+   "en": "branching scenario",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:concept/designing-plausible-distractors": {
+   "ko": "선택지 설계",
+   "en": "designing plausible distractors",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:concept/debriefing": {
+   "ko": "되짚기(디브리핑)",
+   "en": "debriefing",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:term/branching-scenario": {
+   "ko": "갈림길 시나리오",
+   "en": "branching scenario",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:term/debriefing": {
+   "ko": "되짚기",
+   "en": "debriefing",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:work/clark": {
+   "ko": "Scenario-based e-Learning",
+   "en": "Scenario-based e-Learning",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:method/manufacturing_ch24-fly": {
+   "ko": "다섯 장면 → 그럴듯한 갈림길 → 숫자 결말 → 사실 · 판단 · 원리 · 적용",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch24"
+   ]
+  },
+  "lab:method/manufacturing_ch24-robo": {
+   "ko": "사례 설명 + 정답 하나 · 뻔한 오답 둘",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch24"
    ]
   }
  }
