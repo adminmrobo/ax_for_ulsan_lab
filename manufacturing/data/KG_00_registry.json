@@ -49,7 +49,8 @@
     "manufacturing_ch30",
     "manufacturing_ch31",
     "manufacturing_ch32",
-    "manufacturing_ch33"
+    "manufacturing_ch33",
+    "manufacturing_ch34"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -137,7 +138,8 @@
     "manufacturing_ch30",
     "manufacturing_ch31",
     "manufacturing_ch32",
-    "manufacturing_ch33"
+    "manufacturing_ch33",
+    "manufacturing_ch34"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2685,6 +2687,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch33"
+   ]
+  },
+  "lab:topic/manufacturing-ch34": {
+   "ko": "강의 시연 준비 ② — 리허설과 현장 대응력",
+   "en": "Rehearsal, peer feedback and on-site resilience",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:concept/structured-observation": {
+   "ko": "관찰 기반 리허설",
+   "en": "structured observation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:concept/situation-behavior-impact-feedback": {
+   "ko": "SBI 피드백",
+   "en": "Situation–Behavior–Impact feedback",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:concept/on-site-contingency-handling": {
+   "ko": "현장 대응력",
+   "en": "on-site contingency handling",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:concept/rubric-scoring-and-improvement-plan": {
+   "ko": "리허설 평가와 개선 계획",
+   "en": "rubric scoring and improvement plan",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:term/sbi-feedback": {
+   "ko": "SBI 피드백",
+   "en": "sbi feedback",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:term/contingency-plan": {
+   "ko": "플랜 B",
+   "en": "contingency plan",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:work/ccl": {
+   "ko": "Feedback That Works: How to Build and Deliver Your Message",
+   "en": "Feedback That Works: How to Build and Deliver Your Message",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:method/manufacturing_ch34-fly": {
+   "ko": "관찰 분담 → SBI 피드백 → 플랜 B → 고칠 것 세 개",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch34"
+   ]
+  },
+  "lab:method/manufacturing_ch34-robo": {
+   "ko": "“좋았어요!” + 그때그때 대응",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch34"
    ]
   }
  }
