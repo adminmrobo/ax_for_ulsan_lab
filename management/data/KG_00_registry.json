@@ -37,7 +37,8 @@
     "management_ch18",
     "management_ch19",
     "management_ch20",
-    "management_ch21"
+    "management_ch21",
+    "management_ch22"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -113,7 +114,8 @@
     "management_ch18",
     "management_ch19",
     "management_ch20",
-    "management_ch21"
+    "management_ch21",
+    "management_ch22"
    ]
   },
   "lab:work/p1": {
@@ -1685,6 +1687,78 @@
    "type": "Method",
    "pages": [
     "management_ch21"
+   ]
+  },
+  "lab:topic/management-ch22": {
+   "ko": "인사이트 도출 실습 — 데이터에서 의사결정 리포트로",
+   "en": "From data to decision reports",
+   "type": "Topic",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:concept/observation-insight-recommendation": {
+   "ko": "So what 사슬",
+   "en": "observation → insight → recommendation",
+   "type": "Concept",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:concept/anatomy-of-an-insight": {
+   "ko": "인사이트 구조",
+   "en": "anatomy of an insight",
+   "type": "Concept",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:concept/weighted-decision-matrix": {
+   "ko": "의사결정 매트릭스",
+   "en": "weighted decision matrix",
+   "type": "Concept",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:concept/one-page-decision-memo": {
+   "ko": "의사결정 리포트",
+   "en": "one-page decision memo",
+   "type": "Concept",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:term/insight": {
+   "ko": "인사이트",
+   "en": "insight",
+   "type": "Term",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:term/weighted-matrix": {
+   "ko": "가중 점수표",
+   "en": "weighted matrix",
+   "type": "Term",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:method/management_ch22-fly": {
+   "ko": "관찰 → 인사이트 → 권고, 점수표, 한 쪽",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch22"
+   ]
+  },
+  "lab:method/management_ch22-robo": {
+   "ko": "대시보드 숫자 그대로 보고",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch22"
    ]
   }
  }
