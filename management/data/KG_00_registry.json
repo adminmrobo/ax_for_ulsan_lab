@@ -46,7 +46,8 @@
     "management_ch27",
     "management_ch28",
     "management_ch29",
-    "management_ch30"
+    "management_ch30",
+    "management_ch31"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -131,7 +132,8 @@
     "management_ch27",
     "management_ch28",
     "management_ch29",
-    "management_ch30"
+    "management_ch30",
+    "management_ch31"
    ]
   },
   "lab:work/p1": {
@@ -2391,6 +2393,94 @@
    "type": "Method",
    "pages": [
     "management_ch30"
+   ]
+  },
+  "lab:topic/management-ch31": {
+   "ko": "교안 고도화 — 디자인 · 전달력과 검수",
+   "en": "Polishing and reviewing lecture materials",
+   "type": "Topic",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:concept/contrast-alignment-repetition-proximity": {
+   "ko": "디자인 기본 원칙",
+   "en": "contrast, alignment, repetition, proximity",
+   "type": "Concept",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:concept/text-to-visuals": {
+   "ko": "시각화 선택",
+   "en": "text to visuals",
+   "type": "Concept",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:concept/text-load-per-slide": {
+   "ko": "글자 양 계산",
+   "en": "text load per slide",
+   "type": "Concept",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:concept/material-review": {
+   "ko": "교안 검수",
+   "en": "material review",
+   "type": "Concept",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:term/crap-principles": {
+   "ko": "디자인 네 원칙",
+   "en": "crap principles",
+   "type": "Term",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:term/accessibility": {
+   "ko": "접근성",
+   "en": "accessibility",
+   "type": "Term",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:work/williams": {
+   "ko": "The Non-Designer’s Design Book",
+   "en": "The Non-Designer’s Design Book",
+   "type": "Work",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:work/wcag": {
+   "ko": "Web Content Accessibility Guidelines (WCAG) 2.2",
+   "en": "Web Content Accessibility Guidelines (WCAG) 2.2",
+   "type": "Work",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:method/management_ch31-fly": {
+   "ko": "네 원칙 + 글 → 그림 + 정확성부터 검수",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch31"
+   ]
+  },
+  "lab:method/management_ch31-robo": {
+   "ko": "색 열 가지 · 애니메이션 가득",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch31"
    ]
   }
  }
