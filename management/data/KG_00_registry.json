@@ -36,7 +36,8 @@
     "management_ch17",
     "management_ch18",
     "management_ch19",
-    "management_ch20"
+    "management_ch20",
+    "management_ch21"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -111,7 +112,8 @@
     "management_ch17",
     "management_ch18",
     "management_ch19",
-    "management_ch20"
+    "management_ch20",
+    "management_ch21"
    ]
   },
   "lab:work/p1": {
@@ -1611,6 +1613,78 @@
    "type": "Method",
    "pages": [
     "management_ch20"
+   ]
+  },
+  "lab:topic/management-ch21": {
+   "ko": "AI 기반 데이터 요약 · 시각화 ② — 대시보드와 리포트 자동화",
+   "en": "Dashboards and automated reports",
+   "type": "Topic",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:concept/dashboard-layout": {
+   "ko": "대시보드 구조",
+   "en": "dashboard layout",
+   "type": "Concept",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:concept/interactive-dashboard": {
+   "ko": "동적 대시보드",
+   "en": "interactive dashboard",
+   "type": "Concept",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:concept/choosing-kpis": {
+   "ko": "KPI 선정",
+   "en": "choosing KPIs",
+   "type": "Concept",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:concept/automated-monthly-report": {
+   "ko": "리포트 자동화",
+   "en": "automated monthly report",
+   "type": "Concept",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:term/dashboard": {
+   "ko": "대시보드",
+   "en": "dashboard",
+   "type": "Term",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:term/kpi-card": {
+   "ko": "KPI 카드",
+   "en": "kpi card",
+   "type": "Term",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:method/management_ch21-fly": {
+   "ko": "네 층 대시보드 + 자동 리포트 흐름",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch21"
+   ]
+  },
+  "lab:method/management_ch21-robo": {
+   "ko": "매달 차트 스무 개 새로 그리기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch21"
    ]
   }
  }
