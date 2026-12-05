@@ -20,7 +20,8 @@
     "common_ch01",
     "common_ch02",
     "common_ch03",
-    "common_ch04"
+    "common_ch04",
+    "common_ch05"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -439,6 +440,134 @@
    "type": "Method",
    "pages": [
     "common_ch04"
+   ]
+  },
+  "lab:topic/common-ch05": {
+   "ko": "고급 프롬프트 엔지니어링 기법",
+   "en": "Advanced prompt engineering",
+   "type": "Topic",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:concept/prompting-patterns": {
+   "ko": "프롬프트 패턴",
+   "en": "prompting patterns",
+   "type": "Concept",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:concept/few-shot-prompting": {
+   "ko": "퓨샷 프롬프팅",
+   "en": "few-shot prompting",
+   "type": "Concept",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:concept/chain-of-thought-prompting": {
+   "ko": "사고 사슬 프롬프팅",
+   "en": "chain-of-thought prompting",
+   "type": "Concept",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:concept/rakt-pf-prompt-design-framework": {
+   "ko": "RAKT-PF 프롬프트 설계 틀",
+   "en": "RAKT-PF prompt design framework",
+   "type": "Concept",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:concept/prompt-chaining-and-self-evaluation": {
+   "ko": "프롬프트 체이닝과 자기 평가",
+   "en": "prompt chaining and self-evaluation",
+   "type": "Concept",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:term/zero-shot": {
+   "ko": "제로샷",
+   "en": "zero shot",
+   "type": "Term",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:term/few-shot": {
+   "ko": "퓨샷",
+   "en": "few shot",
+   "type": "Term",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:term/chain-of-thought": {
+   "ko": "사고 사슬",
+   "en": "chain of thought",
+   "type": "Term",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:term/prompt-chaining": {
+   "ko": "체이닝",
+   "en": "prompt chaining",
+   "type": "Term",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:term/self-consistency": {
+   "ko": "자기일관성",
+   "en": "self consistency",
+   "type": "Term",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:work/p5": {
+   "ko": "사전교육 5차 교안 「고급 프롬프트 엔지니어링 기법을 활용한 최적화」(MODULE 02-02)",
+   "en": "사전교육 5차 교안 「고급 프롬프트 엔지니어링 기법을 활용한 최적화」(MODULE 02-02)",
+   "type": "Work",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:work/kojima": {
+   "ko": "Large Language Models are Zero-Shot Reasoners (NeurIPS 2022)",
+   "en": "Large Language Models are Zero-Shot Reasoners (NeurIPS 2022)",
+   "type": "Work",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:work/wei": {
+   "ko": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (NeurIPS 2022)",
+   "en": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (NeurIPS 2022)",
+   "type": "Work",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:method/common_ch05-fly": {
+   "ko": "체인 3단계 + 다섯 기준 점검",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch05"
+   ]
+  },
+  "lab:method/common_ch05-robo": {
+   "ko": "한 번에 받고 끝",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch05"
    ]
   }
  }
