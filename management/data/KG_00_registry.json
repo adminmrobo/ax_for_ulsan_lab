@@ -24,7 +24,8 @@
     "management_ch05",
     "management_ch06",
     "management_ch07",
-    "management_ch08"
+    "management_ch08",
+    "management_ch09"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -87,7 +88,8 @@
     "management_ch05",
     "management_ch06",
     "management_ch07",
-    "management_ch08"
+    "management_ch08",
+    "management_ch09"
    ]
   },
   "lab:work/p1": {
@@ -674,6 +676,78 @@
    "type": "Method",
    "pages": [
     "management_ch08"
+   ]
+  },
+  "lab:topic/management-ch09": {
+   "ko": "All-in-One 도구 셋업",
+   "en": "Setting up a team workspace",
+   "type": "Topic",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:concept/where-things-live": {
+   "ko": "도구 역할 정하기",
+   "en": "where things live",
+   "type": "Concept",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:concept/workspace-skeleton": {
+   "ko": "워크스페이스 구조",
+   "en": "workspace skeleton",
+   "type": "Concept",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:concept/access-levels": {
+   "ko": "권한 설계",
+   "en": "access levels",
+   "type": "Concept",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:concept/integrations-and-notifications": {
+   "ko": "도구 연결",
+   "en": "integrations and notifications",
+   "type": "Concept",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:term/workspace": {
+   "ko": "워크스페이스",
+   "en": "workspace",
+   "type": "Term",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:term/access-levels": {
+   "ko": "권한 단계",
+   "en": "access levels",
+   "type": "Term",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:method/management_ch09-fly": {
+   "ko": "네 자리 · 다섯 블록 · 세 권한 · 묶음 알림",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch09"
+   ]
+  },
+  "lab:method/management_ch09-robo": {
+   "ko": "좋다는 도구 열 개 설치",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch09"
    ]
   }
  }
