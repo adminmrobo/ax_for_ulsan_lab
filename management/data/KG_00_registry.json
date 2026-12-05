@@ -20,7 +20,8 @@
     "management_ch01",
     "management_ch02",
     "management_ch03",
-    "management_ch04"
+    "management_ch04",
+    "management_ch05"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -79,7 +80,8 @@
     "management_ch01",
     "management_ch02",
     "management_ch03",
-    "management_ch04"
+    "management_ch04",
+    "management_ch05"
    ]
   },
   "lab:work/p1": {
@@ -338,6 +340,78 @@
    "type": "Method",
    "pages": [
     "management_ch04"
+   ]
+  },
+  "lab:topic/management-ch05": {
+   "ko": "업무 자동화 입문",
+   "en": "Finding and sketching automations",
+   "type": "Topic",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:concept/task-triage": {
+   "ko": "업무 분류",
+   "en": "task triage",
+   "type": "Concept",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:concept/time-saved-estimate": {
+   "ko": "절감 시간 계산",
+   "en": "time saved estimate",
+   "type": "Concept",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:concept/trigger-action-output": {
+   "ko": "자동화 흐름 설계",
+   "en": "trigger · action · output",
+   "type": "Concept",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:concept/human-in-the-loop": {
+   "ko": "예외 처리",
+   "en": "human in the loop",
+   "type": "Concept",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:term/trigger": {
+   "ko": "트리거",
+   "en": "trigger",
+   "type": "Term",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:term/exception-handling": {
+   "ko": "예외 처리",
+   "en": "exception handling",
+   "type": "Term",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:method/management_ch05-fly": {
+   "ko": "횟수 × 시간으로 계산해 1순위부터",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch05"
+   ]
+  },
+  "lab:method/management_ch05-robo": {
+   "ko": "제일 귀찮은 일부터",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch05"
    ]
   }
  }
