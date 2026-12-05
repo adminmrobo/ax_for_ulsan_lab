@@ -51,7 +51,7 @@ dict(id='s2', short='타일 배치', title='위에서 아래로 — 핵심 숫�
  quiz=[dict(q='평소 화면에 색을 아끼는 이유는?', o=['인쇄비 절약', '경고 색이 떴을 때 바로 보이게', '규정'], a=1, why='평소가 차분해야 경고가 보입니다.'),
        dict(q='한 화면 타일이 10개가 넘으면?', o=['글씨를 줄인다', '사용자별로 화면을 나눈다', '그대로 둔다'], a=1, why='7개 이하로 유지합니다.')]),
 dict(id='s3', short='실시간 화면', title='살아 움직이는 화면과 경고 규칙', concept='실시간 모니터링과 경고', en='real-time monitoring and alerting', tag='동적 대시보드: 반장 화면',
- situation='사출 2라인 반장 화면입니다(예시값으로 1초에 1분씩 흘러갑니다). “주말 뒤 재가동”을 눌러 16일차의 상황을 재현해 보세요. 경고가 뜨면 조치 확인을 누릅니다.',
+ situation='사출 2라인 반장 화면입니다. 교대 120분째부터, 예시값으로 1초에 1분씩 흘러갑니다. “주말 뒤 재가동”을 눌러 16일차의 상황을 재현해 보세요. 경고가 뜨면 조치 확인을 누릅니다.',
  why=dict(problem='금형 온도가 떨어진 것을 교대가 끝난 뒤 일보에서 알면, 그사이 미성형이 이미 쌓여 있습니다.', limit='경고가 너무 잦으면 무시됩니다(9일차 알림 피로). 한 번 튀는 값이 아니라 “연속 N분”처럼 조건을 겁니다.', solution='<b>경고 규칙</b> = 조건(금형 온도 180℃ 미만 3분 연속) + 받는 사람(반장) + 할 일(SOP 예열 확인) + 확인 기록. 화면은 숫자 · 추세 · 경고를 한 번에 보여 줍니다.', easy='화재경보기가 연기 한 번에 울리지 않고 일정 농도가 계속될 때 울리는 것과 같습니다.'),
  talk=[('x2', 'hint', '온도가 한 번만 179℃여도 경고가 떠요?'),
        ('sia', 'explain', '3분 연속일 때만요. 순간 튀는 값은 무시하고, 진짜 떨어질 때만 알려요.'),
@@ -61,23 +61,23 @@ dict(id='s3', short='실시간 화면', title='살아 움직이는 화면과 경
  w=[dict(t='html', title='사출 2라인 반장 화면(예시값 시뮬레이션)', h='<div id="dash18"></div>',
          js=r'''(function(){var el=LAB.$('#dash18'),S,run=0,iv=null,seed=7;
 function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
-function init(){S={t:0,cnt:0,bad:0,temp:[],low:0,alert:0,ack:0,ackT:null,ev:-1,stop:0,log:[]};for(var i=0;i<20;i++)S.temp.push(185+(rnd()-.5)*3);}
-function tick(){S.t++;var base=185;if(S.ev>=0){var k=S.t-S.ev;if(k<=4){S.stop=1;}else{S.stop=0;var gap=k<=14?(S.ack?Math.max(0,9-(k-S.ackT)*2.5):9):(S.ack?0:Math.max(0,9-(k-14)*.4));base=185-gap;}}
+function init(){S={t:120,cnt:300,bad:5,ackK:0,temp:[],low:0,alert:0,ack:0,ackT:null,ev:-1,stop:0,log:[]};for(var i=0;i<20;i++)S.temp.push(185+(rnd()-.5)*3);}
+function tick(){S.t++;var base=185;if(S.ev>=0){var k=S.t-S.ev;if(k<=4){S.stop=1;}else{S.stop=0;var gap=k<=14?(S.ack?Math.max(0,9-(k-S.ackK)*2.5):9):(S.ack?0:Math.max(0,9-(k-14)*.4));base=185-gap;}}
 var tp=base+(rnd()-.5)*3;S.temp.push(tp);if(S.temp.length>40)S.temp.shift();
-if(!S.stop){var n=rnd()<.5?2:3;S.cnt+=n;var pb=tp<180?.35:.03;if(rnd()<pb){S.bad++;if(tp<180)S.log.unshift(S.t+'분 미성형 1개(금형 '+tp.toFixed(1)+'℃)');}}
+if(!S.stop){var n=rnd()<.5?2:3;S.cnt+=n;var pb=tp<180?.15:.006;if(rnd()<pb){S.bad++;if(tp<180)S.log.unshift(S.t+'분 미성형 1개(금형 '+tp.toFixed(1)+'℃)');}}
 S.low=tp<180?S.low+1:0;if(S.low>=3&&!S.alert&&!S.ack){S.alert=1;S.log.unshift(S.t+'분 경고: 금형 온도 180℃ 미만 3분 연속');}
-if(S.log.length>5)S.log.length=5;draw();if(S.t>=90)stop();}
+if(S.log.length>5)S.log.length=5;draw();if(S.t>=240)stop();}
 function start(){if(iv)return;run=1;iv=setInterval(tick,1000);draw();}
 function stop(){run=0;if(iv){clearInterval(iv);iv=null;}draw();}
 function tile(l,v,u,c,sub){return '<div style="flex:1 1 45%;min-width:130px;padding:8px 10px;border-radius:8px;background:'+(c||'#f2f5f8')+'"><div style="font-size:12px;color:#5b6874">'+l+'</div><div style="font-size:22px;font-weight:800">'+v+'<span style="font-size:12px;font-weight:600"> '+u+'</span></div><div style="font-size:11px;color:#5b6874">'+sub+'</div></div>';}
 function draw(){var tp=S.temp[S.temp.length-1],rate=S.cnt?S.bad/S.cnt*100:0,X=function(i){return 10+i*280/39;},Y=function(v){return 110-(v-170)/20*100;};
 var pts=S.temp.map(function(v,i){return X(i+40-S.temp.length).toFixed(1)+','+Y(Math.max(170,Math.min(190,v))).toFixed(1);}).join(' ');
 var h=(S.alert&&!S.ack?'<div style="background:#c0392b;color:#fff;border-radius:8px;padding:8px 10px;font-weight:700">⚠ 금형 온도 180℃ 미만 3분 연속 — SOP 예열 확인 <button type="button" class="bt" data-a="ack" style="margin-left:6px">조치 확인</button></div>':(S.ack?'<div style="background:#e8f5ee;border-radius:8px;padding:8px 10px;font-size:13px">✓ '+S.ackT+'분 조치 확인(예열 · 온도 점검). 기록이 생산일보로 넘어갑니다.</div>':'<div style="background:#f2f5f8;border-radius:8px;padding:6px 10px;font-size:13px;color:#5b6874">경고 없음</div>'));
-h+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">'+tile('이번 교대 생산',W.fmt(S.cnt),'개','','목표 1,200 · '+S.t+'분 경과')+tile('불량률',rate.toFixed(2),'%',rate>2?'#fdecea':'','불량 '+S.bad+'개 · 목표 2.0%')+tile('금형 온도',tp.toFixed(1),'℃',tp<180?'#fdecea':'','기준 180℃ 이상')+tile('2호기 상태',S.stop?'정지':'가동','',S.stop?'#fff4d6':'',S.stop?'재가동 준비 중':'사이클 약 24초')+'</div>';
+h+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px">'+tile('이번 교대 생산',W.fmt(S.cnt),'개','','교대 목표 1,200 · '+S.t+'분 경과')+tile('불량률',rate.toFixed(2),'%',rate>2?'#fdecea':'','불량 '+S.bad+'개 · 목표 2.0%')+tile('금형 온도',tp.toFixed(1),'℃',tp<180?'#fdecea':'','기준 180℃ 이상')+tile('2호기 상태',S.stop?'정지':'가동','',S.stop?'#fff4d6':'',S.stop?'재가동 준비 중':'사이클 약 24초')+'</div>';
 h+='<svg viewBox="0 0 300 120" style="width:100%;height:auto;margin-top:6px;background:#f7fafc;border-radius:8px"><line x1="10" x2="290" y1="'+Y(180)+'" y2="'+Y(180)+'" stroke="#c0392b" stroke-dasharray="4 3"/><text x="290" y="'+(Y(180)-3)+'" text-anchor="end" font-size="9" fill="#c0392b">기준 180℃</text><polyline points="'+pts+'" fill="none" stroke="#1e55c8" stroke-width="2"/><text x="10" y="12" font-size="9" fill="#5b6874">금형 온도 최근 40분</text></svg>';
-h+='<div class="chipset" style="margin-top:6px">'+(run?'<button type="button" class="bt" data-a="stop">멈춤</button>':'<button type="button" class="bt good" data-a="start">'+(S.t?'계속':'화면 켜기')+'</button>')+'<button type="button" class="bt" data-a="ev"'+(S.ev>=0?' disabled':'')+'>주말 뒤 재가동</button><button type="button" class="bt" data-a="reset">처음부터</button></div>';
+h+='<div class="chipset" style="margin-top:6px">'+(run?'<button type="button" class="bt" data-a="stop">멈춤</button>':'<button type="button" class="bt good" data-a="start">'+(S.t>120?'계속':'화면 켜기')+'</button>')+'<button type="button" class="bt" data-a="ev"'+(S.ev>=0?' disabled':'')+'>주말 뒤 재가동</button><button type="button" class="bt" data-a="reset">처음부터</button></div>';
 h+='<div class="w-out" style="font-size:13px"><b>최근 기록</b><br>'+(S.log.length?S.log.join('<br>'):'아직 없음')+'</div>';
-el.innerHTML=h;LAB.$$('#dash18 .bt').forEach(function(b){b.onclick=function(){var a=b.dataset.a;if(a==='start')start();else if(a==='stop')stop();else if(a==='reset'){stop();seed=7;init();draw();}else if(a==='ev'){S.ev=S.t;S.log.unshift(S.t+'분 2호기 정지 → 재가동(예열 짧음)');if(!run)start();else draw();}else if(a==='ack'){S.ack=1;S.ackT=S.t;S.log.unshift(S.t+'분 반장 조치 확인');draw();}};});}
+el.innerHTML=h;LAB.$$('#dash18 .bt').forEach(function(b){b.onclick=function(){var a=b.dataset.a;if(a==='start')start();else if(a==='stop')stop();else if(a==='reset'){stop();seed=7;init();draw();}else if(a==='ev'){S.ev=S.t;S.log.unshift(S.t+'분 2호기 정지 → 재가동(예열 짧음)');if(!run)start();else draw();}else if(a==='ack'){S.ack=1;S.ackT=S.t;S.ackK=S.t-S.ev;S.log.unshift(S.t+'분 반장 조치 확인');draw();}};});}
 WS.dash18=function(){return [S.ack?1:0,1];};
 init();draw();})();''')],
  explain='<p>화면에서 볼 것(예시값): 재가동 직후 금형 온도가 약 176℃까지 내려가고, 180℃ 미만이 3분 이어지면 경고 띠가 뜹니다. 조치 확인 뒤 온도가 돌아오고, 기준 미달 동안 쌓이던 미성형이 멈춥니다. 조치하지 않으면 온도가 천천히만 돌아오고 그동안 불량률이 올라갑니다.</p><p>경고 규칙 적기: “<b>조건</b> 금형 온도 &lt; 180℃가 3분 연속 · <b>받는 사람</b> 2라인 반장(10분 안에 확인 없으면 조장) · <b>할 일</b> SOP 4항 예열 · 온도 확인 · <b>기록</b> 확인 시각 · 조치 내용.”</p>',
