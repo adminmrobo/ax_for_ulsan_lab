@@ -47,7 +47,8 @@
     "management_ch28",
     "management_ch29",
     "management_ch30",
-    "management_ch31"
+    "management_ch31",
+    "management_ch32"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -133,7 +134,8 @@
     "management_ch28",
     "management_ch29",
     "management_ch30",
-    "management_ch31"
+    "management_ch31",
+    "management_ch32"
    ]
   },
   "lab:work/p1": {
@@ -2481,6 +2483,86 @@
    "type": "Method",
    "pages": [
     "management_ch31"
+   ]
+  },
+  "lab:topic/management-ch32": {
+   "ko": "강의 시연 준비 ① — 강의 스크립트와 퍼실리테이션",
+   "en": "Lecture script and facilitation design",
+   "type": "Topic",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:concept/opening-explanation-transition-closing": {
+   "ko": "강의 스크립트 구조",
+   "en": "opening, explanation, transition, closing",
+   "type": "Concept",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:concept/talk-time-estimate": {
+   "ko": "강의 시간 배분",
+   "en": "talk time estimate",
+   "type": "Concept",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:concept/questioning-and-wait-time": {
+   "ko": "발문 설계",
+   "en": "questioning and wait time",
+   "type": "Concept",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:concept/facilitating-group-work": {
+   "ko": "퍼실리테이션",
+   "en": "facilitating group work",
+   "type": "Concept",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:term/facilitation": {
+   "ko": "퍼실리테이션",
+   "en": "facilitation",
+   "type": "Term",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:term/wait-time": {
+   "ko": "기다리는 시간",
+   "en": "wait time",
+   "type": "Term",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:work/rowe": {
+   "ko": "Wait Time: Slowing Down May Be a Way of Speeding Up!",
+   "en": "Wait Time: Slowing Down May Be a Way of Speeding Up!",
+   "type": "Work",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:method/management_ch32-fly": {
+   "ko": "네 부분 스크립트 + 분량 계산 + 질문 + 진행표",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch32"
+   ]
+  },
+  "lab:method/management_ch32-robo": {
+   "ko": "대본 없이 즉흥",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch32"
    ]
   }
  }
