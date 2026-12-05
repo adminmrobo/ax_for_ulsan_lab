@@ -42,9 +42,9 @@ dict(id='s2', short='생성 · 재현 확인', title='가상 데이터 생성기
        ('moa', 'report', '그래서 행 수를 너무 줄이면 안 돼요. 범위 안에 든 걸 확인하고 그 파일을 고정해요.'),
        ('robo', 'blush', '나는 한 번 만들고 바로 나눠 줬었는데…')],
  w=[dict(t='html', title='가상 데이터 생성기(예시)', h='<div id="ds32"></div>',
-         js=r'''(function(){var P={n:120,lo:4.6,ok:2.3,sh:30},seed=11,made=0,inr=0,el=LAB.$('#ds32'),D=[],R={};
-function rnd(){seed=(seed*9301+49297)%233280;return seed/233280;}
-function gen(){D=[];var day=1,dn=['월','화','수','목','금'];for(var k=0;k<P.n;k++){var d=Math.floor(k/4),wd=dn[d%5],sh=(k%2)?'야간':'주간',bias=(wd==='월'?.25:0)+(sh==='야간'?.12:-.06),low=rnd()<(P.sh/100+bias),q=30+Math.floor(rnd()*9),rate=(low?P.lo:P.ok)/100,b=0;for(var t=0;t<q;t++)if(rnd()<rate)b++;D.push([(d+1),wd,sh,low?'미달':'정상',q,b]);}
+         js=r'''(function(){var P={n:120,lo:4.6,ok:2.3,sh:30},sd=0,made=0,inr=0,el=LAB.$('#ds32'),D=[],R={},rnd;
+function mk(x){return function(){x|=0;x=x+0x6D2B79F5|0;var t=Math.imul(x^x>>>15,1|x);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gen(){sd++;rnd=mk(sd);D=[];var day=1,dn=['월','화','수','목','금'];for(var k=0;k<P.n;k++){var d=Math.floor(k/4),wd=dn[d%5],sh=(k%2)?'야간':'주간',bias=(wd==='월'?.25:0)+(sh==='야간'?.12:-.06),low=rnd()<(P.sh/100+bias),q=30+Math.floor(rnd()*9),rate=(low?P.lo:P.ok)/100,b=0;for(var t=0;t<q;t++)if(rnd()<rate)b++;D.push([(d+1),wd,sh,low?'미달':'정상',q,b]);}
 var a=[0,0,0,0],s=[0,0,0,0];D.forEach(function(x){if(x[3]==='미달'){a[0]+=x[4];a[1]+=x[5];}else{a[2]+=x[4];a[3]+=x[5];}if(x[2]==='야간'){s[0]+=x[4];s[1]+=x[5];}else{s[2]+=x[4];s[3]+=x[5];}});
 R={lo:a[1]/a[0]*100,ok:a[3]/a[2]*100,nl:a[0],no:a[2],ni:s[1]/s[0]*100,dy:s[3]/s[2]*100};R.x=R.lo/R.ok;R.sx=R.ni/R.dy;made++;if(R.x>=1.8&&R.x<=2.2)inr=1;}
 function r(){var B=function(k,v,l){return '<button type="button" class="bt'+(P[k]===v?' good':'')+'" data-k="'+k+'" data-v="'+v+'">'+l+'</button>';};
