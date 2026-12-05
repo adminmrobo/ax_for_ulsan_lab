@@ -54,7 +54,8 @@
     "manufacturing_ch35",
     "manufacturing_ch36",
     "manufacturing_ch37",
-    "manufacturing_ch38"
+    "manufacturing_ch38",
+    "manufacturing_ch39"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -147,7 +148,8 @@
     "manufacturing_ch35",
     "manufacturing_ch36",
     "manufacturing_ch37",
-    "manufacturing_ch38"
+    "manufacturing_ch38",
+    "manufacturing_ch39"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -3058,6 +3060,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch38"
+   ]
+  },
+  "lab:topic/manufacturing-ch39": {
+   "ko": "Demo Day 본 발표 ① — 전문강사 시연과 평가",
+   "en": "Demo Day: instructor showcase",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:concept/demo-day-criteria": {
+   "ko": "심사 루브릭",
+   "en": "demo day criteria",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:concept/demo-day-flow": {
+   "ko": "Demo Day 운영",
+   "en": "demo day flow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:concept/trimmed-mean": {
+   "ko": "심사 점수 집계",
+   "en": "trimmed mean",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:concept/learning-from-peers": {
+   "ko": "관찰 학습",
+   "en": "learning from peers",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:term/trimmed-mean": {
+   "ko": "양 끝 뺀 평균",
+   "en": "trimmed mean",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:term/transfer": {
+   "ko": "현장 적용",
+   "en": "transfer",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:method/manufacturing_ch39-fly": {
+   "ko": "네 영역 대표 장면 + 여섯 걸음 + 양 끝 뺀 평균 + 관찰 노트",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch39"
+   ]
+  },
+  "lab:method/manufacturing_ch39-robo": {
+   "ko": "심사위원 한 명만 감동시키기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch39"
    ]
   }
  }
