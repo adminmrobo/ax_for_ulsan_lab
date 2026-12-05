@@ -26,7 +26,8 @@
     "manufacturing_ch07",
     "manufacturing_ch08",
     "manufacturing_ch09",
-    "manufacturing_ch10"
+    "manufacturing_ch10",
+    "manufacturing_ch11"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -91,7 +92,8 @@
     "manufacturing_ch07",
     "manufacturing_ch08",
     "manufacturing_ch09",
-    "manufacturing_ch10"
+    "manufacturing_ch10",
+    "manufacturing_ch11"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -812,6 +814,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch10"
+   ]
+  },
+  "lab:topic/manufacturing-ch11": {
+   "ko": "스마트공장 구성요소 이해 — 센서에서 결정까지",
+   "en": "Smart factory building blocks",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:concept/smart-factory-layers": {
+   "ko": "스마트공장 계층",
+   "en": "smart factory layers",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:concept/condition-monitoring": {
+   "ko": "상태 모니터링",
+   "en": "condition monitoring",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:concept/bottleneck": {
+   "ko": "병목 공정",
+   "en": "bottleneck",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:concept/smart-factory-maturity-steps": {
+   "ko": "스마트공장 도입 단계",
+   "en": "smart factory maturity steps",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:term/bottleneck": {
+   "ko": "병목",
+   "en": "bottleneck",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:term/predictive-maintenance": {
+   "ko": "예지 보전",
+   "en": "predictive maintenance",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:work/goldratt": {
+   "ko": "The Goal: A Process of Ongoing Improvement",
+   "en": "The Goal: A Process of Ongoing Improvement",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:method/manufacturing_ch11-fly": {
+   "ko": "네 층 지도 + 추세 읽기 + 병목부터 + 측정부터 단계",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch11"
+   ]
+  },
+  "lab:method/manufacturing_ch11-robo": {
+   "ko": "센서 100개 설치",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch11"
    ]
   }
  }
