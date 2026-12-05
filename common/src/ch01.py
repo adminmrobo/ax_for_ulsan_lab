@@ -138,7 +138,7 @@ facts=[('F1', 'DX는 전산화 → 프로세스 최적화 → 디지털 혁신�
        ('F5', '프롬프트 5대 규칙: 구체적 지시 · 명확한 단어 · 맥락 제공 · 구조 형식화 · 일관성 유지', '문헌 사실', 'p1', 's5', '규칙 1~5'),
        ('F6', '이 페이지의 다음 조각 확률(요약 0.55 등)은 설명용 예시이며 실제 모델 값이 아니다', '문헌 사실', 'notion', 's3', '')],
 refs=[dict(id='p1', title='사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」(MODULE 01-01)', by='안상선'),
-      dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)', by='안상선', URL='https://app.notion.com/p/34017a4520ed80ddb8f4ee73dc6566c2'),
+      dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)', by='안상선', URL='https://app.notion.com/p/mrobo2016/DX-AI-34017a4520ed80ddb8f4ee73dc6566c2'),
       dict(id='fish', title='Fish Market dataset (Kaggle)', by='Vipul Rathod', URL='https://www.kaggle.com/datasets/vipullrathod/fish-market')],
 models=['생선 20마리는 Fish Market 데이터에서 도미 12마리 · 빙어 8마리를 고른 것입니다.', '“회의록을 ___” 후보 확률은 설명용 예시값입니다.', '대항전의 “예시로 찾은 기준” 점수는 이 20마리 안에서 계산한 값입니다.', 'AI 응답 다섯 개는 실제 실행 기록이 아니라 예시입니다.'],
 js=r'''

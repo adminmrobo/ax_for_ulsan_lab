@@ -3,7 +3,7 @@ IDX['desc'] = COURSE + '(공통과정)을 처음 접하는 분을 위한 해설 
 IDX['cover_alt'] = '흰 바닥의 3D 캠퍼스. 기초 이론 · 도구 실습 · 활용과 정리 세 줄에 15챕터 작업대가 놓여 있고, 앞쪽에 박사 · 하루 · 초파리 연구원 · 주판봇이 서 있다.'
 IDX['stage_desc'] = {'기초 이론': '생성형 AI · LLM · 프롬프트 기초부터 고급 기법까지', '도구 실습': 'ChatGPT · Claude · Gemini · 이미지 · 음악 · 발표 자료', '활용과 정리': '산업별 활용 전략 · 윤리와 보안 · 종합 실습'}
 IDX['refs'] = [
-    dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)', by='안상선', URL='https://app.notion.com/p/34017a4520ed80ddb8f4ee73dc6566c2'),
+    dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)', by='안상선', URL='https://app.notion.com/p/mrobo2016/DX-AI-34017a4520ed80ddb8f4ee73dc6566c2'),
     dict(id='pdf', title='사전교육 1~6차 자체 교안 (PDF)', by='안상선'),
     dict(id='book', title='참고 교재: 개념 이해로 시작하기 좋은 최고의 프롬프트 엔지니어링 강의', by='김진중'),
 ]

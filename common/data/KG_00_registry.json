@@ -17,7 +17,8 @@
    "en": "generative AI",
    "type": "Area",
    "pages": [
-    "common_ch01"
+    "common_ch01",
+    "common_ch02"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -105,7 +106,8 @@
    "en": "디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)",
    "type": "Work",
    "pages": [
-    "common_ch01"
+    "common_ch01",
+    "common_ch02"
    ]
   },
   "lab:work/fish": {
@@ -130,6 +132,110 @@
    "type": "Method",
    "pages": [
     "common_ch01"
+   ]
+  },
+  "lab:topic/common-ch02": {
+   "ko": "대규모 언어 모델(LLM)의 이해",
+   "en": "Understanding large language models through NLP basics",
+   "type": "Topic",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:concept/tokenization": {
+   "ko": "토큰화",
+   "en": "tokenization",
+   "type": "Concept",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:concept/bag-of-words": {
+   "ko": "Bag of Words",
+   "en": "bag of words",
+   "type": "Concept",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:concept/word-embedding-and-cosine-similarity": {
+   "ko": "단어 임베딩과 코사인 유사도",
+   "en": "word embedding and cosine similarity",
+   "type": "Concept",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:concept/context-and-attention": {
+   "ko": "맥락과 어텐션",
+   "en": "context and attention",
+   "type": "Concept",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:concept/sentiment-analysis": {
+   "ko": "감성 분석",
+   "en": "sentiment analysis",
+   "type": "Concept",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:term/morpheme": {
+   "ko": "형태소",
+   "en": "morpheme",
+   "type": "Term",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:term/embedding": {
+   "ko": "임베딩",
+   "en": "embedding",
+   "type": "Term",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:term/cosine-similarity": {
+   "ko": "코사인 유사도",
+   "en": "cosine similarity",
+   "type": "Term",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:term/attention": {
+   "ko": "어텐션",
+   "en": "attention",
+   "type": "Term",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:work/p2": {
+   "ko": "사전교육 2차 교안 「NLP 기초 — 인공지능이 언어를 이해하는 방법」(MODULE 01-02)",
+   "en": "사전교육 2차 교안 「NLP 기초 — 인공지능이 언어를 이해하는 방법」(MODULE 01-02)",
+   "type": "Work",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:method/common_ch02-fly": {
+   "ko": "의미 벡터(임베딩) 유사도",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch02"
+   ]
+  },
+  "lab:method/common_ch02-robo": {
+   "ko": "단어 주머니 겹침",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch02"
    ]
   }
  }

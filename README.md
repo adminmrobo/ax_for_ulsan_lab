@@ -7,7 +7,7 @@
 
 | 폴더 | 연구실 | 원자료(노션) | 상태 |
 |---|---|---|---|
-| [`common/`](common/) | 공통과정 — 디지털전환(DX)과 생성형 AI의 이해 | [강좌 안내](https://app.notion.com/p/34017a4520ed80ddb8f4ee73dc6566c2) | 15챕터 계획표 반영, 챕터 해설 작성 중 |
+| [`common/`](common/) | 공통과정 — 디지털전환(DX)과 생성형 AI의 이해 | [강좌 안내](https://app.notion.com/p/mrobo2016/DX-AI-34017a4520ed80ddb8f4ee73dc6566c2) | 15챕터 계획표 반영, 챕터 해설 작성 중 |
 | [`management/`](management/) | 경영지원 | 노션 링크 받는 중 | 자리 페이지 |
 | [`manufacturing/`](manufacturing/) | 제조업 | 노션 링크 받는 중 | 자리 페이지 |
 
