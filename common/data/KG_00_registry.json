@@ -28,7 +28,8 @@
     "common_ch09",
     "common_ch10",
     "common_ch11",
-    "common_ch12"
+    "common_ch12",
+    "common_ch13"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -108,7 +109,8 @@
    "en": "사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」(MODULE 01-01)",
    "type": "Work",
    "pages": [
-    "common_ch01"
+    "common_ch01",
+    "common_ch13"
    ]
   },
   "lab:work/notion": {
@@ -1231,6 +1233,94 @@
    "type": "Method",
    "pages": [
     "common_ch12"
+   ]
+  },
+  "lab:topic/common-ch13": {
+   "ko": "생성형 AI의 산업별 활용 전략",
+   "en": "Industry use strategy",
+   "type": "Topic",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:concept/stages-of-digital-transformation": {
+   "ko": "디지털 전환의 단계",
+   "en": "stages of digital transformation",
+   "type": "Concept",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:concept/matching-tasks-to-tools": {
+   "ko": "업무별 AI 도구 선택",
+   "en": "matching tasks to tools",
+   "type": "Concept",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:concept/prioritizing-use-cases": {
+   "ko": "도입 우선순위 계산",
+   "en": "prioritizing use cases",
+   "type": "Concept",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:concept/pilot-and-scale-up": {
+   "ko": "파일럿과 확산 판단",
+   "en": "pilot and scale-up",
+   "type": "Concept",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:concept/mapping-techniques-to-field-cases": {
+   "ko": "현장 상황별 기법 선택",
+   "en": "mapping techniques to field cases",
+   "type": "Concept",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:term/digital-transformation": {
+   "ko": "디지털 전환",
+   "en": "digital transformation",
+   "type": "Term",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:term/pilot": {
+   "ko": "파일럿",
+   "en": "pilot",
+   "type": "Term",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:term/risk-level": {
+   "ko": "피해 등급",
+   "en": "risk level",
+   "type": "Term",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:method/common_ch13-fly": {
+   "ko": "한 팀 2주 파일럿 → 잰 뒤 넓히기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch13"
+   ]
+  },
+  "lab:method/common_ch13-robo": {
+   "ko": "전 부서 동시 도입",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch13"
    ]
   }
  }
