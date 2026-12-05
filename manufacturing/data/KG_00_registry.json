@@ -46,7 +46,8 @@
     "manufacturing_ch27",
     "manufacturing_ch28",
     "manufacturing_ch29",
-    "manufacturing_ch30"
+    "manufacturing_ch30",
+    "manufacturing_ch31"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -131,7 +132,8 @@
     "manufacturing_ch27",
     "manufacturing_ch28",
     "manufacturing_ch29",
-    "manufacturing_ch30"
+    "manufacturing_ch30",
+    "manufacturing_ch31"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2439,6 +2441,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch30"
+   ]
+  },
+  "lab:topic/manufacturing-ch31": {
+   "ko": "AI 활용 교안 제작 ② — 실습 예제와 평가 자료",
+   "en": "Building practice exercises and assessment items",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:concept/designing-practice-exercises": {
+   "ko": "실습 예제 설계",
+   "en": "designing practice exercises",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:concept/self-guided-lab-instructions": {
+   "ko": "실습 안내문",
+   "en": "self-guided lab instructions",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:concept/scenario-based-assessment-items": {
+   "ko": "판단형 문항",
+   "en": "scenario-based assessment items",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:concept/item-analysis": {
+   "ko": "문항 분석",
+   "en": "item analysis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:term/item-difficulty": {
+   "ko": "정답률",
+   "en": "item difficulty",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:term/item-discrimination": {
+   "ko": "변별도",
+   "en": "item discrimination",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:work/crocker": {
+   "ko": "Introduction to Classical and Modern Test Theory",
+   "en": "Introduction to Classical and Modern Test Theory",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:method/manufacturing_ch31-fly": {
+   "ko": "다섯 조건 예제 → 일곱 항목 안내문 → 판단형 문항 → 문항 분석",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch31"
+   ]
+  },
+  "lab:method/manufacturing_ch31-robo": {
+   "ko": "정의 문항 다섯 개 + 자유 실습",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch31"
    ]
   }
  }
