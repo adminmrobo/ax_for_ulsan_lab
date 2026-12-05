@@ -44,7 +44,8 @@
     "manufacturing_ch25",
     "manufacturing_ch26",
     "manufacturing_ch27",
-    "manufacturing_ch28"
+    "manufacturing_ch28",
+    "manufacturing_ch29"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -127,7 +128,8 @@
     "manufacturing_ch25",
     "manufacturing_ch26",
     "manufacturing_ch27",
-    "manufacturing_ch28"
+    "manufacturing_ch28",
+    "manufacturing_ch29"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2274,6 +2276,94 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch28"
+   ]
+  },
+  "lab:topic/manufacturing-ch29": {
+   "ko": "출강 커리큘럼 설계 ② — 모듈 · 차시 구조와 평가",
+   "en": "Structuring sessions and designing evaluation",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:concept/sequencing-sessions": {
+   "ko": "차시 배열",
+   "en": "sequencing sessions",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:concept/artifact-chaining": {
+   "ko": "결과물 연결 설계",
+   "en": "artifact chaining",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:concept/four-levels-of-training-evaluation": {
+   "ko": "교육 평가 네 수준",
+   "en": "four levels of training evaluation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:concept/normalized-gain": {
+   "ko": "정규화 향상",
+   "en": "normalized gain",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:term/artifact-chain": {
+   "ko": "결과물 사슬",
+   "en": "artifact chain",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:term/normalized-gain": {
+   "ko": "정규화 향상",
+   "en": "normalized gain",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:work/kirk": {
+   "ko": "Evaluating Training Programs: The Four Levels",
+   "en": "Evaluating Training Programs: The Four Levels",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:work/hake": {
+   "ko": "Interactive-engagement versus traditional methods",
+   "en": "Interactive-engagement versus traditional methods",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:method/manufacturing_ch29-fly": {
+   "ko": "쉬운 성공 순서 → 결과물 사슬 → 네 층 평가 → 정규화 향상",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch29"
+   ]
+  },
+  "lab:method/manufacturing_ch29-robo": {
+   "ko": "재미있는 차시 먼저 + 만족도 설문",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch29"
    ]
   }
  }
