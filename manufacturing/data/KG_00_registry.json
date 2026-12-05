@@ -21,7 +21,8 @@
     "manufacturing_ch02",
     "manufacturing_ch03",
     "manufacturing_ch04",
-    "manufacturing_ch05"
+    "manufacturing_ch05",
+    "manufacturing_ch06"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -81,7 +82,8 @@
     "manufacturing_ch02",
     "manufacturing_ch03",
     "manufacturing_ch04",
-    "manufacturing_ch05"
+    "manufacturing_ch05",
+    "manufacturing_ch06"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -410,6 +412,94 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch05"
+   ]
+  },
+  "lab:topic/manufacturing-ch06": {
+   "ko": "재직자(현장) 교육 특성 이해 — 현장 학습자 분석과 동기 설계",
+   "en": "Adult learners on the shop floor",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:concept/andragogy": {
+   "ko": "성인 학습 원리",
+   "en": "andragogy",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:concept/learner-analysis": {
+   "ko": "학습자 분석",
+   "en": "learner analysis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:concept/scheduling-around-shifts": {
+   "ko": "교육 운영 계획",
+   "en": "scheduling around shifts",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:concept/arcs-model-of-motivation": {
+   "ko": "ARCS 모형",
+   "en": "ARCS model of motivation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:term/andragogy": {
+   "ko": "안드라고지",
+   "en": "andragogy",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:term/arcs": {
+   "ko": "ARCS",
+   "en": "arcs",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:work/knowles": {
+   "ko": "The Adult Learner: The Definitive Classic in Adult Education and Human Resource Development",
+   "en": "The Adult Learner: The Definitive Classic in Adult Education and Human Resource Development",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:work/keller": {
+   "ko": "Development and Use of the ARCS Model of Instructional Design",
+   "en": "Development and Use of the ARCS Model of Instructional Design",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:method/manufacturing_ch06-fly": {
+   "ko": "성인 학습 원리 + 학습자 카드 + 교대 회차 + ARCS",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch06"
+   ]
+  },
+  "lab:method/manufacturing_ch06-robo": {
+   "ko": "AI 원리 강의 두 시간",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch06"
    ]
   }
  }
