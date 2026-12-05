@@ -39,7 +39,8 @@
     "management_ch20",
     "management_ch21",
     "management_ch22",
-    "management_ch23"
+    "management_ch23",
+    "management_ch24"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -117,7 +118,8 @@
     "management_ch20",
     "management_ch21",
     "management_ch22",
-    "management_ch23"
+    "management_ch23",
+    "management_ch24"
    ]
   },
   "lab:work/p1": {
@@ -1833,6 +1835,78 @@
    "type": "Method",
    "pages": [
     "management_ch23"
+   ]
+  },
+  "lab:topic/management-ch24": {
+   "ko": "심화과정 종합 프로젝트 — 백오피스 업무 하나 풀 자동화",
+   "en": "Capstone: automate one back-office process",
+   "type": "Topic",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:concept/scoping-the-mvp": {
+   "ko": "MVP 범위",
+   "en": "scoping the MVP",
+   "type": "Concept",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:concept/end-to-end-design": {
+   "ko": "통합 설계",
+   "en": "end-to-end design",
+   "type": "Concept",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:concept/measuring-before-and-after": {
+   "ko": "효과 측정",
+   "en": "measuring before and after",
+   "type": "Concept",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:concept/5-minute-progress-pitch": {
+   "ko": "중간 발표",
+   "en": "5-minute progress pitch",
+   "type": "Concept",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:term/mvp": {
+   "ko": "MVP",
+   "en": "mvp",
+   "type": "Term",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:term/touch-count": {
+   "ko": "터치 수",
+   "en": "touch count",
+   "type": "Term",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:method/management_ch24-fly": {
+   "ko": "MVP 범위 + 설계도 + 세 지표",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch24"
+   ]
+  },
+  "lab:method/management_ch24-robo": {
+   "ko": "챗봇 · 대시보드 · 자동 메일 다 넣기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch24"
    ]
   }
  }
