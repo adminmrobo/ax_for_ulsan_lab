@@ -50,7 +50,8 @@
     "management_ch31",
     "management_ch32",
     "management_ch33",
-    "management_ch34"
+    "management_ch34",
+    "management_ch35"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -139,7 +140,8 @@
     "management_ch31",
     "management_ch32",
     "management_ch33",
-    "management_ch34"
+    "management_ch34",
+    "management_ch35"
    ]
   },
   "lab:work/p1": {
@@ -2215,7 +2217,8 @@
    "en": "Evaluating Training Programs: The Four Levels",
    "type": "Work",
    "pages": [
-    "management_ch28"
+    "management_ch28",
+    "management_ch35"
    ]
   },
   "lab:work/hake": {
@@ -2712,6 +2715,78 @@
    "type": "Method",
    "pages": [
     "management_ch34"
+   ]
+  },
+  "lab:topic/management-ch35": {
+   "ko": "강의 포트폴리오 ② — 성과 증거 · 강사 소개 · 공개 전 점검",
+   "en": "Completing the lecture portfolio",
+   "type": "Topic",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:concept/evidence-of-impact": {
+   "ko": "성과 증거",
+   "en": "evidence of impact",
+   "type": "Concept",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:concept/before-after-metrics": {
+   "ko": "개선 효과 계산",
+   "en": "before-after metrics",
+   "type": "Concept",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:concept/instructor-bio": {
+   "ko": "강사 소개문",
+   "en": "instructor bio",
+   "type": "Concept",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:concept/pre-release-review": {
+   "ko": "포트폴리오 점검",
+   "en": "pre-release review",
+   "type": "Concept",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:term/evidence": {
+   "ko": "성과 증거",
+   "en": "evidence",
+   "type": "Term",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:term/reduction-rate": {
+   "ko": "절감률",
+   "en": "reduction rate",
+   "type": "Term",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:method/management_ch35-fly": {
+   "ko": "증거 네 종류 + 전후 숫자 + 다섯 문장 소개 + 점검",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch35"
+   ]
+  },
+  "lab:method/management_ch35-robo": {
+   "ko": "“최고의 AI 강사” 형용사 가득",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch35"
    ]
   }
  }
