@@ -487,3 +487,144 @@ function g(){var s=['gw1','gw2','gw3'].map(function(i){return +document.getEleme
  prompts=[('하네스 품질 자가 점검 프롬프트', '아래 10개 점검 항목 기준으로 내 하네스 프롬프트를 검토해 O/X를 매기고, X 항목은 고친 문장을 제안해줘. [m6_하네스_품질체크10.csv + 내 하네스 붙여넣기]')],
  lesson='앱의 합격선은 「답이 나오나」가 아니라 「없는 것을 없다고 말하나」다. 함정 질문을 시연에 반드시 넣는다.'),
 ]
+
+# ───────────────────────── 26 재직자 교육사례 설계 ① — 중간점검 4블록
+S['26'] = [
+dict(origin='제조 교안 03 · 중간점검(슬라이드 26) — 블록 1~4', title='가상 ○○정밀(자동차 부품 200명)에 AI 도입 1page 제안 — 스타터 프롬프트와 셀프체크',
+ goal='현장 사례를 교육 콘텐츠로 바꾸는 첫 연습은 「가상 고객사 한 곳에 1page 제안을 쓰는 것」입니다. 교안의 중간점검은 네 블록으로 되어 있습니다. ① 미션 ② 가상 고객사 정보 ③ 스타터 프롬프트 ④ 셀프체크. 마지막 지시는 이 네 블록을 「하네스 프롬프트」로 바꿔 풀버전으로 출력하는 것입니다.',
+ situation='가상 ○○정밀 · 자동차 부품 · 200명 · 제조 파트 / 품질관리 파트 · AI 경험 거의 없음 · 보안 우려 있음',
+ steps=['블록 1 미션: 현재 문제 → AI 개선 업무 Top3(제조·품질관리·안전관리 + 지금까지 배운 교육 내용 중 관련된 것) → 도입 단계(진단 → 교육 → 정착) → 기대효과. 과장·환각 없이 쉬운 말로.',
+  '블록 3 스타터 프롬프트를 그대로 붙여 1차 결과를 받습니다.',
+  '아래 셀프체크 판독기에 결과 문장을 붙여 넣어 과장 표현을 먼저 걸러 냅니다.',
+  '마지막으로 네 블록을 하네스 프롬프트로 묶어 강의 제안서(1page)와 제안 메일까지 한 번에 받습니다.'],
+ html='<p><b>셀프체크 판독기</b> — AI가 쓴 제안 문장을 붙여 넣으세요. 과장 수치·보안 누락·고객 문제 연결을 표시합니다. (규칙 기반 설명용)</p>'
+  '<textarea id="mc1" rows="5" style="width:100%">○○정밀은 AI 도입으로 업무 시간을 50% 절감하고 불량을 완전히 없앨 수 있습니다. 품질관리 파트는 불량보고표를 AI로 자동 작성합니다. 도입은 진단 → 교육 → 정착 순서로 진행합니다.</textarea>'
+  '<div class="row"><button class="sb" type="button" id="mc2">셀프체크 돌리기</button></div><div class="out" id="mc3"></div>',
+ js=r'''var t=document.getElementById('mc1'),o=document.getElementById('mc3');document.getElementById('mc2').onclick=function(){var s=t.value,r=[];
+var ex=s.match(/\d+\s*%\s*(절감|단축|향상|감소)|완전히|100\s*%|획기적|혁신적으로|모든 문제/g);
+r.push(ex?'<span class="bad">✗ 과장 의심: '+ex.join(' · ')+'</span> — 「일보 작성 30분 → 10분」처럼 PoC 규모의 현실 수치로':'<span class="ok">✓ 과장 수치 없음</span>');
+r.push(/보안|유출|마스킹|가드레일|사내망/.test(s)?'<span class="ok">✓ 보안 우려를 다룸</span>':'<span class="bad">✗ 보안 언급 없음</span> — 고객사가 「보안 우려」를 말했으므로 1줄 이상 필요');
+var k=['제조','품질','안전'].filter(function(w){return s.indexOf(w)>=0});
+r.push(k.length>=2?'<span class="ok">✓ 고객 문제와 연결된 파트: '+k.join('·')+'</span>':'<span class="bad">✗ Top3이 고객사 파트(제조·품질·안전)와 약하게 연결됨</span>');
+r.push(/진단.*교육.*정착/.test(s)?'<span class="ok">✓ 도입 단계 진단 → 교육 → 정착</span>':'<span class="bad">✗ 도입 단계 순서가 보이지 않음</span>');
+o.innerHTML=r.join('<br>')};document.getElementById('mc2').click();''',
+ prompts=[('블록 3 · 스타터 프롬프트(원문)', '너는 AI 경영지원 컨설턴트다. 아래 가상 고객사 정보로 1page 제안 개요를 작성해줘.\n①현재 문제(2가지)\n②AI로 개선 가능한 업무 Top3\n③도입 단계(진단→교육→정착)\n④기대효과 (시간 환산)\n과장 없이, 고객이 이해할 쉬운 말로.\n\n[가상 고객사] ○○정밀 · 자동차 부품 200명 · 제조 파트 / 품질관리 파트 · AI 경험: 거의 없음 / 보안 우려'),
+  ('블록 4 · 셀프체크(원문)', '환각 없는 컨설팅 산출물\n□ "50% 시간 절감" 같은 과장 없는가?\n□ 보안 우려를 가볍게 덮지 않았는가?\n□ Top3이 가상 고객사 문제와 연결되는가?'),
+  ('마지막 지시(원문)', '다음의 내용을 반영해서 강의 제안서(1page) 및 제안 메일을 만드는 "하네스 프롬프트"를 적용한 "프롬프트"를 풀버전으로 출력한다. [블록 1~4 붙여넣기]')],
+ lesson='현장 사례 → 교육 콘텐츠의 첫 관문은 「과장 없는 1page」. 셀프체크를 프롬프트 안에 넣으면 AI가 스스로 걸러 낸다.'),
+]
+
+# ───────────────────────── 27 니즈 분석 — 하네스_프롬프트_03
+S['27'] = [
+dict(origin='제조 교안 03 · 2026.07.15 — 하네스_프롬프트_03 (동적 N일차 교육 커리큘럼 대응형)', title='현장 고민 다섯 줄을 N일차 교육 로드맵으로 — 하네스 6부품',
+ goal='니즈 분석의 결과는 「현장 고민」 목록입니다. 교안은 중진공 과정 커리큘럼을 참고 자료로 붙이고, 고민과 커리큘럼을 이어 주는 하네스를 짰습니다. [ROLE] [CONTEXT] [TASK] [INPUT DATA] [CONSTRAINTS] [WORKFLOW] [OUTPUT] 순서이며, 이 순서 자체가 니즈 → 콘텐츠로 가는 길입니다.',
+ situation='울산 소재 자동차 부품 중견기업(가상) · 현장 약 200명 · 사무 50명 · 일보·인수인계 업무 30%↑ · 신입 OJT 4주↑ · 설비 자동화 30% · 작업표준 종이 위주 · 첫해 PoC 규모 예산 · 보안 민감도 높음',
+ html='<p><b>니즈 → 커리큘럼 연결 표</b> — 현장 고민을 누르면 교안 커리큘럼(2일) 중 어느 과목이 받아 주는지 보입니다.</p><div class="row" id="nd"></div><div class="out" id="ndo"></div>',
+ js=r'''var N=[['일보·인수인계 업무 30%↑','1일차 10:00~12:00 제조데이터 및 Chat GPT 개요 / 현상파악과 문제정의','문제의 정의(현상-문제-원인)를 GPT로 정리 → 일보 문장 구조화'],
+['신입 OJT 4주↑','1일차 13:00~18:00 원인분석 방법(특성 요인도 · 엔지니어링 로직트리)','숙련자의 판단을 「문제 쪼개기」 그림으로 남겨 신입 교재로'],
+['작업표준 종이 위주','2일차 13:00~17:00 Chat GPT를 활용한 사전관리(사전품질 관리 · 일상예지보전)','종이 표준을 묻고 답하는 문서로 바꾸는 실습'],
+['불량 반복','2일차 09:00~12:00 창의적 아이디어 도출 및 EPS Matrix 적용(SCAMPER, (Easy) Triz)','불량 원인 표로 우선순위 → 7가지 관점 아이디어'],
+['보안 민감도 높음','모든 일차 공통 제약','「보안 및 가드레일(안전장치)」 1줄 이상 — 사내 보안망 내 운영, 민감 정보 마스킹']];
+var b=document.getElementById('nd'),o=document.getElementById('ndo');N.forEach(function(n,i){var x=document.createElement('button');x.className='sb';x.type='button';x.textContent=n[0];x.onclick=function(){[].forEach.call(b.children,function(y){y.classList.remove('on')});x.classList.add('on');o.innerHTML='<b>받아 주는 과목</b> '+n[1]+'<br><b>현장 적용 목적(쉬운 말)</b> '+n[2]};b.appendChild(x)});b.children[0].click();''',
+ prompts=[('하네스_프롬프트_03 (원문 구조 그대로)', '[ROLE] 20년 차 \'AI 제조 실무 컨설턴트\'이자 \'제조업 AX(전환) 교육 기획 전문가\'. 복잡한 AI 기술·엔지니어링 기법을 현장 작업자·경영진이 단번에 이해할 \'쉬운 말\'로 번역한다. 과장 마케팅 문구 대신 현실적·실행 가능한 현장 밀착형 제안서를 쓴다.\n[CONTEXT] 울산 소재 자동차 부품 중견기업. 일보/인수인계 업무 증가, 신입 OJT 장기화, 종이 위주 작업표준. N일차 \'AX 집합 교육\' 일정을 핵심 실행 로드맵으로 삼는다.\n[TASK] [가상 고객사 정보]와 [N일차 AX 교육 커리큘럼]으로 \'AI 도입 및 AX 교육 1page 제안 개요\'를 작성한다.\n[INPUT DATA] 지역/업종: 울산 소재 자동차 부품 제조(중견) / 인력: 현장 약 200명, 사무 50명 / 현장 고민: 일보·인수인계 업무 30%↑, 신입 OJT 4주↑, 설비 자동화 30%, 작업표준 종이 위주 / 제약: 첫해 PoC 규모 예산, 보안 민감도 높음\n[N일차 커리큘럼] (붙여넣기)\n[CONSTRAINTS] 1 쉬운 말: AI 전문용어 금지. 과목명(EPS Matrix, SCAMPER, Triz, 로직트리)은 원본 유지, 현장 적용 목적은 쉬운 말로. 2 동적 N일차: 1~N일차 표에 누락 없이. 3 수치 신뢰성: "비용 100% 절감" 같은 수치 금지, PoC 현실 수치만. 4 보안 필수: \'보안 및 가드레일(안전장치)\' 1줄 이상.\n[WORKFLOW] 현황 진단(2~3문장) → 개선 과제 Top3 → N일차 로드맵 해석(일자별 핵심 주제 + 현장 적용 목적) → 기대효과(시간·돈·리스크) → 셀프체크\n[OUTPUT] ## 📄 AI 도입 및 AX 교육 1page 제안 개요 / ① 현재 현장 문제 / ② AI 개선 가능 업무 Top3 / ③ AX 교육 로드맵 표(차수|교육 날짜|핵심 주제(원본 유지)|현장 적용 목적(쉬운 말)) + 교육 특전(불량 분석 템플릿, AI 프롬프트 카드) / ④ 기대효과 ⏱️시간 💰돈 🛡️리스크 / ✅ 셀프체크 4개',
+   '커리큘럼 자리에 다른 과정 일정을 넣으면 N일차가 자동으로 늘어납니다. 이것이 「동적 N일차」입니다.')],
+ watch=['과목명(EPS Matrix 등)까지 쉬운 말로 바꿔 버리면 원래 과정과 대조가 안 됩니다. 과목명은 원본 유지.', '현장 고민 다섯 줄 중 하나라도 로드맵에서 받는 과목이 없으면, 그 고민은 교육이 아닌 다른 해법(설비·제도)이 필요한지 따져 봅니다.'],
+ lesson='니즈 분석표는 하네스의 [INPUT DATA]가 되고, 커리큘럼은 [WORKFLOW]의 뼈대가 된다.'),
+]
+
+# ───────────────────────── 28 대상별 맞춤 — 변환 파라미터
+S['28'] = [
+dict(origin='제조 교안 03 · 2026.07.16 수정_하네스_프롬프트_01_파라미터_피드백 + 2026.07.20 변환 파라미터 재정의', title='같은 과정을 대상에 맞게 바꾸는 세 개의 다이얼',
+ goal='다른 교육과정을 우리 대상에 맞게 「변환」할 때, 교안은 프롬프트에 다이얼 세 개를 달았습니다. 처음(07.16)에는 분량 · 유사성 · 독창성이었고, 7월 20일에 강사 관점으로 <b>난이도 · 이론:실습 비중 · 수강생 참여 비중</b>으로 다시 정의했습니다. 아래 다이얼을 돌리면 프롬프트에 붙일 파라미터 블록이 만들어집니다.',
+ html='<div class="row"><label>난이도 <select id="vp1"><option value="상(전문가)">상 · 전문가</option><option value="중(실무자)" selected>중 · 실무자</option><option value="하(초보자·일반대중)">하 · 초보자</option></select></label></div>'
+  '<div class="row"><label>이론 비중 <input id="vp2" type="range" min="0" max="100" step="10" value="20"> <b id="vp2o"></b></label></div>'
+  '<div class="row"><label>수강생 참여(직접 발표) <input id="vp3" type="range" min="0" max="100" step="10" value="30"> <b id="vp3o"></b></label></div>'
+  '<pre class="ascii" id="vpo" style="white-space:pre-wrap"></pre><p class="out" id="vpm"></p>',
+ js=r'''function u(){var d=document.getElementById('vp1').value,t=+document.getElementById('vp2').value,p=+document.getElementById('vp3').value;
+document.getElementById('vp2o').textContent='이론 '+t+' : 실습 '+(100-t);document.getElementById('vp3o').textContent=p+'%';
+document.getElementById('vpo').textContent='[변환 파라미터]\n(1) 난이도: '+d+'\n(2) 이론:실습 비중 = '+t+' : '+(100-t)+'\n(3) 수강생 참여(직접 발표) 비중 = '+p+'%\n해석: 2시간 차시라면 이론 '+Math.round(120*t/100)+'분 · 실습 '+(120-Math.round(120*t/100))+'분, 그중 수강생 발표 약 '+Math.round(120*p/100)+'분';
+document.getElementById('vpm').textContent=(t>=60?'이론이 실습보다 많습니다. 재직자 대상이라면 「따라 하기」 시간이 부족해질 수 있습니다. ':'')+(d.indexOf('하')===0&&p>=50?'초보자에게 발표 비중 50% 이상은 부담이 큽니다. 조별 대표 발표로 낮추는 방법도 있습니다.':'')}
+['vp1','vp2','vp3'].forEach(function(i){document.getElementById(i).oninput=u;document.getElementById(i).onchange=u});u();''',
+ prompts=[('처음 정의(07.16) — 분량 · 유사성 · 독창성', '[변환 파라미터]\n(1) 분량 조절 0~200% (0 원본 유지, 100 2배 상세, 200 3배)\n(2) 표현·서술 유사성 0~100% (0 완전 새 문체, 100 원본 유지)\n(3) 독창성(현장 맞춤형 교체) 0~100%\n파라미터 해석 가이드라인(우선순위 독창성 > 유사성 > 분량):\n- 분량 150% = 원본 1항목당 2~3개 현장 예시(용접 불량, 조립 오차) 추가\n- 독창성 70% = 원본 70%를 \'울산 자동차 부품 현장\' 사례로 대체\n- 유사성 60% = 핵심 키워드(교과목명)만 유지, 문체는 현장 보고서 톤'),
+  ('Few-shot — 쉬운 말 번역(원문)', 'Before: "EPS Matrix 적용 및 SCAMPER 기법 활용"\nAfter: "불량 원인을 발생 빈도와 영향도에 따라 4분면으로 나누어(EPS Matrix) 우선 해결할 문제를 고르고, 기존 부품을 뒤집거나 합치는 등 7가지 관점에서 아이디어를 내는(SCAMPER) 작업"'),
+  ('구체적 제조 KPI 규칙(원문)', '"업무 효율 증가" 같은 표현 금지.\n예: "일보 작성 시간 30분 → 10분 단축", "신입 OJT 적응 기간 4주 → 2주 단축".\n리스크: 민감 정보 마스킹 등 가드레일 문구 포함.\n셀프체크 5개: 파라미터 반영 / 전문용어 쉬운 말 / 교육 시간 보존 / 구체 KPI / 보안 문구')],
+ lesson='대상이 바뀌면 내용을 새로 쓰는 게 아니라 다이얼을 돌린다. 다이얼 값은 프롬프트 안에 글로 박아 둔다.'),
+]
+
+# ───────────────────────── 29 모듈·차시 구조 — 동적 N일차 + 관광업 보너스
+S['29'] = [
+dict(origin='제조 교안 03 · 2026.07.16 — 동적 N일차 · 시간 보존 · 연결 고리 + 보너스(관광업 변환)', title='1일차 → 2일차 → N일차를 한 줄로 잇는 차시 구조',
+ goal='수정 하네스의 핵심 규칙은 세 가지입니다. <b>① 동적 N일차</b>: 일정표가 며칠이든 표에 빠짐없이. <b>② 시간 보존</b>: 10:00~12:00 같은 원래 시간을 그대로. <b>③ 연결 고리</b>: 1일차(문제 정의) → 2일차(원인 분석) → N일차(해결책 도출)를 잇는 문장 1줄 이상. 아래에서 일정을 늘리고 줄여 보며 구조가 유지되는지 확인합니다.',
+ html='<div class="row"><button class="sb" type="button" id="nd1">일차 추가</button><button class="sb" type="button" id="nd2">일차 빼기</button></div><div id="ndt"></div><p class="out" id="ndc"></p>',
+ js=r'''var D=[['10-01(목)','10:00~12:00','제조데이터 및 Chat GPT 개요 / 현상파악과 문제정의','문제 정의'],['10-01(목)','13:00~18:00','원인분석 방법(특성 요인도 · 로직트리)','원인 분석'],['10-02(금)','09:00~12:00','창의적 아이디어 도출 및 EPS Matrix 적용','해결책 도출'],['10-02(금)','13:00~17:00','Chat GPT를 활용한 사전관리','정착']],X=[['10-05(월)','09:00~12:00','현장 적용 발표(가상 추가 일차)','정착']],n=4;
+function r(){var a=D.concat(X).slice(0,n),h='<table><thead><tr><th>차수</th><th>날짜</th><th>시간(원본 보존)</th><th>핵심 주제(원본 유지)</th><th>단계</th></tr></thead><tbody>';
+a.forEach(function(x,i){h+='<tr><td>'+(i+1)+'</td><td>'+x[0]+'</td><td>'+x[1]+'</td><td>'+x[2]+'</td><td>'+x[3]+'</td></tr>'});document.getElementById('ndt').innerHTML=h+'</tbody></table>';
+var st=a.map(function(x){return x[3]}).filter(function(v,i,s){return s.indexOf(v)===i});document.getElementById('ndc').innerHTML='연결 고리: '+st.join(' → ')+(st.indexOf('해결책 도출')<0?' <span class="bad">· 해결책 도출 차수가 빠져 사슬이 끊깁니다</span>':' <span class="ok">· 사슬 유지</span>')}
+document.getElementById('nd1').onclick=function(){if(n<5)n++;r()};document.getElementById('nd2').onclick=function(){if(n>1)n--;r()};r();''',
+ prompts=[('동적 N일차 규칙(원문 요약)', '- 동적 N일차: 입력된 커리큘럼의 1~N일차를 표에 누락 없이 모두 반영한다.\n- 시간 보존: 10:00~12:00 등 원래 교육 시간을 바꾸지 않는다.\n- 1일차(문제 정의) → 2일차(원인 분석) → N일차(해결책 도출)의 연결 고리를 1줄 이상 서술한다.\n- 셀프체크 5개: 파라미터 반영 / 전문용어 쉬운 말 / 교육 시간 보존 / 구체 KPI / 보안 문구'),
+  ('보너스 — 다른 산업(관광업)으로 바꿀 때 묻는 프롬프트', '위 하네스 프롬프트를 제조업이 아닌 관광업(울산 관광 안내·숙박) 교육과정에 쓰려고 한다. [ROLE] [CONTEXT] [INPUT DATA] [CONSTRAINTS] 중 바꿔야 할 줄만 골라 수정본을 보여 주고, 제조 전용 용어(불량, OJT, 작업표준, EPS Matrix)가 남아 있으면 표시해줘.',
+   '교안의 보너스 과제입니다. 바뀌는 곳은 역할 · 현장 고민 · KPI 세 군데이고, 워크플로와 셀프체크는 그대로 둡니다.')],
+ lesson='차시 구조는 「표 + 연결 고리 1줄」. 일차 수가 바뀌어도 고리가 끊기지 않으면 과정이 선다.'),
+]
+
+# ───────────────────────── 30 AI 교안 제작 ① — PDF→MD 하네스
+S['30'] = [
+dict(origin='제조 교안 03 · 2026.07.20 — 강의 PDF 슬라이드를 md로 뽑는 하네스 프롬프트(요구사항 3개)', title='5~70쪽 강의 PDF를 슬라이드 재료(MD)로 — 요구사항부터 적는다',
+ goal='교안 슬라이드 초안을 AI로 만들 때, 교안은 먼저 기존 PDF를 MD로 뽑아 「재료 창고」를 만듭니다. 요구사항은 세 줄입니다. <b>#1</b> PDF 분량이 5~70쪽으로 들쑥날쑥 <b>#2</b> 강의 제목·주제 범위가 매우 넓음 <b>#3</b> 나중에 슬라이드 작성에 쓰도록 MD로 최대한 저장. 그 다음 「실제 적용 전체」와 「분량 축소 4page」 두 버전을 뽑습니다.',
+ html='<p><b>분량 계산기</b> — PDF 쪽수에 따라 MD를 어떻게 나눌지 (설명용 기준: 쪽당 MD 소제목 1개, 20쪽마다 파일 1개)</p><div class="row"><label>PDF 쪽수 <input id="pm1" type="range" min="5" max="70" value="26"> <b id="pm2"></b></label></div><p class="out" id="pm3"></p>',
+ js=r'''function f(){var p=+document.getElementById('pm1').value,k=Math.ceil(p/20);document.getElementById('pm2').textContent=p+'쪽';document.getElementById('pm3').innerHTML='전체판: MD 파일 '+k+'개 · 소제목 약 '+p+'개 (쪽 번호 보존)<br>축소판: 4page 분량 → 쪽당 평균 '+(p/4).toFixed(1)+'쪽을 1쪽으로 압축'+(p>40?' <span class="bad">· 40쪽 넘으면 한 번에 넣지 말고 나눠서 요청</span>':'')}document.getElementById('pm1').oninput=f;f();''',
+ prompts=[('PDF → MD 하네스 프롬프트 (요구사항 #1~#3을 하네스로 옮긴 형태)', '[ROLE] 너는 강의 PDF를 슬라이드 재료로 정리하는 교안 편집자다.\n[요구사항]\n#1 PDF 분량은 5~70페이지로 유동적이다. 분량이 커도 쪽을 건너뛰지 말고, 쪽 번호를 MD 소제목에 남긴다.\n#2 강의 제목과 주제 범위가 매우 넓다. 첫 줄에 강의 제목 · 대상 · 핵심 메시지 3개를 먼저 뽑는다.\n#3 나중에 슬라이드 작성에 쓰도록 MD로 최대한 저장한다. 표는 MD 표로, 그림은 [그림: 설명]으로, 프롬프트 예시는 코드 블록으로 남긴다.\n[OUTPUT] ① 실제 적용 전체본 ② 분량 축소 4page본\n[셀프체크] 빠진 쪽 없음 / 표·프롬프트 원문 보존 / 원문에 없는 수치 추가 없음')],
+ watch=['PDF에 들어 있는 비밀번호·키·개인 연락처는 MD로 옮기지 않습니다.', '축소판에서 숫자를 반올림했다면 「약」을 붙여 원문과 구분합니다.'],
+ lesson='슬라이드 초안의 질은 재료 창고(MD)의 질을 넘지 못한다. 먼저 빠짐없이 뽑고, 그 다음 줄인다.'),
+]
+
+# ───────────────────────── 31 AI 교안 제작 ② — 4블록 실습과 레고블록 응용
+S['31'] = [
+dict(origin='제조 교안 11 · 병목 강의안 「BRING IT HOME — 3가지 응용 강의 / 컨설팅 아이디어(변형 가능한 레고블록)」 + 강의 체크리스트', title='실습 예제는 4블록 레고 — 더미데이터 → 질문 → 내 답 → AI 검증',
+ goal='병목 강의의 실습은 언제나 네 블록입니다. <b>① 더미데이터 ② 질문 ③ 내 답 ④ AI 검증</b>. 이 네 블록을 그대로 두고 변수만 바꾸면 새 실습 예제가 됩니다. 교안은 세 가지 응용을 제시합니다.',
+ html='<table><thead><tr><th>응용</th><th>무엇을 바꾸나</th><th>학습자 역량</th><th>현장 질문</th></tr></thead><tbody>'
+  '<tr><td>① 우리 회사 공정으로</td><td>실제 라인의 5개 공정에 자신의 데이터를 넣고 같은 4블록으로 다시 짠다</td><td>중급</td><td>「우리 라인은 5개가 아니라 8개인데?」 → 길이만 늘려 같은 구조로 가능</td></tr>'
+  '<tr><td>② 다른 지역으로 재사용</td><td>변수 [업종N]만 바꾼다. 예) 부산 조선, 여수 석유화학, 포항 철강</td><td>입문~중급</td><td>「울산 6대 → 포항 철강 4대」처럼 변수 3개만 바꾸면 새 강의안</td></tr>'
+  '<tr><td>③ 현장 컨설팅 도구로</td><td>중소 제조 현장 방문 시 「5개 지표 표만 채워 주세요」 워크시트를 주고 1주 후 진단을 함께 본다</td><td>응용</td><td>「한 장 진단표 + 한 번 현장 Walk」 = 첫 회의에서 바로 가치 전달</td></tr></tbody></table>'
+  '<p style="margin-top:10px"><b>변수 3개 바꾸기</b></p><div class="row"><label>지역 <input id="lg1" value="포항" style="width:5em"></label><label>업종 수 <input id="lg2" type="number" value="4" min="1" max="8" style="width:4em"></label><label>대표 업종 <input id="lg3" value="철강" style="width:6em"></label></div><pre class="ascii" id="lgo" style="white-space:pre-wrap"></pre>'
+  '<p><b>강의 체크리스트(원문)</b></p><div id="lgc"></div><p class="out" id="lgco"></p>',
+ js=r'''function g(){var a=document.getElementById('lg1').value,n=document.getElementById('lg2').value,c=document.getElementById('lg3').value;document.getElementById('lgo').textContent='이 병목 강의안의 [지역]=울산 → '+a+', [업종 수]=6 → '+n+', [대표 업종] → '+c+'(으)로 바꿔서\n같은 4블록(더미데이터 → 질문 → 내 답 → AI 검증) 구조의 실습을 다시 짜줘.\n더미데이터는 공정 5개 · 5개 지표(사이클타임, 가동률, WIP, 불량률, 교체시간)로 하고 가상 데이터임을 표기해줘.'}['lg1','lg2','lg3'].forEach(function(i){document.getElementById(i).oninput=g});g();
+var C=['병목의 비유·정의를 한 문장으로 설명할 수 있다','5개 신호의 차이를 알고 ①②③을 함께 본다','TOC 5단계 이름을 풀어서 말할 수 있다','3가지 흔한 착각(가장 바쁜 곳=병목 등)을 안다','6개 업종의 특성을 한 줄씩 설명할 수 있다','4블록 실습 진행(더미데이터→질문→내 답→AI 검증)을 실습했다','향상·반복의 의미를 안다 (한 번으로 끝나지 않음)'],b=document.getElementById('lgc');
+C.forEach(function(q){var l=document.createElement('label');l.style.display='block';l.innerHTML='<input type="checkbox"> '+q;l.querySelector('input').onchange=h;b.appendChild(l)});function h(){var k=b.querySelectorAll('input:checked').length;document.getElementById('lgco').textContent=k+' / '+C.length+(k===C.length?' — 모두 체크되면 오늘부터 「데이터로 병목을 짚어내는」 사람입니다.':'')}h();''',
+ lesson='좋은 실습 예제는 새로 짜는 게 아니라 레고처럼 갈아 끼운다. 블록 순서(내 답이 먼저, AI 검증이 나중)는 절대 바꾸지 않는다.'),
+]
+
+# ───────────────────────── 32 실습 데이터셋 구축 — M6 확장 워크시트
+S['32'] = [
+dict(origin='제조 교안 M6 · 실습 3 「우리 회사 버전 확장」 + 실습 CSV m6_확장_병목워크시트', title='우리 회사 5개 공정 워크시트를 채우고, Claude에 병목 실습 CSV를 주문하기',
+ goal='M6의 실습 3은 실습 데이터를 「직접 만드는」 단계입니다. ① 워크시트(공정 5개 × 지표 5개)를 채우고 ② Claude에 병목을 심은 150행 이하 CSV를 주문하고 ③ 그 CSV로 M3 프롬프트 A~C를 다시 돌려 판독 3단계가 내 데이터에서도 작동하는지 봅니다. 아래 워크시트는 교안 CSV의 빈 양식 그대로이며, 값을 넣으면 실질 시간(사이클타임 ÷ 가동률)으로 1차 병목을 바로 짚습니다.',
+ html='<div id="ws"></div><p class="out" id="wso"></p><p><b>Claude 주문서</b> (워크시트에서 자동 작성)</p><pre class="ascii" id="wsp" style="white-space:pre-wrap"></pre>',
+ js=('var H=%s,R=%s;' % (J(list(_rows('m6_확장_병목워크시트')[0].keys())), J([r['공정명'] for r in _rows('m6_확장_병목워크시트')]))) + r'''var EX=[[42,92,6,0.8,15],[55,90,9,1.1,20],[48,70,24,0.9,25],[40,93,5,1.5,12],[30,95,3,0.4,10]];
+var h='<div class="row"><label>업종 <input id="wsi" value="자동차부품" style="width:7em"></label><label>병목을 심을 공정 <select id="wsb"></select></label><button class="sb" type="button" id="wse">예시값 채우기</button></div><table><thead><tr>'+H.map(function(x){return '<th>'+x.replace(/_/g,' ')+'</th>'}).join('')+'</tr></thead><tbody>';
+R.forEach(function(r,i){h+='<tr><td><input data-r="'+i+'" data-c="0" value="'+r+'" style="width:5em"></td>';for(var c=1;c<H.length;c++)h+='<td><input type="number" data-r="'+i+'" data-c="'+c+'" style="width:4.5em"></td>';h+='</tr>'});
+document.getElementById('ws').innerHTML=h+'</tbody></table>';var root=document.getElementById('ws');
+function v(r,c){var e=root.querySelector('input[data-r="'+r+'"][data-c="'+c+'"]');return e?e.value:''}
+function u(){var s=document.getElementById('wsb'),cur=s.value;s.innerHTML=R.map(function(_,i){return '<option value="'+i+'">'+(v(i,0)||('공정'+(i+1)))+'</option>'}).join('');if(cur)s.value=cur;
+var t=R.map(function(_,i){var ct=parseFloat(v(i,1)),up=parseFloat(v(i,2));return isFinite(ct)&&isFinite(up)&&up>0?ct/(up/100):null}),ok=t.filter(function(x){return x!==null});
+var o=document.getElementById('wso');if(ok.length<2){o.textContent='사이클타임과 가동률을 두 공정 이상 채우면 실질 시간을 계산합니다.'}else{var m=t.indexOf(Math.max.apply(null,ok)),w=R.map(function(_,i){return parseFloat(v(i,3))||0}),wi=w.indexOf(Math.max.apply(null,w));
+o.innerHTML='실질 시간: '+t.map(function(x,i){return (v(i,0)||'공정'+(i+1))+' '+(x===null?'—':x.toFixed(1)+'초')}).join(' · ')+'<br><b>1차 병목 후보: '+v(m,0)+'</b>'+(w[wi]>0?(wi===m?' · 이 공정 앞 대기 WIP도 가장 많아 단서가 겹칩니다':' · WIP(앞 대기) 최대 위치: '+v(wi,0)+' — 단서가 엇갈리면 가동률·교체시간을 다시 확인'):'')+' (입력값 기준 계산)'}
+document.getElementById('wsp').textContent='generate_practice_data.py를 참고해서, '+document.getElementById('wsi').value+'의 ['+R.map(function(_,i){return v(i,0)}).join(', ')+'] 라인용 병목 실습 CSV를 150행 이하로 만들어줘. 병목은 ['+v(+s.value,0)+']에 심고 가상 데이터 고지를 포함해줘.'}
+root.oninput=u;document.getElementById('wsi').oninput=u;document.getElementById('wsb').onchange=u;
+document.getElementById('wse').onclick=function(){EX.forEach(function(r,i){r.forEach(function(x,c){root.querySelector('input[data-r="'+i+'"][data-c="'+(c+1)+'"]').value=x})});u()};u();''',
+ prompts=[('Claude 주문 프롬프트(원문)', 'generate_practice_data.py를 참고해서, [업종명]의 [공정 5개] 라인용 병목 실습 CSV를 150행 이하로 만들어줘. 병목은 [공정명]에 심고 가상 데이터 고지를 포함해줘.', '예시값 채우기의 숫자는 설명용 예시값입니다.'),
+  ('생성 후 — M3 프롬프트 A~C 재실행', 'A) 각 공정의 사이클타임을 큰 순서로 정렬해줘.\nB) 가동률을 반영한 실질 시간(사이클타임 ÷ 가동률)으로 다시 정렬해줘.\nC) WIP가 가장 많이 쌓인 공정과 그 다음 공정의 관계를 설명해줘.\n[생성된 CSV 붙여넣기]')],
+ watch=['실제 회사 숫자를 그대로 쓰지 말고 범위만 비슷하게 바꾼 가상 값으로 만듭니다.', '심어 둔 병목을 AI 분석이 다시 찾아내는지 확인해야 데이터셋이 「결론이 재현되는」 교재가 됩니다.'],
+ lesson='실습 데이터는 「심은 답이 다시 찾아지는가」로 검수한다. 찾아지지 않으면 데이터가 아니라 신호 설계를 고친다.'),
+]
+
+# ───────────────────────── 41 수료 — M6 수료 자가 진단
+S['41'] = [
+dict(origin='제조 교안 M6 · 실습 4 「수료 자가 진단 · 실행 선언」 + 실습 CSV m6_수료체크10', title='수료 자가 진단 10항목 — 8개 이상이면 수료, 모자라면 해당 모듈로',
+ goal='특화 과정의 마지막 실습입니다. 10항목에 O/X를 체크합니다. 8개 이상이면 수료이고, 미달 항목은 해당 모듈(M2~M5) 실습으로 복습합니다. 마지막으로 「이번 주 실행 계획 3줄」을 써서 조별로 나눕니다.',
+ html='<div id="sc"></div><p class="out" id="sco"></p><p><b>이번 주 실행 계획 3줄</b></p><textarea id="scp" rows="3" style="width:100%" placeholder="1) 2) 3)"></textarea>',
+ js=('var Q=%s;' % J([r['수료항목'] for r in _rows('m6_수료체크10')])) + r'''var M=['M2','M2','M2','M1','M3','M4','M4','M5','M6','M3~M5'],b=document.getElementById('sc');
+Q.forEach(function(q,i){var l=document.createElement('label');l.style.display='block';l.innerHTML='<input type="checkbox"> '+(i+1)+'. '+q;l.querySelector('input').onchange=c;b.appendChild(l)});
+function c(){var on=[].slice.call(b.querySelectorAll('input')).map(function(x){return x.checked}),n=on.filter(Boolean).length,miss=[];on.forEach(function(x,i){if(!x)miss.push((i+1)+'번 → '+M[i])});
+document.getElementById('sco').innerHTML=n+' / 10 · '+(n>=8?'<span class="ok">수료 기준 충족</span>':'<span class="bad">수료 기준(8개)까지 '+(8-n)+'개</span>')+(miss.length?'<br>복습 안내: '+miss.join(' · '):'')}c();''',
+ lesson='수료는 끝이 아니라 「이번 주 실행 3줄」의 시작이다.'),
+]
