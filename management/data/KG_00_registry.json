@@ -42,7 +42,8 @@
     "management_ch23",
     "management_ch24",
     "management_ch25",
-    "management_ch26"
+    "management_ch26",
+    "management_ch27"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -123,7 +124,8 @@
     "management_ch23",
     "management_ch24",
     "management_ch25",
-    "management_ch26"
+    "management_ch26",
+    "management_ch27"
    ]
   },
   "lab:work/p1": {
@@ -2055,6 +2057,78 @@
    "type": "Method",
    "pages": [
     "management_ch26"
+   ]
+  },
+  "lab:topic/management-ch27": {
+   "ko": "강의 커리큘럼 설계 ① — 대상별 맞춤 교육과정",
+   "en": "Designing courses for different audiences",
+   "type": "Topic",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:concept/audience-segments": {
+   "ko": "대상 세분화",
+   "en": "audience segments",
+   "type": "Concept",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:concept/course-mix-by-audience": {
+   "ko": "과정 구성",
+   "en": "course mix by audience",
+   "type": "Concept",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:concept/course-proposal": {
+   "ko": "과정 기획서",
+   "en": "course proposal",
+   "type": "Concept",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:concept/outcome-based-titles": {
+   "ko": "과정 이름 짓기",
+   "en": "outcome-based titles",
+   "type": "Concept",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:term/audience-segmentation": {
+   "ko": "대상 세분화",
+   "en": "audience segmentation",
+   "type": "Term",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:term/course-proposal": {
+   "ko": "과정 기획서",
+   "en": "course proposal",
+   "type": "Term",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:method/management_ch27-fly": {
+   "ko": "대상 나누기 + 대상별 구성 + 기획서 + 결과형 이름",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch27"
+   ]
+  },
+  "lab:method/management_ch27-robo": {
+   "ko": "같은 과정을 길이만 줄여 모두에게",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch27"
    ]
   }
  }
