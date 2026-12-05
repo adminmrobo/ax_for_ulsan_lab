@@ -25,7 +25,8 @@
     "common_ch06",
     "common_ch07",
     "common_ch08",
-    "common_ch09"
+    "common_ch09",
+    "common_ch10"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -430,7 +431,8 @@
    "type": "Work",
    "pages": [
     "common_ch04",
-    "common_ch09"
+    "common_ch09",
+    "common_ch10"
    ]
   },
   "lab:method/common_ch04-fly": {
@@ -937,6 +939,102 @@
    "type": "Method",
    "pages": [
     "common_ch09"
+   ]
+  },
+  "lab:topic/common-ch10": {
+   "ko": "음악 생성 AI 이해 및 실습",
+   "en": "Music generation AI",
+   "type": "Topic",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:concept/tempo-and-track-length": {
+   "ko": "템포와 곡 길이",
+   "en": "tempo and track length",
+   "type": "Concept",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:concept/building-a-music-prompt": {
+   "ko": "음악 프롬프트 구성",
+   "en": "building a music prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:concept/simple-mode-vs-custom-mode": {
+   "ko": "Simple 모드와 Custom 모드",
+   "en": "simple mode vs custom mode",
+   "type": "Concept",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:concept/refining-a-music-prompt": {
+   "ko": "음악 프롬프트 최적화",
+   "en": "refining a music prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:concept/exporting-and-using-generated-music": {
+   "ko": "생성 음악의 실무 적용",
+   "en": "exporting and using generated music",
+   "type": "Concept",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:term/bpm": {
+   "ko": "BPM",
+   "en": "bpm",
+   "type": "Term",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:term/structure-tag": {
+   "ko": "구성 꼬리표",
+   "en": "structure tag",
+   "type": "Term",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:term/fade-out": {
+   "ko": "페이드아웃",
+   "en": "fade out",
+   "type": "Term",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:work/n10": {
+   "ko": "공통과정 10회차 실습 자료 — 음악 생성 예시 지시서",
+   "en": "공통과정 10회차 실습 자료 — 음악 생성 예시 지시서",
+   "type": "Work",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:method/common_ch10-fly": {
+   "ko": "가사 · 빠르기 고정, 장르만 바꾸기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch10"
+   ]
+  },
+  "lab:method/common_ch10-robo": {
+   "ko": "가사 · 빠르기 · 장르 다 바꾸기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch10"
    ]
   }
  }
