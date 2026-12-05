@@ -44,7 +44,8 @@
     "management_ch25",
     "management_ch26",
     "management_ch27",
-    "management_ch28"
+    "management_ch28",
+    "management_ch29"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -127,7 +128,8 @@
     "management_ch25",
     "management_ch26",
     "management_ch27",
-    "management_ch28"
+    "management_ch28",
+    "management_ch29"
    ]
   },
   "lab:work/p1": {
@@ -2227,6 +2229,78 @@
    "type": "Method",
    "pages": [
     "management_ch28"
+   ]
+  },
+  "lab:topic/management-ch29": {
+   "ko": "AI 활용 교안 제작 ① — 강의 슬라이드 초안",
+   "en": "Drafting lecture slides with AI",
+   "type": "Topic",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:concept/assertion-titles": {
+   "ko": "메시지 제목",
+   "en": "assertion titles",
+   "type": "Concept",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:concept/session-to-slide-list": {
+   "ko": "슬라이드 구성",
+   "en": "session to slide list",
+   "type": "Concept",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:concept/slide-drafting-prompt": {
+   "ko": "교안 초안 지시",
+   "en": "slide drafting prompt",
+   "type": "Concept",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:concept/slide-count-from-time": {
+   "ko": "분량 계산",
+   "en": "slide count from time",
+   "type": "Concept",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:term/assertion-title": {
+   "ko": "메시지 제목",
+   "en": "assertion title",
+   "type": "Term",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:term/speaker-notes": {
+   "ko": "발표자 노트",
+   "en": "speaker notes",
+   "type": "Term",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:method/management_ch29-fly": {
+   "ko": "메시지 제목 + 흐름 목록 + 지시서 + 장수 계산",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch29"
+   ]
+  },
+  "lab:method/management_ch29-robo": {
+   "ko": "“AI 교육 슬라이드 30장 만들어 줘”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch29"
    ]
   }
  }
