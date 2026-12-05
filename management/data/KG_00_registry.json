@@ -23,7 +23,8 @@
     "management_ch04",
     "management_ch05",
     "management_ch06",
-    "management_ch07"
+    "management_ch07",
+    "management_ch08"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -85,7 +86,8 @@
     "management_ch04",
     "management_ch05",
     "management_ch06",
-    "management_ch07"
+    "management_ch07",
+    "management_ch08"
    ]
   },
   "lab:work/p1": {
@@ -600,6 +602,78 @@
    "type": "Method",
    "pages": [
     "management_ch07"
+   ]
+  },
+  "lab:topic/management-ch08": {
+   "ko": "단기 교육 설계 기초 ② — 7 · 14 · 21시간 구조화",
+   "en": "Structuring 7/14/21-hour courses",
+   "type": "Topic",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:concept/hours-to-sessions": {
+   "ko": "차시 계산",
+   "en": "hours to sessions",
+   "type": "Concept",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:concept/sequencing": {
+   "ko": "계열화",
+   "en": "sequencing",
+   "type": "Concept",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:concept/lesson-plan": {
+   "ko": "차시 설계",
+   "en": "lesson plan",
+   "type": "Concept",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:concept/scaling-a-course": {
+   "ko": "과정 확장",
+   "en": "scaling a course",
+   "type": "Concept",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:term/session-unit": {
+   "ko": "차시",
+   "en": "session unit",
+   "type": "Term",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:term/sequencing": {
+   "ko": "계열화",
+   "en": "sequencing",
+   "type": "Term",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:method/management_ch08-fly": {
+   "ko": "응용 + 내 업무 프로젝트",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch08"
+   ]
+  },
+  "lab:method/management_ch08-robo": {
+   "ko": "도구 · 주제 두 배",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch08"
    ]
   }
  }
