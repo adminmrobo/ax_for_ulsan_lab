@@ -49,7 +49,8 @@
     "management_ch30",
     "management_ch31",
     "management_ch32",
-    "management_ch33"
+    "management_ch33",
+    "management_ch34"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -137,7 +138,8 @@
     "management_ch30",
     "management_ch31",
     "management_ch32",
-    "management_ch33"
+    "management_ch33",
+    "management_ch34"
    ]
   },
   "lab:work/p1": {
@@ -2638,6 +2640,78 @@
    "type": "Method",
    "pages": [
     "management_ch33"
+   ]
+  },
+  "lab:topic/management-ch34": {
+   "ko": "강의 포트폴리오 ① — 교안 · 자료 · 커리큘럼 정리",
+   "en": "Building a lecture portfolio (1)",
+   "type": "Topic",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:concept/portfolio-structure": {
+   "ko": "포트폴리오 구성",
+   "en": "portfolio structure",
+   "type": "Concept",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:concept/file-naming-convention": {
+   "ko": "파일 명명 규칙",
+   "en": "file naming convention",
+   "type": "Concept",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:concept/curriculum-map": {
+   "ko": "커리큘럼 지도",
+   "en": "curriculum map",
+   "type": "Concept",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:concept/selecting-showcase-materials": {
+   "ko": "대표 자료 선정",
+   "en": "selecting showcase materials",
+   "type": "Concept",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:term/lecture-portfolio": {
+   "ko": "강의 포트폴리오",
+   "en": "lecture portfolio",
+   "type": "Term",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:term/practice-ratio": {
+   "ko": "실습 비율",
+   "en": "practice ratio",
+   "type": "Term",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:method/management_ch34-fly": {
+   "ko": "네 묶음 + 이름 규칙 + 커리큘럼 지도 + 대표 자료 3~5개",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch34"
+   ]
+  },
+  "lab:method/management_ch34-robo": {
+   "ko": "파일 87개 전부 압축",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch34"
    ]
   }
  }
