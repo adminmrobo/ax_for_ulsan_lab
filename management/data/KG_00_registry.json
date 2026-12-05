@@ -51,7 +51,8 @@
     "management_ch32",
     "management_ch33",
     "management_ch34",
-    "management_ch35"
+    "management_ch35",
+    "management_ch36"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -141,7 +142,8 @@
     "management_ch32",
     "management_ch33",
     "management_ch34",
-    "management_ch35"
+    "management_ch35",
+    "management_ch36"
    ]
   },
   "lab:work/p1": {
@@ -2787,6 +2789,78 @@
    "type": "Method",
    "pages": [
     "management_ch35"
+   ]
+  },
+  "lab:topic/management-ch36": {
+   "ko": "Demo Day 리허설 — 모의강의 1차",
+   "en": "Mock lecture, round 1",
+   "type": "Topic",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:concept/scoping-a-short-demo": {
+   "ko": "시연 범위 정하기",
+   "en": "scoping a short demo",
+   "type": "Concept",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:concept/segment-timing-log": {
+   "ko": "시간 기록",
+   "en": "segment timing log",
+   "type": "Concept",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:concept/handling-q-a": {
+   "ko": "질의응답",
+   "en": "handling Q&A",
+   "type": "Concept",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:concept/aggregating-rater-scores": {
+   "ko": "평가 점수 종합",
+   "en": "aggregating rater scores",
+   "type": "Concept",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:term/mock-lecture": {
+   "ko": "모의강의",
+   "en": "mock lecture",
+   "type": "Term",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:term/score-range": {
+   "ko": "점수 차이",
+   "en": "score range",
+   "type": "Term",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:method/management_ch36-fly": {
+   "ko": "다섯 구간 설계 + 시간 기록판 + 질문 대응 + 점수 읽기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch36"
+   ]
+  },
+  "lab:method/management_ch36-robo": {
+   "ko": "50분 내용을 세 배 빨리",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch36"
    ]
   }
  }
