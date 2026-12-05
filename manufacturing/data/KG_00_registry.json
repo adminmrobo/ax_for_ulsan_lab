@@ -20,7 +20,8 @@
     "manufacturing_ch01",
     "manufacturing_ch02",
     "manufacturing_ch03",
-    "manufacturing_ch04"
+    "manufacturing_ch04",
+    "manufacturing_ch05"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -79,7 +80,8 @@
     "manufacturing_ch01",
     "manufacturing_ch02",
     "manufacturing_ch03",
-    "manufacturing_ch04"
+    "manufacturing_ch04",
+    "manufacturing_ch05"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -328,6 +330,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch04"
+   ]
+  },
+  "lab:topic/manufacturing-ch05": {
+   "ko": "RAG · 자동화 워크플로우 입문 — 문서에서 찾아 답하고, 흐름으로 잇기",
+   "en": "RAG and automation workflows",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:concept/when-to-use-rag": {
+   "ko": "RAG 적용 판단",
+   "en": "when to use RAG",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:concept/rag-pipeline": {
+   "ko": "RAG 파이프라인",
+   "en": "RAG pipeline",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:concept/chunking": {
+   "ko": "청크 크기",
+   "en": "chunking",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:concept/automation-workflow": {
+   "ko": "워크플로우 설계",
+   "en": "automation workflow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:term/rag": {
+   "ko": "RAG",
+   "en": "rag",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:term/trigger": {
+   "ko": "트리거",
+   "en": "trigger",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:work/lewis": {
+   "ko": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "en": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:method/manufacturing_ch05-fly": {
+   "ko": "RAG 판단 + 여섯 걸음 + 조각 계산 + 예외 있는 흐름",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch05"
+   ]
+  },
+  "lab:method/manufacturing_ch05-robo": {
+   "ko": "매뉴얼 300쪽 통째로",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch05"
    ]
   }
  }
