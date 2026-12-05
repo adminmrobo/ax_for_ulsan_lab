@@ -28,7 +28,8 @@
     "management_ch09",
     "management_ch10",
     "management_ch11",
-    "management_ch12"
+    "management_ch12",
+    "management_ch13"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -95,7 +96,8 @@
     "management_ch09",
     "management_ch10",
     "management_ch11",
-    "management_ch12"
+    "management_ch12",
+    "management_ch13"
    ]
   },
   "lab:work/p1": {
@@ -977,7 +979,8 @@
    "en": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
    "type": "Work",
    "pages": [
-    "management_ch12"
+    "management_ch12",
+    "management_ch13"
    ]
   },
   "lab:method/management_ch12-fly": {
@@ -994,6 +997,78 @@
    "type": "Method",
    "pages": [
     "management_ch12"
+   ]
+  },
+  "lab:topic/management-ch13": {
+   "ko": "문서 자동화 실무 ③ — 사내 문서 RAG 챗봇",
+   "en": "Building an internal-docs chatbot",
+   "type": "Topic",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:concept/preparing-documents": {
+   "ko": "지식 베이스 준비",
+   "en": "preparing documents",
+   "type": "Concept",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:concept/assembling-the-bot": {
+   "ko": "챗봇 구성",
+   "en": "assembling the bot",
+   "type": "Concept",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:concept/testing-before-launch": {
+   "ko": "챗봇 평가",
+   "en": "testing before launch",
+   "type": "Concept",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:concept/operate-and-improve": {
+   "ko": "운영 순환",
+   "en": "operate and improve",
+   "type": "Concept",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:term/knowledge-base": {
+   "ko": "지식 베이스",
+   "en": "knowledge base",
+   "type": "Term",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:term/system-prompt": {
+   "ko": "시스템 지시",
+   "en": "system prompt",
+   "type": "Term",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:method/management_ch13-fly": {
+   "ko": "문서 손질 + 열 문제 시험 + 매달 보강",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch13"
+   ]
+  },
+  "lab:method/management_ch13-robo": {
+   "ko": "파일 다 올리고 바로 공개",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch13"
    ]
   }
  }
