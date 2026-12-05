@@ -40,7 +40,8 @@
     "management_ch21",
     "management_ch22",
     "management_ch23",
-    "management_ch24"
+    "management_ch24",
+    "management_ch25"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -119,7 +120,8 @@
     "management_ch21",
     "management_ch22",
     "management_ch23",
-    "management_ch24"
+    "management_ch24",
+    "management_ch25"
    ]
   },
   "lab:work/p1": {
@@ -1907,6 +1909,78 @@
    "type": "Method",
    "pages": [
     "management_ch24"
+   ]
+  },
+  "lab:topic/management-ch25": {
+   "ko": "재직자 교육사례 설계 ① — 현업 사례 발굴과 니즈 분석",
+   "en": "Finding cases and analyzing training needs",
+   "type": "Topic",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:concept/what-makes-a-good-case": {
+   "ko": "사례 선정",
+   "en": "what makes a good case",
+   "type": "Concept",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:concept/is-training-the-answer": {
+   "ko": "니즈 분석",
+   "en": "is training the answer?",
+   "type": "Concept",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:concept/interviews-and-prioritization": {
+   "ko": "니즈 수집 · 우선순위",
+   "en": "interviews and prioritization",
+   "type": "Concept",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:concept/case-card": {
+   "ko": "사례 문서화",
+   "en": "case card",
+   "type": "Concept",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:term/needs-analysis": {
+   "ko": "니즈 분석",
+   "en": "needs analysis",
+   "type": "Term",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:term/case-card": {
+   "ko": "사례 카드",
+   "en": "case card",
+   "type": "Term",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:method/management_ch25-fly": {
+   "ko": "원인 가르기 + 인터뷰 + 우선순위 + 사례 카드",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch25"
+   ]
+  },
+  "lab:method/management_ch25-robo": {
+   "ko": "요청 받자마자 일반 AI 강의안",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch25"
    ]
   }
  }
