@@ -23,7 +23,8 @@
     "common_ch04",
     "common_ch05",
     "common_ch06",
-    "common_ch07"
+    "common_ch07",
+    "common_ch08"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -539,7 +540,8 @@
    "type": "Work",
    "pages": [
     "common_ch05",
-    "common_ch07"
+    "common_ch07",
+    "common_ch08"
    ]
   },
   "lab:work/kojima": {
@@ -748,6 +750,102 @@
    "type": "Method",
    "pages": [
     "common_ch07"
+   ]
+  },
+  "lab:topic/common-ch08": {
+   "ko": "Claude 및 Google Gemini 실습",
+   "en": "Comparing Claude, Gemini and other assistants",
+   "type": "Topic",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:concept/conversational-ai-service-landscape": {
+   "ko": "대화형 AI 서비스 비교",
+   "en": "conversational AI service landscape",
+   "type": "Concept",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:concept/blind-side-by-side-evaluation": {
+   "ko": "블라인드 비교 평가",
+   "en": "blind side-by-side evaluation",
+   "type": "Concept",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:concept/tool-specific-prompting-tips": {
+   "ko": "도구별 프롬프트 요령",
+   "en": "tool-specific prompting tips",
+   "type": "Concept",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:concept/cross-checking-multiple-ai-answers": {
+   "ko": "여러 AI 답 교차 검증",
+   "en": "cross-checking multiple AI answers",
+   "type": "Concept",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:concept/choosing-ai-tools-for-work": {
+   "ko": "업무용 AI 도구 선택 기준",
+   "en": "choosing AI tools for work",
+   "type": "Concept",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:term/blind-comparison": {
+   "ko": "블라인드 비교",
+   "en": "blind comparison",
+   "type": "Term",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:term/cross-check": {
+   "ko": "교차 검증",
+   "en": "cross check",
+   "type": "Term",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:term/multimodal": {
+   "ko": "멀티모달",
+   "en": "multimodal",
+   "type": "Term",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:work/notion8": {
+   "ko": "공통과정 8회차 실습 목록(생성 AI 다섯 서비스)",
+   "en": "공통과정 8회차 실습 목록(생성 AI 다섯 서비스)",
+   "type": "Work",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:method/common_ch08-fly": {
+   "ko": "세 AI 교차 확인 + 엇갈린 줄만 원자료 확인",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch08"
+   ]
+  },
+  "lab:method/common_ch08-robo": {
+   "ko": "제일 유명한 AI 하나만",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch08"
    ]
   }
  }
