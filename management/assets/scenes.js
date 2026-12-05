@@ -12,46 +12,94 @@ const sign = (api, text, x, z, col, size = 1) => api.label(text, { x, y: 4.6, z,
 
 export const scenes = {
 
-  // 첫 화면 · 35챕터 공장 캠퍼스 (도입 → 특화 → 실습)
+  // 저장소 첫 화면 · 울산 공장단지 — 건물 하나가 연구실 하나
+  complex: {
+    opts: { cam: [0, 26, 40], target: [0, 3, -2], maxD: 100, ground: 110 },
+    async build(api, stage) {
+      const S = window.SITES3D || [], by = k => S.find(s => s.key === k) || { ko: k, col: '#888', n: 0, built: 0, href: k + '/index.html' };
+      const go = s => () => { location.href = s.href; };
+      const tipOf = s => `<b>${s.ko} AX 연구실</b><br>${s.n}챕터 · 해설 ${s.built}개 열림<br>${s.line || ''}<br>누르면 그 건물(3D)로 이동`;
+      // 도로 · 광장
+      api.box(80, .05, 6, '#c3ccd3', { y: .03, z: 9, shadow: false }); api.box(6, .05, 40, '#c3ccd3', { y: .03, x: 0, z: -6, shadow: false });
+      for (let x = -38; x < 40; x += 5) api.box(2.2, .06, .25, '#ffffff', { x, y: .07, z: 9, shadow: false });
+      api.cyl(6.5, .12, '#e7ecf0', { x: 0, z: 9, seg: 40, shadow: false });
+      // 나무
+      [[-30, 2], [-30, -10], [30, 2], [30, -14], [-14, 15], [14, 15], [-22, 15], [22, 15]].forEach(([x, z]) => { api.cyl(.25, 1.4, '#7a5a3a', { x, z }); api.cyl(.1, 2.6, '#4c9a5b', { x, z, y: 2.6, r2: 1.4, seg: 10 }); });
+      // 가운데 · 공통과정 교육관
+      const C = by('common');
+      api.box(14, 5, 9, '#f4f7fb', { x: 0, z: -12, y: 2.5, tip: tipOf(C), onClick: go(C) });
+      api.box(14.2, .5, 9.2, C.col, { x: 0, z: -12, y: 5.25, m: { emissive: C.col, emissiveIntensity: .25 } });
+      api.cyl(3, 1.6, '#dfe8f6', { x: 0, z: -12, y: 6.3, r2: 1.2, seg: 32, tip: tipOf(C), onClick: go(C) });
+      for (let k = -2; k <= 2; k++) api.box(1.8, 2.6, .05, '#bcd3f3', { x: k * 2.6, y: 2.2, z: -7.47, m: { emissive: '#bcd3f3', emissiveIntensity: .3 } });
+      api.label('공통과정 · 교육관', { x: 0, y: 9.4, z: -12, size: 1.9, bg: 'rgba(255,255,255,.97)', color: '#16212b', border: C.col, onClick: go(C), tip: tipOf(C) });
+      // 왼쪽 · 경영지원 사무동 (유리 타워)
+      const M = by('management');
+      const fl = 7;
+      for (let f = 0; f < fl; f++) {
+        api.box(8, 1.9, 8, f % 2 ? '#d6ecee' : '#ffffff', { x: -20, z: -6, y: .95 + f * 2, tip: tipOf(M), onClick: go(M) });
+        api.box(8.05, .5, 8.05, '#9fd3d8', { x: -20, z: -6, y: 1.25 + f * 2, m: { emissive: '#9fd3d8', emissiveIntensity: .35 }, shadow: false });
+      }
+      api.box(8.4, .4, 8.4, M.col, { x: -20, z: -6, y: fl * 2 + .2, m: { emissive: M.col, emissiveIntensity: .3 } });
+      api.label('경영지원 · 사무동', { x: -20, y: fl * 2 + 2, z: -6, size: 1.9, bg: 'rgba(255,255,255,.97)', color: '#16212b', border: M.col, onClick: go(M), tip: tipOf(M) });
+      // 오른쪽 · 제조업 공장동 (톱날 지붕 · 굴뚝 · 탱크)
+      const F = by('manufacturing');
+      api.box(16, 4, 10, '#eef0f2', { x: 20, z: -6, y: 2, tip: tipOf(F), onClick: go(F) });
+      for (let k = 0; k < 5; k++) { const r = api.box(3.2, 1.6, 10, k % 2 ? F.col : '#c98a3a', { x: 20 - 6.4 + k * 3.2, z: -6, y: 4.8 }); r.rotation.z = .35; }
+      const ch = api.cyl(.7, 9, '#9aa5aa', { x: 26.5, z: -10, y: 4.5 });
+      P.tank(api, { x: 30, z: -1, r: 1.3, h: 3, tip: '<b>저장 탱크</b><br>제조업 공장동' });
+      P.tank(api, { x: 30, z: -5, r: 1.1, h: 2.6 });
+      const smoke = []; for (let k = 0; k < 4; k++) { const b = api.cyl(.5, .5, '#e6eaee', { x: 26.5, z: -10, y: 9.5, seg: 10, shadow: false }); smoke.push(b); }
+      api.tick(t => smoke.forEach((b, k) => { const u = (t * .25 + k / 4) % 1; b.position.y = 9.4 + u * 5; b.scale.setScalar(.6 + u * 1.6); b.position.x = 26.5 + u * 1.5; }));
+      api.label('제조업 · 공장동', { x: 20, y: 8.2, z: -6, size: 1.9, bg: 'rgba(255,255,255,.97)', color: '#16212b', border: F.col, onClick: go(F), tip: tipOf(F) });
+      // 도로를 오가는 지게차 상자
+      const cart = api.box(1.6, 1, 1, '#f1b646', { y: .6, z: 8, tip: '<b>단지 셔틀</b><br>세 건물을 오갑니다' });
+      api.tick(t => { cart.position.x = Math.sin(t * .35) * 30; });
+      // 광장의 연구실 식구 아홉 명
+      const cast = [['doctor', 'wave', '박사 · 심판'], ['haru', 'wave', '조수 하루'], ['fruitfly', 'think', '초파리 연구원'], ['sia', 'wave', '인턴 시아'], ['x1', 'wave', 'X1'], ['x2', 'wave', 'X2'], ['jupanbot', 'cheer', '주판봇'], ['moa', 'cheer', '인턴 모아'], ['x3', 'wave', 'X3']];
+      await api.chars(cast.map(([key, pose, tip], k) => ({ key, pose, tip, x: Math.cos(Math.PI * (k / 8)) * -5.2, z: 9 + Math.sin(Math.PI * (k / 8)) * 2.4, unit: 2.2 })));
+    }
+  },
+
+  // 과정 첫 화면 · 건물 대시보드 — 층 = 단계, 방 = 챕터 (단면으로 자른 건물)
   hub: {
-    opts: { cam: [0, 25, 29], target: [0, 0, 1], maxD: 70, ground: 64 },
+    opts: { cam: [0, 15, 44], target: [0, 5.2, 0], maxD: 90, ground: 80 },
     async build(api, stage) {
       const C = window.CHAPS || [];
-      wall(api, { title: `${stage.dataset.series || 'AX 연구실'} — ${C.length}챕터 캠퍼스`, len: 60, z: -12 });
-      const names = Object.keys(COL).filter(st => C.some(c => c.stage === st));
-      const tint = ['#d9e4f7', '#d6ecee', '#f3e5d1', '#eadcf3'];
-      const groups = {}; names.forEach(st => groups[st] = []);
-      C.forEach(c => (groups[c.stage] = groups[c.stage] || []).push(c));
-      const rowZ = names.length === 1 ? [1] : names.length === 2 ? [5, -3] : [8, 1, -6, -13];
-      const pos = [];
-      Object.entries(groups).forEach(([st, list], gi) => {
-        if (!list.length) return;
-        const z = rowZ[gi] ?? (8 - gi * 7), gap = 2.45, x0 = -(list.length - 1) * gap / 2;
-        api.box(list.length * gap + 1.2, .12, 3.2, tint[gi % tint.length], { x: 0, z, y: .06, shadow: false });
-        api.label(st + ' · 챕터 ' + list[0].num + '~' + list[list.length - 1].num, { x: x0 + 2.2, y: .7, z: z + 2.1, size: .7, bg: 'rgba(255,255,255,.96)', color: '#16212b', border: COL[st] });
+      const names = [...new Set(C.map(c => c.stage))];
+      const groups = names.map(st => C.filter(c => c.stage === st));
+      const gap = 2.45, H = 4.2, maxN = Math.max(1, ...groups.map(g => g.length));
+      const W = maxN * gap + 4, D = 6;
+      const tint = ['#e3ebf8', '#dcefef', '#f6ead9', '#eadcf3'];
+      // 기둥 · 뒷벽 · 지붕
+      [-W / 2, W / 2].forEach(x => api.box(.5, H * names.length + .4, .5, '#8a96a3', { x, z: -D / 2, y: (H * names.length + .4) / 2, shadow: false }));
+      api.box(W, H * names.length, .2, '#f4f7fa', { x: 0, z: -D / 2 - .2, y: H * names.length / 2, shadow: false });
+      api.box(W + .6, .35, D + .6, '#2a2f3a', { x: 0, y: H * names.length + .2, z: 0 });
+      api.label(`${stage.dataset.series || 'AX 연구실'} — ${C.length}개 방 · ${names.length}층`, { x: 0, y: H * names.length + 1.6, z: 0, size: 1.1, bg: 'rgba(22,33,43,.92)', color: '#ffffff', border: '#16212b' });
+      groups.forEach((list, fi) => {
+        const st = names[fi], y0 = fi * H, x0 = -(list.length - 1) * gap / 2;
+        api.box(W, .3, D, tint[fi % tint.length], { x: 0, y: y0 + .15, z: 0 });
+        api.box(W, .08, .1, COL[st], { x: 0, y: y0 + .32, z: D / 2, shadow: false, m: { emissive: COL[st], emissiveIntensity: .4 } });
+        api.label(`${fi + 1}F · ${st}`, { x: -W / 2 - 3.2, y: y0 + 1.8, z: 1, size: 1.5, bg: 'rgba(255,255,255,.97)', color: '#16212b', border: COL[st] });
         list.forEach((c, i) => {
-          const x = x0 + i * gap; pos.push([x, z]);
-          const tip = `<b>챕터 ${c.num} · ${c.title}</b><br>${c.stage} · ${c.kind}<br>누르면 이동`;
-          const go = () => { location.href = c.href; };
+          const x = x0 + i * gap, z = -.4, go = () => { location.href = c.href; };
+          const tip = `<b>챕터 ${c.num} · ${c.title}</b><br>${fi + 1}층 ${c.stage} · ${c.kind}<br>${c.built ? '해설 열림' : '준비 중'} — 누르면 이동`;
           if (c.built) {
-            api.box(1.8, 1.9, 1.8, '#ffffff', { x, z, tip, onClick: go });
-            api.box(1.82, .35, 1.82, COL[c.stage], { x, z, y: 1.75, m: { emissive: COL[c.stage], emissiveIntensity: .35 } });
-            api.box(1, .55, .05, '#5ee39c', { x, z: z + .93, y: 1.05, m: { emissive: '#5ee39c', emissiveIntensity: .6 } });
-            api.label(`${c.num} ${c.title.replace(/ — .*/, '').slice(0, 12)}`, { x, y: 3.1 + (c.n % 2) * .9, z, size: .72, bg: 'rgba(255,255,255,.96)', color: '#16212b', border: COL[c.stage], onClick: go, tip });
+            api.box(1.9, 2.3, 2.2, '#ffffff', { x, z, y: 1.45 + y0, tip, onClick: go });
+            api.box(1.92, .3, 2.22, COL[st], { x, z, y: 2.6 + y0 + .15, m: { emissive: COL[st], emissiveIntensity: .35 } });
+            api.box(1.1, .6, .05, '#5ee39c', { x, z: z + 1.12, y: 1.6 + y0, m: { emissive: '#5ee39c', emissiveIntensity: .6 } });
           } else {
-            api.box(1.4, .9, 1.4, '#c9d3da', { x, z, tip, onClick: go });
-            api.label(c.num, { x, y: 1.5, z, size: .45, bg: 'none', color: '#5b6874' });
+            api.box(1.9, 2.3, 2.2, '#dfe5ea', { x, z, y: 1.45 + y0, tip, onClick: go });
           }
+          api.label(c.num, { x, y: y0 + 3.4, z: z + .6, size: .5, bg: c.built ? 'rgba(255,255,255,.97)' : 'none', color: c.built ? '#16212b' : '#5b6874', border: c.built ? COL[st] : undefined, onClick: go, tip });
         });
       });
-      // 챕터 순서를 따라 흐르는 상자
-      const tokens = []; for (let k = 0; k < 8; k++) { const t = api.box(.45, .35, .45, '#f1b646', { y: .35 }); t.userData.u = k / 8; tokens.push(t); }
-      const n = pos.length - 1;
-      api.tick((t, dt) => tokens.forEach(m => { m.userData.u = (m.userData.u + (dt > 0 && dt < 1 ? dt : 0) * .012) % 1; const f = m.userData.u * n, i = Math.min(n - 1, Math.floor(f)), r = f - i; const a = pos[i], b = pos[i + 1]; if (!a || !b) return; m.position.x = a[0] + (b[0] - a[0]) * r; m.position.z = a[1] + 1.3 + (b[1] - a[1]) * r; }));
-      // 실전 연습장 건물
-      if (stage.dataset.practice !== '0') P.packer(api, { x: 22, z: -6, tip: '<b>마지막 장 · 실전 연습장</b><br>누르면 이동', onClick: () => { location.href = 'practice/index.html'; } });
-      if (stage.dataset.practice !== '0') api.label('★ 실전 연습장', { x: 23, y: 3.4, z: -6, size: .8, bg: 'rgba(255,255,255,.96)', color: '#16212b', border: '#9b3fb5', onClick: () => { location.href = 'practice/index.html'; } });
-      await api.chars([{ key: 'doctor', x: -6, z: 12, pose: 'wave', tip: '박사 · 심판', unit: 2.3 }, { key: 'haru', x: -3.6, z: 12.2, pose: 'wave', tip: '조수 하루', unit: 2.2 }, { key: 'fruitfly', x: 3.6, z: 12, pose: 'think', tip: '초파리 연구원', unit: 2.1 }, { key: 'jupanbot', x: 6.2, z: 12, pose: 'cheer', tip: '주판봇', unit: 2.2 }]);
+      // 층을 오가는 승강기
+      const lift = api.box(1.6, 2.2, 1.6, '#f1b646', { x: W / 2 + 1.4, y: 1.4, z: 0, tip: '<b>승강기</b><br>아래층(먼저 배우는 단계)에서 위층으로' });
+      api.box(.15, H * names.length, .15, '#8a96a3', { x: W / 2 + 2.3, y: H * names.length / 2, z: 0, shadow: false });
+      api.tick(t => { const u = (Math.sin(t * .5) + 1) / 2; lift.position.y = 1.4 + u * H * (names.length - 1); });
+      if (stage.dataset.practice !== '0') P.packer(api, { x: W / 2 + 6, z: 4, tip: '<b>마지막 장 · 실전 연습장</b><br>누르면 이동', onClick: () => { location.href = 'practice/index.html'; } });
+      const cast = [['doctor', 'wave', '박사 · 심판'], ['haru', 'wave', '조수 하루'], ['fruitfly', 'think', '초파리 연구원 · 초파리팀 조장'], ['sia', 'wave', '인턴 시아'], ['x1', 'wave', 'X1'], ['x2', 'wave', 'X2'], ['jupanbot', 'cheer', '주판봇 · 주판봇팀 조장'], ['moa', 'cheer', '인턴 모아'], ['x3', 'wave', 'X3']];
+      await api.chars(cast.map(([key, pose, tip], k) => ({ key, pose, tip, x: -10 + k * 2.5, z: D / 2 + 3.2, unit: 2.1 })));
     }
   },
 

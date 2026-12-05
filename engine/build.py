@@ -152,17 +152,37 @@ def jsonld(kg, meta):
     return {'@context': ctx, '@graph': g}
 
 # ── 3D 무대 표지 ─────────────────────────────────
-def stage3d(scene, alt, hud, chip, cast=(('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin')), extra=''):
+CREW_ORDER = ['doc', 'asst', 'fly', 'sia', 'x1', 'x2', 'robo', 'moa', 'x3']
+CREW_ROLE = {'doc': '심판 · 선생님', 'asst': '눈높이 질문 · 발표', 'fly': '초파리팀 조장 · 의심', 'sia': '정리 담당', 'x1': '짧은 질문', 'x2': '숫자 확인',
+             'robo': '주판봇팀 조장 · 도구', 'moa': '기록 · 응원', 'x3': '먼저 눌러 보기'}
+
+def crewline(roles=None, title='오늘의 연구실 식구'):
+    roles = dict(CREW_ROLE, **(roles or {}))
+    cells = ''.join('<li class="cw-%s">%s<b>%s</b><span>%s</span></li>' % (TEAM.get(w, 'j'), face(w, 'smile' if w not in ('doc',) else 'front', 56), NAMES[w], roles[w]) for w in CREW_ORDER)
+    return '<section class="crewline" aria-label="%s"><h4>%s <small>아홉 식구가 모두 나옵니다</small></h4><ul>%s</ul></section>' % (title, title, cells)
+
+def viewbar(hint='건물 · 작업대를 3D로 둘러봅니다'):
+    return ('<div class="viewbar" role="group" aria-label="보기 방식"><div class="wrap"><span class="vb-l">보기</span>'
+            '<button type="button" class="vbt on" data-v="read" aria-pressed="true">📖 읽기 화면</button>'
+            '<button type="button" class="vbt" data-v="3d" aria-pressed="false">🏭 3D 대시보드</button><span class="vb-h">%s</span></div></div>') % hint
+
+def stage3d(scene, alt, hud, chip, cast=(('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin')), extra='', hint='건물 · 작업대를 3D로 둘러봅니다'):
     shelf = ''.join(face(w, m, 64) for w, m in cast)
-    return ('<!-- lab-cover --><header class="cover3d" id="cover"><div class="wrap"><div class="stage" id="stage" data-scene="%s"%s><canvas aria-label="%s"></canvas>'
+    return viewbar(hint) + ('<!-- lab-cover --><header class="cover3d" id="cover" hidden><div class="wrap"><div class="stage" id="stage" data-scene="%s"%s><canvas aria-label="%s"></canvas>'
             '<div class="hud">%s</div><div class="hud2" id="hud2"></div></div>'
             '<div class="stagebar"><span class="cover-chip">%s</span><span class="shelf">%s</span><span class="hint3d">끌어서 돌리기 · 두 손가락이나 휠로 확대 · 물건에 손을 대면 설명</span></div></div></header><!-- /lab-cover -->') % (
         scene, extra, E(alt), hud, chip, shelf)
 
+VIEW_JS = ('''var cov=document.getElementById("cover"),bts=document.querySelectorAll(".viewbar .vbt"),done=false;
+function m3(){if(done)return;done=true;document.querySelectorAll(".stage[data-scene]").forEach(function(st){var s=scenes[st.dataset.scene]||scenes.slot;
+mount(st,function(api){return s.build(api,st);},s.opts||{}).then(function(a){if(a)st.classList.add("ready");}).catch(function(e){console.warn("3d",e);});});}
+function setv(v,scroll){if(!cov)return;cov.hidden=v!=="3d";bts.forEach(function(b){var on=b.dataset.v===v;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);});
+if(v==="3d"){m3();if(scroll)cov.scrollIntoView({behavior:"smooth",block:"start"});}}
+bts.forEach(function(b){b.onclick=function(){setv(b.dataset.v,true);};});
+if(/[?&]view=3d/.test(location.search)||location.hash==="#3d")setv("3d",false);''')
+
 def stage_script(rel):
-    return (IMPORTMAP % (rel, rel)) + ('<script type="module">import {mount} from "%sassets/sf3d.js";import {scenes} from "%sassets/scenes.js";'
-            'document.querySelectorAll(".stage[data-scene]").forEach(function(st){var s=scenes[st.dataset.scene]||scenes.slot;'
-            'mount(st,function(api){return s.build(api,st);},s.opts||{}).then(function(a){if(a)st.classList.add("ready");}).catch(function(e){console.warn("3d",e);});});</script>') % (rel, rel)
+    return (IMPORTMAP % (rel, rel)) + ('<script type="module">import {mount} from "%sassets/sf3d.js";import {scenes} from "%sassets/scenes.js";' % (rel, rel)) + VIEW_JS + '</script>'
 
 def whymath(s):
     h = ['<div class="whymath">']
@@ -334,12 +354,14 @@ def guide_html(P):
 CEO_SEC = CFG['CEO_SEC']; ROI_CFG = CFG['ROI_CFG']
 
 def page_html(P, prev, nxt, fname):
+    P['links'] = [l for l in P.get('links', []) if 'notion' not in l[1]]  # 노션 링크는 지금은 싣지 않음 (나중에 바로가기만)
     kg = build_kg(P); url = SITE + 'chapters/' + fname
     meta = {'title': P['title'] + ' — ' + P['subtitle'], 'series': SERIES, 'number': P['num'], 'creator': [{'name': AUTHOR + ' (' + AFFIL + ')', 'role': 'author'}],
             'contributor': [{'name': 'AI 보조 제작', 'role': 'assistant'}], 'date': TODAY, 'version': '1.0', 'language': ['ko'], 'license': LICENSE, 'url': url,
             'about': [n['id'] for n in kg['nodes'] if n['type'] == 'Concept'][:6], 'educationalLevel': CFG.get('LEVEL', '입문 (AI를 처음 배우는 재직자)'), 'learningResourceType': 'interactive explainer',
             'basedOn': [r['id'] for r in P['refs']], 'registry': 'data/KG_00_registry.json',
             'suggestedCitation': '%s (2026). %s — %s. %s 챕터 %d, v1.0. %s' % (AUTHOR, P['title'], P['subtitle'], SERIES, int(P['num']), url)}
+    P['refs'] = [dict({k: v for k, v in r.items() if not (k == 'URL' and 'notion' in v)}) for r in P['refs']]
     refs = []
     for r in P['refs']:
         c = {k: v for k, v in r.items() if k in ('id', 'type', 'title', 'author', 'issued', 'publisher', 'URL', 'note')}
@@ -351,7 +373,7 @@ def page_html(P, prev, nxt, fname):
     B.append(stage3d(P['scene'], P['cover_alt'], P['hud'], '%s · %s' % (SERIES, P['chip']), P.get('cover_cast', (('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin'))),
                        ' data-title="%s" data-stage="%s" data-num="%s"' % (E(P['title']), P['_stage'], P['num'])))
     kp = ''.join('<div><b>%s</b><span>%s</span></div>' % kv for kv in P['kpis'])
-    B.append('<main id="top"><header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s<br><span style="font-size:.55em;color:#5b6874">%s</span></h1><p class="question">%s</p>%s%s@@TIME@@<section class="kpis" aria-label="이 챕터의 숫자 요약">%s</section><p style="font-size:13px;color:#5b6874">%s</p>@@CEO@@<div class="talk">%s</div></div></header>' % (
+    B.append('<main id="top"><header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s<br><span style="font-size:.55em;color:#5b6874">%s</span></h1><p class="question">%s</p>%s%s@@TIME@@<section class="kpis" aria-label="이 챕터의 숫자 요약">%s</section><p style="font-size:13px;color:#5b6874">%s</p>@@CEO@@<div class="talk">%s</div>@@CREW@@</div></header>' % (
         P['kicker'], P['title'], P['subtitle'], P['question'], pxcover('cover_' + P['num'], P['title'] + ' 표지 그림. ' + P.get('px_alt', '흰 공장 연구실에서 연구실 캐릭터들이 이 챕터의 장면을 보여 주는 픽셀아트')), P['intro'], kp, P.get('kpi_note', ''), ''.join(say(*t) for t in P['hero_talk'])))
     f3 = P['first3']
     abbr = ''.join('<li><b>%s</b> — %s</li>' % a for a in P.get('abbr', []))
@@ -374,7 +396,7 @@ def page_html(P, prev, nxt, fname):
     B.append('<section class="kgx kgx-sec level" id="export"><div class="kgx-wrap"><h2>온톨로지·서지 꾸러미 — 이 챕터의 지식을 가져가기</h2><p class="kgx-sub">지식 색인을 출처와 함께 파일로 내려받습니다. Zotero(BibTeX·RIS), Protégé(Turtle), Neo4j·Gephi(CSV), 여러 페이지 합치기(kg.json)에 씁니다.</p><div id="export-mount"></div></div></section></div></details></div></section></main>')
     B.append(footer(P, prev, nxt))
     body = '\n'.join(B)
-    body = body.replace('@@CEO@@', ceo_box(P) if CEO_SEC else '').replace('@@TIME@@', time_badge(P, read_min(body)))
+    body = body.replace('@@CREW@@', crewline(P.get('crew'))).replace('@@CEO@@', ceo_box(P) if CEO_SEC else '').replace('@@TIME@@', time_badge(P, read_min(body)))
     sp, exmap = collect_sprites(body, True)
     quiz = {s['id']: s['quiz'] for s in P['steps'] if s.get('quiz')}
     data_js = 'var SPRITE=%s;\nvar EXMAP=%s;\nvar QUIZ=%s;\nvar GL=%s;\n' % (esc_json(sp), esc_json(exmap), esc_json(quiz), esc_json({k: v[:3] for k, v in P.get('gloss', {}).items()}))
@@ -395,7 +417,7 @@ def slot_html(P, prev, nxt, fname, built):
             stage3d('slot', '%s 챕터 %s의 준비 중인 3D 작업대' % (st, P['num']), '<b>%s</b> · %s 단계 · 준비 중' % (E(P['title']), st), '%s · %s' % (SERIES, P['chip']), (('robo', 'smile'), ('doc', 'front'), ('x3', 'smile')),
                     ' data-title="%s" data-stage="%s" data-num="%s"' % (E(P['title']), st, P['num'])) +
             '<main id="top"><header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s<br><span style="font-size:.55em;color:#5b6874">준비 중인 챕터 — 강의 자료가 올라오면 해설을 엽니다</span></h1>'
-            '<div class="talk">%s%s</div></div></header><section class="level" id="plan"><div class="wrap"><div class="slotbox"><h2>이 챕터의 계획</h2>'
+            '<div class="talk">%s%s</div>' + crewline(None, '이 챕터를 함께 준비하는 식구') + '</div></header><section class="level" id="plan"><div class="wrap"><div class="slotbox"><h2>이 챕터의 계획</h2>'
             '<div class="tbl"><table><tbody><tr><th>단계</th><td>%s</td></tr><tr><th>주제</th><td>%s</td></tr><tr><th>주요 내용</th><td>%s</td></tr><tr><th>구분</th><td>%s</td></tr></tbody></table></div>%s</div></div></section>'
             '<section class="level" id="prep"><div class="wrap"><h2>그동안 미리 보면 좋은 곳</h2><ul class="rel">%s%s</ul></div></section></main>') % (
         P['kicker'], E(P['title']), say('robo', 'smile', P['robo']), say('doc', 'front', P['doc']), st, E(P['title']), P['content'], P['kind_ko'], P.get('note', ''), rel_links, ('<li><a href="../practice/index.html">마지막 장 · 실전 연습장</a> — %s</li>' % CFG['PRACTICE_DESC']) if HAS_PRACTICE else '')
@@ -405,31 +427,31 @@ def slot_html(P, prev, nxt, fname, built):
             '<body data-root="../"><div id="prog"></div><div id="tip"></div>%s<script>var SPRITE=%s;var EXMAP=%s;</script><script>%s</script>%s</body></html>' % (body, esc_json(sp), esc_json(exmap), JS, stage_script('../')))
 
 def index_html(chaps, IDX):
-    cards = {}
-    for c in chaps:
-        cls = 'built' if c['built'] else 'slot'
-        cards.setdefault(c['stage'], []).append(
-            '<a class="chx %s %s" href="chapters/%s"><span class="hx">%s</span><span class="ct"><b>%s</b><span>%s</span></span><span class="cm">%s · %s</span></a>' % (
-                cls, STAGE[c['stage']][0], c['file'], c['label'], E(c['title']), E(c['content']), c['kind_ko'], '해설 열림' if c['built'] else '준비 중'))
-    grid = ''
-    for st, (k, col) in STAGE.items():
-        rng = [c['label'] for c in chaps if c['stage'] == st]
-        if not rng: continue
-        grid += '<div class="stagegrp %s"><h3><span class="sdot"></span>%s <small>챕터 %s ~ %s · %s</small></h3><div class="chgrid">%s</div></div>' % (k, st, rng[0], rng[-1], IDX['stage_desc'].get(st, ''), ''.join(cards[st]))
+    names = [st for st in STAGE if any(c['stage'] == st for c in chaps)]
+    floors = ''
+    for fi, st in reversed(list(enumerate(names))):
+        k, col = STAGE[st]
+        L = [c for c in chaps if c['stage'] == st]
+        rows = ''.join('<a class="fl %s" href="chapters/%s"><span class="no">%s</span><span class="ti"><b>%s</b><span>%s</span></span><span class="st">%s<small>%s</small></span></a>' % (
+            'built' if c['built'] else 'slot', c['file'], c['label'], E(c['title']), E(c['content']), '해설 열림' if c['built'] else '준비 중', c['kind_ko']) for c in L)
+        nb = sum(1 for c in L if c['built'])
+        floors += ('<details class="floor %s" open><summary><span class="fno">%dF</span><span class="fnm"><b>%s</b> · 챕터 %s ~ %s <small>%s</small></span><span class="fct">%d개 중 %d개 열림</span></summary><div class="rooms">%s</div></details>') % (
+            k, fi + 1, st, L[0]['label'], L[-1]['label'], IDX['stage_desc'].get(st, ''), len(L), nb, rows)
+    grid = '<div class="tower"><div class="roof">%s · %d층 건물 안내도 — 층을 접고 펼 수 있습니다</div>%s<div class="base"></div></div>' % (E(SERIES), len(names), floors)
     if HAS_PRACTICE:
         grid += '<a class="chx built pracx" href="practice/index.html"><span class="hx">★</span><span class="ct"><b>마지막 장 · 실전 연습장</b><span>%s</span></span><span class="cm">연습 · 열림</span></a>' % CFG['PRACTICE_DESC']
     chaps_js = [{'num': c['label'], 'n': int(c['num']), 'title': c['title'], 'stage': c['stage'], 'built': c['built'], 'href': 'chapters/' + c['file'], 'kind': c['kind_ko']} for c in chaps]
     nch = len(chaps)
-    body = IDX['body'].replace('{{CHAPTERS}}', grid).replace('{{TEAMS}}', teams_html()).replace('{{N}}', str(nch))
+    body = IDX['body'].replace('{{CHAPTERS}}', grid).replace('{{CREW}}', crewline(IDX.get('crew'), '연구실 식구 아홉 명')).replace('{{TEAMS}}', teams_html()).replace('{{N}}', str(nch))
     if CEO_SEC:
         body = body.replace('<section class="level" id="chapters"', CEO_SEC.replace('{{ROI}}', E(json.dumps(ROI_CFG, ensure_ascii=False))) + '<section class="level" id="chapters"', 1)
-    cov = stage3d('hub', IDX['cover_alt'], '<b>%d챕터 캠퍼스</b> · %s — 건물을 누르면 그 챕터로 갑니다' % (nch, ' · '.join(STAGE)), SERIES + ' · 연구실 지도',
+    cov = stage3d('hub', IDX['cover_alt'], '<b>%d챕터 건물</b> · %s — 방을 누르면 그 챕터로 갑니다' % (nch, ' · '.join(STAGE)), SERIES + ' · 연구실 지도',
                   (('fly', 'point'), ('sia', 'smile'), ('x1', 'smile'), ('doc', 'front'), ('x3', 'smile'), ('moa', 'cheer'), ('robo', 'coin')),
-                  ' data-series="%s" data-practice="%d"' % (E(SERIES), 1 if HAS_PRACTICE else 0))
-    links = [('#course', '강좌 안내')] + ([('#ceo', '대표님용')] if CEO_SEC else []) + [('#chapters', '%d챕터 지도' % nch)] + ([('#check', '원자료 점검')] if 'id="check"' in body else []) + [('#teams', '두 팀'), ('#how', '공부하는 법')] + ([('practice/index.html', '실전 연습장')] if HAS_PRACTICE else []) + [(CFG['HUB_URL'], '↖ ' + CFG['HUB_TITLE'])]
+                  ' data-series="%s" data-practice="%d"' % (E(SERIES), 1 if HAS_PRACTICE else 0), '층마다 단계, 방마다 챕터인 건물 대시보드')
+    links = [('#course', '강좌 안내')] + ([('#ceo', '대표님용')] if CEO_SEC else []) + [('#chapters', '건물 안내도')] + ([('#check', '원자료 점검')] if 'id="check"' in body else []) + [('#teams', '두 팀'), ('#how', '공부하는 법')] + ([('practice/index.html', '실전 연습장')] if HAS_PRACTICE else []) + [(CFG['HUB_URL'], '↖ ' + CFG['HUB_TITLE'])]
     full = ('<nav class="top"><a class="brand" href="index.html"><span class="hex">AX</span>%s</a><div class="links">%s</div></nav>%s<main id="top"><div class="wrap" style="padding-top:14px">%s</div>%s</main>') % (
         SERIES, ''.join('<a href="%s">%s</a>' % (h, t) for h, t in links), cov, pxcover('cover_index', IDX.get('pxcover_alt', '연구실 지도 표지 그림'), ''), body)
-    full += footer({'refs': IDX['refs'], 'models': IDX['models']}, None, None, '')
+    full += footer({'refs': [{k: v for k, v in r.items() if not (k == 'URL' and 'notion' in v)} for r in IDX['refs']], 'models': IDX['models']}, None, None, '')
     sp, exmap = collect_sprites(full)
     stj = {k: v[1] for k, v in STAGE.items()}
     return (head(SERIES + ' — ' + COURSE + ' 해설', IDX['desc'], SERIES, SITE) +
@@ -485,7 +507,7 @@ def main():
                  'doc': extra[8] if len(extra) > 8 and extra[8] else (CFG['DEFAULT_DOC'] or '이 챕터는 강의 자료를 바탕으로 해설을 쓰는 중입니다. 아래 계획과 미리 볼 곳을 먼저 확인해 두세요.'),
                  'note': extra[9] if len(extra) > 9 else '',
                  'related': [('챕터 %s · %s' % (rel[r]['label'], rel[r]['title']), rel[r]['file'], '해설 열림') for r in (extra[10] if len(extra) > 10 else [x['num'] for x in chaps if x['built'] and x['num'] != c['num']][:2]) if r in rel],
-                 'refs': [dict(id='plan', title='강의 계획표 (노션 강좌 안내 페이지)', by=AUTHOR, URL=NOTION)],
+                 'refs': [dict(id='plan', title='과정 계획표', by=AUTHOR)],
                  'models': ['이 챕터는 계획만 있습니다. 세부 내용은 강의 진행 중에 달라질 수 있습니다.']}
             doc = slot_html(S, prev, nxt, c['file'], built); nq = 0; nn = '-'
         open(os.path.join(ROOT, 'chapters', c['file']), 'w', encoding='utf-8').write(doc); ok &= check(c['file'], doc)

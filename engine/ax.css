@@ -203,3 +203,40 @@ canvas.pchart{width:100%;height:260px;display:block}
 .quickbt{border-radius:999px!important;font-weight:700;background:#16212b!important;color:#fff!important;border-color:#16212b!important}
 body.quick #crew,body.quick #why,body.quick .stalk,body.quick .bridge-line,body.quick .fold,body.quick .deep,body.quick .selfcheck,body.quick .changed,body.quick .hero .talk,body.quick .hero .question+.pxcover+p,body.quick #outro .talk,body.quick .lvhead+ .kicker{display:none!important}
 body.quick #guide .fold{display:block!important}
+/* 보기 전환 — 읽기 화면 먼저, 3D 대시보드는 버튼으로 */
+.viewbar{border-bottom:1px solid var(--rule);background:#f9fbfc}
+.viewbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px}
+.viewbar .vb-l{font-size:13px;color:var(--muted);font-weight:700}
+.viewbar .vbt{border:1px solid var(--rule);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer;color:var(--text);min-height:36px}
+.viewbar .vbt.on{background:#16212b;color:#fff;border-color:#16212b}
+.viewbar .vb-h{font-size:13px;color:var(--muted)}
+.cover3d[hidden]{display:none!important}
+/* 연구실 식구 줄 */
+.crewline{margin:18px 0 4px;border:1px solid var(--rule);border-radius:14px;background:linear-gradient(180deg,#fff,#f6f8fa);padding:10px 12px}
+.crewline h4{margin:0 0 8px;font-size:15px}.crewline h4 small{font-weight:400;color:var(--muted);font-size:13px;margin-left:6px}
+.crewline ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.crewline li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding:6px 2px;border-radius:10px;background:#fff;border:1px solid #e6ebef}
+.crewline li img{border-radius:50%;background:#f6f8fa}
+.crewline li b{font-size:13px;line-height:1.2}.crewline li span{font-size:11.5px;color:var(--muted);line-height:1.3}
+.crewline li.cw-f{border-top:3px solid #c93030}.crewline li.cw-r{border-top:3px solid #0b7a86}.crewline li.cw-j{border-top:3px solid #7a3fd6}
+@media (max-width:760px){.crewline ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 건물 안내도 */
+.tower{max-width:900px;margin:16px auto;border:3px solid #2a2f3a;border-radius:8px 8px 0 0;background:#fff}
+.tower .roof{background:#2a2f3a;color:#fff;text-align:center;font-weight:700;padding:7px;font-size:14px}
+.tower .base{background:#2a2f3a;height:10px}
+.tower .floor{border-top:3px solid #2a2f3a}
+.tower .floor>summary{display:grid;grid-template-columns:60px 1fr auto;gap:10px;align-items:center;padding:10px 12px;cursor:pointer;list-style:none;background:#f3f6f9}
+.tower .floor>summary::-webkit-details-marker{display:none}
+.tower .floor .fno{font-weight:800;font-size:20px;text-align:center;border-radius:6px;color:#fff;padding:2px 0}
+.tower .floor.intro .fno{background:#1e55c8}.tower .floor.spec .fno{background:#0b7a86}.tower .floor.prac .fno{background:#a35c00}
+.tower .floor .fnm small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.tower .floor .fct{font-size:13px;color:var(--muted)}
+.tower a.fl{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:8px 12px;border-top:1px solid #d5dbe2;text-decoration:none;color:var(--text);background:#fff}
+.tower a.fl:hover{background:#eef6fb}
+.tower a.fl .no{font-weight:700;font-size:17px;color:#1f3b57;text-align:center;background:#e6eefb;border-radius:6px}
+.tower a.fl .ti b{display:block}.tower a.fl .ti span{font-size:13px;color:var(--muted)}
+.tower a.fl .st{font-size:12.5px;text-align:right;color:#13733a;font-weight:700}.tower a.fl .st small{display:block;color:var(--muted);font-weight:400}
+.tower a.fl.slot{background:repeating-linear-gradient(135deg,#fff 0 12px,#fbf7ef 12px 24px)}
+.tower a.fl.slot .st{color:#a35c00}
+@media (max-width:560px){.tower a.fl{grid-template-columns:42px 1fr}.tower a.fl .st{grid-column:2;text-align:left}.tower .floor>summary{grid-template-columns:50px 1fr}.tower .floor .fct{grid-column:2}}
+.cover3d{scroll-margin-top:60px}

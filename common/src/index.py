@@ -1,19 +1,19 @@
 # 첫 화면 — 공통과정 연구실 지도
-IDX['desc'] = COURSE + '(공통과정)을 처음 접하는 분을 위한 해설 연구실. {{N}}챕터 지도, 3D 캠퍼스, 챕터별 실험 · 퀴즈 · 팀 대항전.'
-IDX['cover_alt'] = '흰 바닥의 3D 캠퍼스. 기초 이론 · 도구 실습 · 활용과 정리 세 줄에 15챕터 작업대가 놓여 있고, 앞쪽에 박사 · 하루 · 초파리 연구원 · 주판봇이 서 있다.'
+IDX['desc'] = COURSE + '(공통과정)을 처음 접하는 분을 위한 해설 연구실. 건물 안내도, 3D 건물 대시보드, 챕터별 실험 · 퀴즈 · 팀 대항전.'
+IDX['cover_alt'] = '단면으로 자른 3D 건물. 기초 이론 · 도구 실습 · 활용과 정리 세 층에 15개 방이 놓여 있고, 건물 앞에 연구실 식구 아홉 명이 서 있다.'
 IDX['stage_desc'] = {'기초 이론': '생성형 AI · LLM · 프롬프트 기초부터 고급 기법까지', '도구 실습': 'ChatGPT · Claude · Gemini · 이미지 · 음악 · 발표 자료', '활용과 정리': '산업별 활용 전략 · 윤리와 보안 · 종합 실습'}
 IDX['refs'] = [
-    dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)', by='안상선', URL='https://app.notion.com/p/mrobo2016/DX-AI-34017a4520ed80ddb8f4ee73dc6566c2'),
+    dict(id='notion', title='디지털전환(DX)과 생성형 AI의 이해 (과정 안내)', by='안상선', URL='https://app.notion.com/p/mrobo2016/DX-AI-34017a4520ed80ddb8f4ee73dc6566c2'),
     dict(id='pdf', title='사전교육 1~6차 자체 교안 (PDF)', by='안상선'),
     dict(id='book', title='참고 교재: 개념 이해로 시작하기 좋은 최고의 프롬프트 엔지니어링 강의', by='김진중'),
 ]
-IDX['models'] = ['3D 캠퍼스의 건물 크기와 배치는 설명용입니다.', '챕터 계획은 노션 회차표 기준이며 강의 진행 중 달라질 수 있습니다.']
+IDX['models'] = ['3D 건물의 크기와 배치는 설명용입니다.', '챕터 계획은 과정 회차표 기준이며 강의 진행 중 달라질 수 있습니다.']
 IDX['body'] = '''
 <header class="hero"><div class="wrap">
 <div class="kicker">현장형 AX 전문강사 양성 과정 · 공통 교육 · 해설 연구실</div>
 <h1>공통과정 AX 연구실<br><span style="font-size:.55em;color:#5b6874">디지털 전환과 생성형 AI를 처음부터 이해하는 {{N}}챕터</span></h1>
 <p class="question">“생성형 AI는 어떻게 글을 만들고, 나는 어떻게 지시해야 원하는 결과를 얻을까?”</p>
-<p>이 연구실은 노션 강좌 안내와 사전교육 교안을 바탕으로, AI를 처음 쓰는 재직자도 끝까지 읽을 수 있게 풀어 쓴 해설입니다. 위의 3D 캠퍼스에서 색 지붕이 켜진 건물을 누르면 그 챕터 해설로 갑니다.</p>
+<p>이 연구실은 과정 안내와 사전교육 교안을 바탕으로, AI를 처음 쓰는 재직자도 끝까지 읽을 수 있게 풀어 쓴 해설입니다. 아래 <a href="#chapters">건물 안내도</a>에서 층(단계)과 방(챕터)을 고르면 그 챕터 해설로 갑니다. 맨 위 <b>🏭 3D 대시보드</b> 버튼을 누르면 같은 건물을 3D로 둘러볼 수 있습니다.</p>
 <div class="statgrid">
  <div><b>{{N}}</b><span>회차 = 챕터</span></div>
  <div><b>1~2H</b><span>회차별 강의 시간</span></div>
@@ -21,6 +21,7 @@ IDX['body'] = '''
  <div><b>4</b><span>흐름 — DX 이해 · LLM 원리 · 도구 비교 · 프롬프트</span></div>
 </div>
 <div class="talk">''' + say('doc', 'front', '어서 오세요. 공통과정의 목표는 <b>“생성형 AI가 무엇이고, 어떻게 시키면 일을 잘하는지”</b>를 몸으로 아는 것입니다. 선수 과목은 없습니다.') + say('robo', 'coin', 'AI 도구는 많을수록 좋지! 오늘 다 가입하자!') + say('fly', 'point', '잠깐. 도구보다 먼저 “AI가 다음 단어를 확률로 고른다”는 원리부터 잡아야 결과를 의심할 수 있어.') + '''</div>
+{{CREW}}
 </div></header>
 
 <section class="level" id="course"><div class="wrap">
@@ -44,8 +45,8 @@ IDX['body'] = '''
 </div></section>
 
 <section class="level" id="chapters"><div class="wrap">
-<h2>{{N}}챕터 지도</h2>
-<p>기초 이론 → 도구 실습 → 활용과 정리의 세 단계로 나눴습니다. 카드를 누르면 그 챕터로 갑니다.</p>
+<h2>건물 안내도 — {{N}}챕터 = {{N}}개 방</h2>
+<p>기초 이론 → 도구 실습 → 활용과 정리의 세 단계로 나눴습니다. 아래층이 먼저 배우는 단계입니다. 방을 누르면 그 챕터로 갑니다.</p>
 {{CHAPTERS}}
 </div></section>
 
