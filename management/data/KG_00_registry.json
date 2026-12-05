@@ -35,7 +35,8 @@
     "management_ch16",
     "management_ch17",
     "management_ch18",
-    "management_ch19"
+    "management_ch19",
+    "management_ch20"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -109,7 +110,8 @@
     "management_ch16",
     "management_ch17",
     "management_ch18",
-    "management_ch19"
+    "management_ch19",
+    "management_ch20"
    ]
   },
   "lab:work/p1": {
@@ -1537,6 +1539,78 @@
    "type": "Method",
    "pages": [
     "management_ch19"
+   ]
+  },
+  "lab:topic/management-ch20": {
+   "ko": "AI 기반 데이터 요약 · 시각화 ① — 말로 차트 만들기",
+   "en": "Charts from natural-language commands",
+   "type": "Topic",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:concept/anatomy-of-a-chart-command": {
+   "ko": "차트 명령 구조",
+   "en": "anatomy of a chart command",
+   "type": "Concept",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:concept/command-changes-chart": {
+   "ko": "명령 → 차트",
+   "en": "command changes chart",
+   "type": "Concept",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:concept/fixing-vague-commands": {
+   "ko": "명령 점검",
+   "en": "fixing vague commands",
+   "type": "Concept",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:concept/reviewing-ai-charts": {
+   "ko": "차트 검수",
+   "en": "reviewing AI charts",
+   "type": "Concept",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:term/chart-command": {
+   "ko": "차트 명령",
+   "en": "chart command",
+   "type": "Term",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:term/total-check": {
+   "ko": "총합 대조",
+   "en": "total check",
+   "type": "Term",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:method/management_ch20-fly": {
+   "ko": "여섯 요소 명령 + 총합 대조",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch20"
+   ]
+  },
+  "lab:method/management_ch20-robo": {
+   "ko": "“예쁘게 차트 그려 줘”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch20"
    ]
   }
  }
