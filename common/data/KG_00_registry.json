@@ -22,7 +22,8 @@
     "common_ch03",
     "common_ch04",
     "common_ch05",
-    "common_ch06"
+    "common_ch06",
+    "common_ch07"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -537,7 +538,8 @@
    "en": "사전교육 5차 교안 「고급 프롬프트 엔지니어링 기법을 활용한 최적화」(MODULE 02-02)",
    "type": "Work",
    "pages": [
-    "common_ch05"
+    "common_ch05",
+    "common_ch07"
    ]
   },
   "lab:work/kojima": {
@@ -658,6 +660,94 @@
    "type": "Method",
    "pages": [
     "common_ch06"
+   ]
+  },
+  "lab:topic/common-ch07": {
+   "ko": "종합 실습 1",
+   "en": "Integrated practice 1",
+   "type": "Topic",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:concept/combined-prompting-for-campaign-planning": {
+   "ko": "기법 조합 캠페인 기획",
+   "en": "combined prompting for campaign planning",
+   "type": "Concept",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:concept/chained-market-analysis-report": {
+   "ko": "체이닝 기반 시장 분석",
+   "en": "chained market analysis report",
+   "type": "Concept",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:concept/six-step-concept-explanation": {
+   "ko": "개념 설명 6단계 틀",
+   "en": "six-step concept explanation",
+   "type": "Concept",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:concept/diagnosing-prompt-mistakes": {
+   "ko": "프롬프트 실수 진단",
+   "en": "diagnosing prompt mistakes",
+   "type": "Concept",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:concept/prompt-library-with-variables": {
+   "ko": "프롬프트 라이브러리",
+   "en": "prompt library with variables",
+   "type": "Concept",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:term/swot": {
+   "ko": "SWOT",
+   "en": "swot",
+   "type": "Term",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:term/inventory-turnover": {
+   "ko": "재고 회전율",
+   "en": "inventory turnover",
+   "type": "Term",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:term/prompt-library": {
+   "ko": "프롬프트 라이브러리",
+   "en": "prompt library",
+   "type": "Term",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:method/common_ch07-fly": {
+   "ko": "단계마다 알맞은 기법 섞기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch07"
+   ]
+  },
+  "lab:method/common_ch07-robo": {
+   "ko": "퓨샷 하나로 전부",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch07"
    ]
   }
  }
