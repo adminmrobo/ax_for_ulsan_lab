@@ -54,7 +54,8 @@
     "management_ch35",
     "management_ch36",
     "management_ch37",
-    "management_ch38"
+    "management_ch38",
+    "management_ch39"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -147,7 +148,8 @@
     "management_ch35",
     "management_ch36",
     "management_ch37",
-    "management_ch38"
+    "management_ch38",
+    "management_ch39"
    ]
   },
   "lab:work/p1": {
@@ -3003,6 +3005,78 @@
    "type": "Method",
    "pages": [
     "management_ch38"
+   ]
+  },
+  "lab:topic/management-ch39": {
+   "ko": "Demo Day 본 발표 ② — 최종 피드백과 포트폴리오 완성",
+   "en": "Final feedback and portfolio completion",
+   "type": "Topic",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:concept/synthesizing-feedback": {
+   "ko": "피드백 종합",
+   "en": "synthesizing feedback",
+   "type": "Concept",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:concept/growth-chart": {
+   "ko": "성장 기록",
+   "en": "growth chart",
+   "type": "Concept",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:concept/finalizing-the-portfolio": {
+   "ko": "포트폴리오 완성",
+   "en": "finalizing the portfolio",
+   "type": "Concept",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:concept/90-day-plan": {
+   "ko": "수료 뒤 실행 계획",
+   "en": "90-day plan",
+   "type": "Concept",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:term/growth-chart": {
+   "ko": "성장 그래프",
+   "en": "growth chart",
+   "type": "Term",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:term/90-day-plan": {
+   "ko": "90일 계획",
+   "en": "90 day plan",
+   "type": "Term",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:method/management_ch39-fly": {
+   "ko": "세 분류 정리 + 성장 그래프 + 포트폴리오 v1.0 + 90일 계획",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch39"
+   ]
+  },
+  "lab:method/management_ch39-robo": {
+   "ko": "평가지는 서랍에",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch39"
    ]
   }
  }
