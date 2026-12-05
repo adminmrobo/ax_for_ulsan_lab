@@ -24,7 +24,8 @@
     "common_ch05",
     "common_ch06",
     "common_ch07",
-    "common_ch08"
+    "common_ch08",
+    "common_ch09"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -403,7 +404,8 @@
    "en": "remix",
    "type": "Term",
    "pages": [
-    "common_ch04"
+    "common_ch04",
+    "common_ch09"
    ]
   },
   "lab:term/upscale": {
@@ -427,7 +429,8 @@
    "en": "사전교육 4차 교안 「다양한 생성형 AI 도구 및 프롬프트를 활용한 강의 콘텐트(이미지, 강의 슬라이드, 배경음악) 만들기」(MODULE 02-01)",
    "type": "Work",
    "pages": [
-    "common_ch04"
+    "common_ch04",
+    "common_ch09"
    ]
   },
   "lab:method/common_ch04-fly": {
@@ -846,6 +849,94 @@
    "type": "Method",
    "pages": [
     "common_ch08"
+   ]
+  },
+  "lab:topic/common-ch09": {
+   "ko": "이미지 생성 AI 이해 및 실습",
+   "en": "Image generation AI",
+   "type": "Topic",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:concept/diffusion-image-generation": {
+   "ko": "확산 기반 이미지 생성",
+   "en": "diffusion image generation",
+   "type": "Concept",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:concept/anatomy-of-an-image-prompt": {
+   "ko": "이미지 프롬프트 구조 분석",
+   "en": "anatomy of an image prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:concept/reusing-a-one-shot-image-prompt": {
+   "ko": "원샷 이미지 프롬프트 재사용",
+   "en": "reusing a one-shot image prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:concept/selecting-drafts-and-controlled-remix": {
+   "ko": "시안 선택과 반복 수정",
+   "en": "selecting drafts and controlled remix",
+   "type": "Concept",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:concept/checking-generated-images-before-use": {
+   "ko": "생성 이미지 사용 점검",
+   "en": "checking generated images before use",
+   "type": "Concept",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:term/diffusion": {
+   "ko": "확산",
+   "en": "diffusion",
+   "type": "Term",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:term/one-shot-prompt": {
+   "ko": "원샷 지시서",
+   "en": "one shot prompt",
+   "type": "Term",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:work/n9": {
+   "ko": "공통과정 9회차 실습 자료 — 원샷 이미지 프롬프트(오렌지 · 바나나 캐릭터)",
+   "en": "공통과정 9회차 실습 자료 — 원샷 이미지 프롬프트(오렌지 · 바나나 캐릭터)",
+   "type": "Work",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:method/common_ch09-fly": {
+   "ko": "원샷 뼈대 + 변수만 바꾸기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch09"
+   ]
+  },
+  "lab:method/common_ch09-robo": {
+   "ko": "장마다 새 지시서",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch09"
    ]
   }
  }
