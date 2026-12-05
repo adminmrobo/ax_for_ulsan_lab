@@ -34,7 +34,8 @@
     "manufacturing_ch15",
     "manufacturing_ch16",
     "manufacturing_ch17",
-    "manufacturing_ch18"
+    "manufacturing_ch18",
+    "manufacturing_ch19"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -107,7 +108,8 @@
     "manufacturing_ch15",
     "manufacturing_ch16",
     "manufacturing_ch17",
-    "manufacturing_ch18"
+    "manufacturing_ch18",
+    "manufacturing_ch19"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1492,6 +1494,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch18"
+   ]
+  },
+  "lab:topic/manufacturing-ch19": {
+   "ko": "AI 기반 현장 보고서 자동화 ① — 생산일보 · 점검 기록",
+   "en": "Automating daily production and inspection reports",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:concept/source-mapping": {
+   "ko": "데이터 출처 매핑",
+   "en": "source mapping",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:concept/human-review-of-ai-drafts": {
+   "ko": "AI 초안 검토",
+   "en": "human review of AI drafts",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:concept/inspection-log-summarization": {
+   "ko": "점검 기록 요약",
+   "en": "inspection log summarization",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:concept/report-automation-workflow": {
+   "ko": "보고 자동화 워크플로",
+   "en": "report automation workflow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:term/source-map": {
+   "ko": "원자료 지도",
+   "en": "source map",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:term/prompt-template": {
+   "ko": "고정 지시서",
+   "en": "prompt template",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:method/manufacturing_ch19-fly": {
+   "ko": "원자료 지도 → 고정 지시서 → 숫자 · 추측 · 누락 검토 → 서명",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch19"
+   ]
+  },
+  "lab:method/manufacturing_ch19-robo": {
+   "ko": "AI 초안 그대로 서명",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch19"
    ]
   }
  }
