@@ -31,7 +31,8 @@
     "manufacturing_ch12",
     "manufacturing_ch13",
     "manufacturing_ch14",
-    "manufacturing_ch15"
+    "manufacturing_ch15",
+    "manufacturing_ch16"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -101,7 +102,8 @@
     "manufacturing_ch12",
     "manufacturing_ch13",
     "manufacturing_ch14",
-    "manufacturing_ch15"
+    "manufacturing_ch15",
+    "manufacturing_ch16"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1222,6 +1224,102 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch15"
+   ]
+  },
+  "lab:topic/manufacturing-ch16": {
+   "ko": "제조 데이터 분석 ② — 불량 원인 찾기",
+   "en": "Finding the causes of defects with data",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:concept/pareto-analysis": {
+   "ko": "파레토 분석",
+   "en": "Pareto analysis",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:concept/cause-and-effect-fishbone-diagram": {
+   "ko": "특성요인도",
+   "en": "cause-and-effect (fishbone) diagram",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:concept/hypothesis-check-by-stratified-comparison": {
+   "ko": "층별 비교 검증",
+   "en": "hypothesis check by stratified comparison",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:concept/root-cause-analysis-5-whys": {
+   "ko": "근본 원인 분석",
+   "en": "root cause analysis (5 Whys)",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:term/pareto-analysis": {
+   "ko": "파레토",
+   "en": "pareto analysis",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:term/fishbone-diagram": {
+   "ko": "특성요인도",
+   "en": "fishbone diagram",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:term/five-whys": {
+   "ko": "5 Why",
+   "en": "five whys",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:work/ishikawa": {
+   "ko": "Guide to Quality Control",
+   "en": "Guide to Quality Control",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:work/ohno": {
+   "ko": "Toyota Production System: Beyond Large-Scale Production",
+   "en": "Toyota Production System: Beyond Large-Scale Production",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:method/manufacturing_ch16-fly": {
+   "ko": "파레토 → 특성요인도 → 두 묶음 검증 → 5 Why",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch16"
+   ]
+  },
+  "lab:method/manufacturing_ch16-robo": {
+   "ko": "AI 일반론 + “작업자 주의”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch16"
    ]
   }
  }
