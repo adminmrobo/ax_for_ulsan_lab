@@ -19,7 +19,8 @@
    "pages": [
     "manufacturing_ch01",
     "manufacturing_ch02",
-    "manufacturing_ch03"
+    "manufacturing_ch03",
+    "manufacturing_ch04"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -77,7 +78,8 @@
    "pages": [
     "manufacturing_ch01",
     "manufacturing_ch02",
-    "manufacturing_ch03"
+    "manufacturing_ch03",
+    "manufacturing_ch04"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -254,6 +256,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch03"
+   ]
+  },
+  "lab:topic/manufacturing-ch04": {
+   "ko": "AI 기반 문서 · 보고 자동화 입문 — 생산일보와 현장 보고서",
+   "en": "Production reports with AI",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:concept/production-report-structure": {
+   "ko": "생산일보 구조",
+   "en": "production report structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:concept/shift-notes-to-table": {
+   "ko": "메모 구조화",
+   "en": "shift notes to table",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:concept/net-time-saving": {
+   "ko": "자동화 효과 계산",
+   "en": "net time saving",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:concept/incident-report": {
+   "ko": "사건 보고",
+   "en": "incident report",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:term/daily-production-report": {
+   "ko": "생산일보",
+   "en": "daily production report",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:term/incident-report": {
+   "ko": "이상 보고",
+   "en": "incident report",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:method/manufacturing_ch04-fly": {
+   "ko": "다섯 부분 + 메모 줄 대조 + 확인 포함 계산 + 여섯 순서",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch04"
+   ]
+  },
+  "lab:method/manufacturing_ch04-robo": {
+   "ko": "AI가 쓰면 확인 없이 끝",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch04"
    ]
   }
  }
