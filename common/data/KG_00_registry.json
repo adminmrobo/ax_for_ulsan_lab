@@ -29,7 +29,8 @@
     "common_ch10",
     "common_ch11",
     "common_ch12",
-    "common_ch13"
+    "common_ch13",
+    "common_ch14"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -321,7 +322,8 @@
    "type": "Term",
    "pages": [
     "common_ch03",
-    "common_ch06"
+    "common_ch06",
+    "common_ch14"
    ]
   },
   "lab:work/p3": {
@@ -329,7 +331,8 @@
    "en": "사전교육 3차 교안 「ChatGPT 대학생 공식 가이드로 본 프롬프트 엔지니어링의 기초 및 프롬프트 디자인 최적화」(MODULE 01-03)",
    "type": "Work",
    "pages": [
-    "common_ch03"
+    "common_ch03",
+    "common_ch14"
    ]
   },
   "lab:method/common_ch03-fly": {
@@ -1321,6 +1324,86 @@
    "type": "Method",
    "pages": [
     "common_ch13"
+   ]
+  },
+  "lab:topic/common-ch14": {
+   "ko": "생성형 AI의 윤리와 보안",
+   "en": "Ethics and security",
+   "type": "Topic",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:concept/data-classification-before-input": {
+   "ko": "자료 등급과 입력 판단",
+   "en": "data classification before input",
+   "type": "Concept",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:concept/masking-sensitive-data": {
+   "ko": "마스킹",
+   "en": "masking sensitive data",
+   "type": "Concept",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:concept/catching-hallucinations": {
+   "ko": "환각 대응",
+   "en": "catching hallucinations",
+   "type": "Concept",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:concept/copyright-and-ai-disclosure": {
+   "ko": "저작권과 투명성",
+   "en": "copyright and AI disclosure",
+   "type": "Concept",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:concept/team-ai-usage-policy": {
+   "ko": "팀 AI 사용 지침",
+   "en": "team AI usage policy",
+   "type": "Concept",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:term/masking": {
+   "ko": "마스킹",
+   "en": "masking",
+   "type": "Term",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:term/ai-disclosure": {
+   "ko": "AI 사용 표시",
+   "en": "ai disclosure",
+   "type": "Term",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:method/common_ch14-fly": {
+   "ko": "등급 보고, 가린 뒤 올리기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch14"
+   ]
+  },
+  "lab:method/common_ch14-robo": {
+   "ko": "그대로 올리고 나중에 조심",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch14"
    ]
   }
  }
