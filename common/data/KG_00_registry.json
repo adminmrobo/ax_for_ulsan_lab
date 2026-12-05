@@ -21,7 +21,8 @@
     "common_ch02",
     "common_ch03",
     "common_ch04",
-    "common_ch05"
+    "common_ch05",
+    "common_ch06"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -311,7 +312,8 @@
    "en": "hallucination",
    "type": "Term",
    "pages": [
-    "common_ch03"
+    "common_ch03",
+    "common_ch06"
    ]
   },
   "lab:work/p3": {
@@ -568,6 +570,94 @@
    "type": "Method",
    "pages": [
     "common_ch05"
+   ]
+  },
+  "lab:topic/common-ch06": {
+   "ko": "ChatGPT 실습 및 활용",
+   "en": "Hands-on with ChatGPT",
+   "type": "Topic",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:concept/chat-assistant-basic-features": {
+   "ko": "대화형 AI 도구의 기본 기능",
+   "en": "chat assistant basic features",
+   "type": "Concept",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:concept/layered-document-summarization": {
+   "ko": "단계별 문서 요약",
+   "en": "layered document summarization",
+   "type": "Concept",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:concept/grounding-summary-claims-in-the-source": {
+   "ko": "요약의 근거 확인",
+   "en": "grounding summary claims in the source",
+   "type": "Concept",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:concept/audience-adapted-explanation": {
+   "ko": "대상 맞춤 설명",
+   "en": "audience-adapted explanation",
+   "type": "Concept",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:concept/question-answering-over-work-documents": {
+   "ko": "업무 문서 질의응답",
+   "en": "question answering over work documents",
+   "type": "Concept",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:term/proof-of-work": {
+   "ko": "작업 증명",
+   "en": "proof of work",
+   "type": "Term",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:term/source-section": {
+   "ko": "근거 절",
+   "en": "source section",
+   "type": "Term",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:work/btc": {
+   "ko": "Bitcoin: A Peer-to-Peer Electronic Cash System (2008) — 6회차 실습 자료",
+   "en": "Bitcoin: A Peer-to-Peer Electronic Cash System (2008) — 6회차 실습 자료",
+   "type": "Work",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:method/common_ch06-fly": {
+   "ko": "근거 절 확인 후 넣기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch06"
+   ]
+  },
+  "lab:method/common_ch06-robo": {
+   "ko": "AI 요약 그대로 넣기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch06"
    ]
   }
  }
