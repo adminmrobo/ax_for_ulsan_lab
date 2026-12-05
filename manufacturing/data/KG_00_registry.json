@@ -40,7 +40,8 @@
     "manufacturing_ch21",
     "manufacturing_ch22",
     "manufacturing_ch23",
-    "manufacturing_ch24"
+    "manufacturing_ch24",
+    "manufacturing_ch25"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -119,7 +120,8 @@
     "manufacturing_ch21",
     "manufacturing_ch22",
     "manufacturing_ch23",
-    "manufacturing_ch24"
+    "manufacturing_ch24",
+    "manufacturing_ch25"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1968,6 +1970,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch24"
+   ]
+  },
+  "lab:topic/manufacturing-ch25": {
+   "ko": "특화과정 종합 프로젝트 — 현장 데이터 분석 + 보고 자동화 한 건",
+   "en": "Capstone: one shop-floor analysis with automated reporting",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:concept/scoping-the-first-version": {
+   "ko": "프로젝트 범위 정하기",
+   "en": "scoping the first version",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:concept/deliverable-tracking": {
+   "ko": "프로젝트 진행 관리",
+   "en": "deliverable tracking",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:concept/measuring-before-and-after": {
+   "ko": "효과 측정",
+   "en": "measuring before and after",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:concept/7-minute-progress-pitch": {
+   "ko": "중간 발표",
+   "en": "7-minute progress pitch",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:term/mvp": {
+   "ko": "첫 버전",
+   "en": "mvp",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:term/progress-board": {
+   "ko": "진행판",
+   "en": "progress board",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:method/manufacturing_ch25-fly": {
+   "ko": "첫 버전 범위 → 진행판 → 세 지표 → 7분 발표",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch25"
+   ]
+  },
+  "lab:method/manufacturing_ch25-robo": {
+   "ko": "센서 · 대시보드 · 챗봇 · 예측 모델 다 넣기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch25"
    ]
   }
  }
