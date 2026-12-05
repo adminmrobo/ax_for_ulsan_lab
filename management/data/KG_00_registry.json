@@ -30,7 +30,8 @@
     "management_ch11",
     "management_ch12",
     "management_ch13",
-    "management_ch14"
+    "management_ch14",
+    "management_ch15"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -99,7 +100,8 @@
     "management_ch11",
     "management_ch12",
     "management_ch13",
-    "management_ch14"
+    "management_ch14",
+    "management_ch15"
    ]
   },
   "lab:work/p1": {
@@ -1143,6 +1145,78 @@
    "type": "Method",
    "pages": [
     "management_ch14"
+   ]
+  },
+  "lab:topic/management-ch15": {
+   "ko": "AI 기획 · 보고 고도화 ② — 핵심 추출과 시각화",
+   "en": "Extract, tabulate, visualize",
+   "type": "Topic",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:concept/key-information-extraction": {
+   "ko": "핵심 추출",
+   "en": "key information extraction",
+   "type": "Concept",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:concept/structured-extraction-table": {
+   "ko": "구조화 출력",
+   "en": "structured extraction table",
+   "type": "Concept",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:concept/choosing-a-chart": {
+   "ko": "차트 선택",
+   "en": "choosing a chart",
+   "type": "Concept",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:concept/honest-axes": {
+   "ko": "시각화 정직성",
+   "en": "honest axes",
+   "type": "Concept",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:term/key-extraction": {
+   "ko": "핵심 추출",
+   "en": "key extraction",
+   "type": "Term",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:term/truncated-axis": {
+   "ko": "잘린 축",
+   "en": "truncated axis",
+   "type": "Term",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:method/management_ch15-fly": {
+   "ko": "추출 → 표 → 그래프 한 장",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch15"
+   ]
+  },
+  "lab:method/management_ch15-robo": {
+   "ko": "3쪽 요약 + 3D 원그래프",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch15"
    ]
   }
  }
