@@ -348,7 +348,8 @@ def page_html(P, prev, nxt, fname):
     B = []
     navs = [('top', '처음'), ('first', '3줄'), ('crew', '두 팀'), ('why', '왜')] + [(s['id'], '%d %s' % (i + 1, s['short'])) for i, s in enumerate(P['steps'])] + [('duel', '대항전'), ('summary', '정리'), ('more', '색인')]
     B.append(topnav(P, navs))
-    B.append(stage3d(P['scene'], P['cover_alt'], P['hud'], '%s · %s' % (SERIES, P['chip']), P.get('cover_cast', (('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin')))))
+    B.append(stage3d(P['scene'], P['cover_alt'], P['hud'], '%s · %s' % (SERIES, P['chip']), P.get('cover_cast', (('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin'))),
+                       ' data-title="%s" data-stage="%s" data-num="%s"' % (E(P['title']), P['_stage'], P['num'])))
     kp = ''.join('<div><b>%s</b><span>%s</span></div>' % kv for kv in P['kpis'])
     B.append('<main id="top"><header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s<br><span style="font-size:.55em;color:#5b6874">%s</span></h1><p class="question">%s</p>%s%s@@TIME@@<section class="kpis" aria-label="이 챕터의 숫자 요약">%s</section><p style="font-size:13px;color:#5b6874">%s</p>@@CEO@@<div class="talk">%s</div></div></header>' % (
         P['kicker'], P['title'], P['subtitle'], P['question'], pxcover('cover_' + P['num'], P['title'] + ' 표지 그림. ' + P.get('px_alt', '흰 공장 연구실에서 연구실 캐릭터들이 이 챕터의 장면을 보여 주는 픽셀아트')), P['intro'], kp, P.get('kpi_note', ''), ''.join(say(*t) for t in P['hero_talk'])))
@@ -373,7 +374,7 @@ def page_html(P, prev, nxt, fname):
     B.append('<section class="kgx kgx-sec level" id="export"><div class="kgx-wrap"><h2>온톨로지·서지 꾸러미 — 이 챕터의 지식을 가져가기</h2><p class="kgx-sub">지식 색인을 출처와 함께 파일로 내려받습니다. Zotero(BibTeX·RIS), Protégé(Turtle), Neo4j·Gephi(CSV), 여러 페이지 합치기(kg.json)에 씁니다.</p><div id="export-mount"></div></div></section></div></details></div></section></main>')
     B.append(footer(P, prev, nxt))
     body = '\n'.join(B)
-    body = body.replace('@@CEO@@', ceo_box(P)).replace('@@TIME@@', time_badge(P, read_min(body)))
+    body = body.replace('@@CEO@@', ceo_box(P) if CEO_SEC else '').replace('@@TIME@@', time_badge(P, read_min(body)))
     sp, exmap = collect_sprites(body, True)
     quiz = {s['id']: s['quiz'] for s in P['steps'] if s.get('quiz')}
     data_js = 'var SPRITE=%s;\nvar EXMAP=%s;\nvar QUIZ=%s;\nvar GL=%s;\n' % (esc_json(sp), esc_json(exmap), esc_json(quiz), esc_json({k: v[:3] for k, v in P.get('gloss', {}).items()}))

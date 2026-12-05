@@ -3,5 +3,134 @@
  "series": "공통과정 AX 연구실",
  "updated": "2026-12-05",
  "domain": "ax",
- "ids": {}
+ "ids": {
+  "lab:topic/common-ch01": {
+   "ko": "생성형 AI 개요 및 기초 개념",
+   "en": "Generative AI overview and basic concepts",
+   "type": "Topic",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:topic/generative-ai": {
+   "ko": "생성형 AI",
+   "en": "generative AI",
+   "type": "Area",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:concept/three-stages-of-digital-transformation": {
+   "ko": "디지털 전환의 3단계",
+   "en": "three stages of digital transformation",
+   "type": "Concept",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:concept/rule-based-vs-learning-based": {
+   "ko": "규칙 기반과 학습 기반",
+   "en": "rule based vs learning based",
+   "type": "Concept",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:concept/next-token-prediction": {
+   "ko": "다음 토큰 예측",
+   "en": "next token prediction",
+   "type": "Concept",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:concept/deterministic-vs-probabilistic": {
+   "ko": "결정적 실행과 확률적 생성",
+   "en": "deterministic vs probabilistic",
+   "type": "Concept",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:concept/five-prompt-rules": {
+   "ko": "프롬프트 5대 규칙",
+   "en": "five prompt rules",
+   "type": "Concept",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:term/token": {
+   "ko": "토큰",
+   "en": "token",
+   "type": "Term",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:term/temperature": {
+   "ko": "온도",
+   "en": "temperature",
+   "type": "Term",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:term/target-label": {
+   "ko": "정답 변수",
+   "en": "target label",
+   "type": "Term",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:term/fine-tuning": {
+   "ko": "미세 조정",
+   "en": "fine tuning",
+   "type": "Term",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:work/p1": {
+   "ko": "사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」(MODULE 01-01)",
+   "en": "사전교육 1차 교안 「쉬운 비유로 생성형 AI의 원리를 이해하고, 프롬프트 엔지니어링을 파이썬 코딩과 비교하여 마스터하기」(MODULE 01-01)",
+   "type": "Work",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:work/notion": {
+   "ko": "디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)",
+   "en": "디지털전환(DX)과 생성형 AI의 이해 (노션 강좌 안내)",
+   "type": "Work",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:work/fish": {
+   "ko": "Fish Market dataset (Kaggle)",
+   "en": "Fish Market dataset (Kaggle)",
+   "type": "Work",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:method/common_ch01-fly": {
+   "ko": "사람이 정한 길이 기준",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch01"
+   ]
+  },
+  "lab:method/common_ch01-robo": {
+   "ko": "예시로 찾은 기준",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch01"
+   ]
+  }
+ }
 }
