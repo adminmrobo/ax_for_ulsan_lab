@@ -27,7 +27,8 @@
     "manufacturing_ch08",
     "manufacturing_ch09",
     "manufacturing_ch10",
-    "manufacturing_ch11"
+    "manufacturing_ch11",
+    "manufacturing_ch12"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -93,7 +94,8 @@
     "manufacturing_ch08",
     "manufacturing_ch09",
     "manufacturing_ch10",
-    "manufacturing_ch11"
+    "manufacturing_ch11",
+    "manufacturing_ch12"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -894,6 +896,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch11"
+   ]
+  },
+  "lab:topic/manufacturing-ch12": {
+   "ko": "제조 데이터 파이프라인 — MES · ERP · IoT 사이의 길",
+   "en": "Manufacturing data pipeline",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:concept/data-sources": {
+   "ko": "데이터 출처",
+   "en": "data sources",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:concept/order-to-cost-data-flow": {
+   "ko": "데이터 흐름",
+   "en": "order-to-cost data flow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:concept/sampling-and-aggregation": {
+   "ko": "데이터 집계 주기",
+   "en": "sampling and aggregation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:concept/data-dictionary": {
+   "ko": "데이터 사전",
+   "en": "data dictionary",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:term/data-pipeline": {
+   "ko": "데이터 파이프라인",
+   "en": "data pipeline",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:term/data-dictionary": {
+   "ko": "항목 정의서",
+   "en": "data dictionary",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:work/excel": {
+   "ko": "Excel specifications and limits",
+   "en": "Excel specifications and limits",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:method/manufacturing_ch12-fly": {
+   "ko": "네 출처 + 흐름 지도 + 요약 주기 + 항목 정의서",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch12"
+   ]
+  },
+  "lab:method/manufacturing_ch12-robo": {
+   "ko": "1초 값 전부 저장, 큰 숫자가 정답",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch12"
    ]
   }
  }
