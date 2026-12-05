@@ -29,7 +29,8 @@
     "manufacturing_ch10",
     "manufacturing_ch11",
     "manufacturing_ch12",
-    "manufacturing_ch13"
+    "manufacturing_ch13",
+    "manufacturing_ch14"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -97,7 +98,8 @@
     "manufacturing_ch10",
     "manufacturing_ch11",
     "manufacturing_ch12",
-    "manufacturing_ch13"
+    "manufacturing_ch13",
+    "manufacturing_ch14"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1058,6 +1060,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch13"
+   ]
+  },
+  "lab:topic/manufacturing-ch14": {
+   "ko": "제조 데이터 수집 · 정제 — 믿을 수 있는 표 만들기",
+   "en": "Collecting and cleaning manufacturing data",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:concept/data-quality-issues": {
+   "ko": "데이터 품질 문제",
+   "en": "data quality issues",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:concept/cleaning-workflow": {
+   "ko": "정제 절차",
+   "en": "cleaning workflow",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:concept/cleaning-simulator": {
+   "ko": "정제 효과",
+   "en": "cleaning simulator",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:concept/validation-rules": {
+   "ko": "검증 규칙",
+   "en": "validation rules",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:term/consistency": {
+   "ko": "정합성",
+   "en": "consistency",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:term/missing": {
+   "ko": "결측",
+   "en": "missing",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:work/wickham": {
+   "ko": "Tidy Data",
+   "en": "Tidy Data",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:method/manufacturing_ch14-fly": {
+   "ko": "다섯 유형 + 여섯 순서 + 단계별 합계 + 정합성 규칙",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch14"
+   ]
+  },
+  "lab:method/manufacturing_ch14-robo": {
+   "ko": "이상한 줄은 그냥 삭제",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch14"
    ]
   }
  }
