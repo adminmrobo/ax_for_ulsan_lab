@@ -36,7 +36,8 @@
     "manufacturing_ch17",
     "manufacturing_ch18",
     "manufacturing_ch19",
-    "manufacturing_ch20"
+    "manufacturing_ch20",
+    "manufacturing_ch21"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -111,7 +112,8 @@
     "manufacturing_ch17",
     "manufacturing_ch18",
     "manufacturing_ch19",
-    "manufacturing_ch20"
+    "manufacturing_ch20",
+    "manufacturing_ch21"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1640,6 +1642,94 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch20"
+   ]
+  },
+  "lab:topic/manufacturing-ch21": {
+   "ko": "작업지시서 · SOP 자동 생성",
+   "en": "Generating work orders and SOPs",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:concept/sop-structure": {
+   "ko": "표준작업절차서 구성",
+   "en": "SOP structure",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:concept/capturing-tacit-knowledge": {
+   "ko": "암묵지의 문서화",
+   "en": "capturing tacit knowledge",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:concept/master-data-driven-document-generation": {
+   "ko": "기준 정보 기반 문서 생성",
+   "en": "master-data-driven document generation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:concept/document-control": {
+   "ko": "문서 개정 관리",
+   "en": "document control",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:term/sop": {
+   "ko": "SOP",
+   "en": "sop",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:term/key-point": {
+   "ko": "급소",
+   "en": "key point",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:term/master-data": {
+   "ko": "기준표",
+   "en": "master data",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:work/twi": {
+   "ko": "Training Within Industry: Job Instruction",
+   "en": "Training Within Industry: Job Instruction",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:method/manufacturing_ch21-fly": {
+   "ko": "단계 · 급소 · 이유 → 감각을 숫자로 → 기준표 지시서 → 시범 · 승인 · 이력",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch21"
+   ]
+  },
+  "lab:method/manufacturing_ch21-robo": {
+   "ko": "AI 일반 SOP 열 쪽 바로 게시",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch21"
    ]
   }
  }
