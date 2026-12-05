@@ -41,7 +41,8 @@
     "manufacturing_ch22",
     "manufacturing_ch23",
     "manufacturing_ch24",
-    "manufacturing_ch25"
+    "manufacturing_ch25",
+    "manufacturing_ch26"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -121,7 +122,8 @@
     "manufacturing_ch22",
     "manufacturing_ch23",
     "manufacturing_ch24",
-    "manufacturing_ch25"
+    "manufacturing_ch25",
+    "manufacturing_ch26"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -601,7 +603,8 @@
    "en": "Preparing Instructional Objectives",
    "type": "Work",
    "pages": [
-    "manufacturing_ch07"
+    "manufacturing_ch07",
+    "manufacturing_ch26"
    ]
   },
   "lab:work/anderson": {
@@ -2042,6 +2045,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch25"
+   ]
+  },
+  "lab:topic/manufacturing-ch26": {
+   "ko": "재직자 교육사례 설계 ① — 현장 사례를 교육 콘텐츠로",
+   "en": "Turning shop-floor cases into training content",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:concept/writing-learning-objectives-from-cases": {
+   "ko": "학습목표 진술",
+   "en": "writing learning objectives from cases",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:concept/scaffolded-practice": {
+   "ko": "점진적 실습 설계",
+   "en": "scaffolded practice",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:concept/practice-kit-design": {
+   "ko": "실습 자료 설계",
+   "en": "practice kit design",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:concept/rubric-based-assessment": {
+   "ko": "루브릭 평가",
+   "en": "rubric-based assessment",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:term/learning-objective": {
+   "ko": "학습목표",
+   "en": "learning objective",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:term/starter-file": {
+   "ko": "시작 파일",
+   "en": "starter file",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:term/rubric": {
+   "ko": "점검표",
+   "en": "rubric",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:method/manufacturing_ch26-fly": {
+   "ko": "ABCD 목표 → 세 단계 실습 → 꾸러미 넷 → 점검표",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch26"
+   ]
+  },
+  "lab:method/manufacturing_ch26-robo": {
+   "ko": "사례 이야기 30분 + 질의응답",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch26"
    ]
   }
  }
