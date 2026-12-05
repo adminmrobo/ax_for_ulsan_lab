@@ -43,7 +43,8 @@
     "management_ch24",
     "management_ch25",
     "management_ch26",
-    "management_ch27"
+    "management_ch27",
+    "management_ch28"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -125,7 +126,8 @@
     "management_ch24",
     "management_ch25",
     "management_ch26",
-    "management_ch27"
+    "management_ch27",
+    "management_ch28"
    ]
   },
   "lab:work/p1": {
@@ -2129,6 +2131,102 @@
    "type": "Method",
    "pages": [
     "management_ch27"
+   ]
+  },
+  "lab:topic/management-ch28": {
+   "ko": "강의 커리큘럼 설계 ② — 모듈 · 차시 구조와 평가",
+   "en": "Structuring sessions and designing evaluation",
+   "type": "Topic",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:concept/module-to-sessions": {
+   "ko": "차시 쪼개기",
+   "en": "module to sessions",
+   "type": "Concept",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:concept/output-chaining": {
+   "ko": "결과물 사슬",
+   "en": "output chaining",
+   "type": "Concept",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:concept/kirkpatrick-four-levels": {
+   "ko": "커크패트릭 모형",
+   "en": "Kirkpatrick four levels",
+   "type": "Concept",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:concept/normalized-gain": {
+   "ko": "학습 향상 계산",
+   "en": "normalized gain",
+   "type": "Concept",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:term/kirkpatrick-model": {
+   "ko": "커크패트릭 모형",
+   "en": "kirkpatrick model",
+   "type": "Term",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:term/normalized-gain": {
+   "ko": "정규화 향상",
+   "en": "normalized gain",
+   "type": "Term",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:term/output-chain": {
+   "ko": "결과물 사슬",
+   "en": "output chain",
+   "type": "Term",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:work/kirk": {
+   "ko": "Evaluating Training Programs: The Four Levels",
+   "en": "Evaluating Training Programs: The Four Levels",
+   "type": "Work",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:work/hake": {
+   "ko": "Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses",
+   "en": "Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses",
+   "type": "Work",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:method/management_ch28-fly": {
+   "ko": "결과물 사슬 + 네 층 평가 + 정규화 향상",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch28"
+   ]
+  },
+  "lab:method/management_ch28-robo": {
+   "ko": "만족도 4.8 한 줄 보고",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch28"
    ]
   }
  }
