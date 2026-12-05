@@ -25,7 +25,8 @@
     "management_ch06",
     "management_ch07",
     "management_ch08",
-    "management_ch09"
+    "management_ch09",
+    "management_ch10"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -89,7 +90,8 @@
     "management_ch06",
     "management_ch07",
     "management_ch08",
-    "management_ch09"
+    "management_ch09",
+    "management_ch10"
    ]
   },
   "lab:work/p1": {
@@ -748,6 +750,78 @@
    "type": "Method",
    "pages": [
     "management_ch09"
+   ]
+  },
+  "lab:topic/management-ch10": {
+   "ko": "공통과정 종합 실습 & 미니 워크숍",
+   "en": "Mini workshop: automate one document",
+   "type": "Topic",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:concept/picking-the-right-target": {
+   "ko": "대상 선정",
+   "en": "picking the right target",
+   "type": "Concept",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:concept/one-page-design": {
+   "ko": "자동화 설계서",
+   "en": "one-page design",
+   "type": "Concept",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:concept/run-it-three-times": {
+   "ko": "반복 검증",
+   "en": "run it three times",
+   "type": "Concept",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:concept/3-minute-share-out": {
+   "ko": "결과 공유",
+   "en": "3-minute share-out",
+   "type": "Concept",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:term/automation-design-sheet": {
+   "ko": "자동화 설계서",
+   "en": "automation design sheet",
+   "type": "Term",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:term/repeat-check": {
+   "ko": "반복 검증",
+   "en": "repeat check",
+   "type": "Term",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:method/management_ch10-fly": {
+   "ko": "점수로 고른 작고 자주 쓰는 문서",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch10"
+   ]
+  },
+  "lab:method/management_ch10-robo": {
+   "ko": "가장 크고 중요한 문서",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch10"
    ]
   }
  }
