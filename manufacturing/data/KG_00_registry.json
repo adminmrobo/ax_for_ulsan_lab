@@ -37,7 +37,8 @@
     "manufacturing_ch18",
     "manufacturing_ch19",
     "manufacturing_ch20",
-    "manufacturing_ch21"
+    "manufacturing_ch21",
+    "manufacturing_ch22"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -113,7 +114,8 @@
     "manufacturing_ch18",
     "manufacturing_ch19",
     "manufacturing_ch20",
-    "manufacturing_ch21"
+    "manufacturing_ch21",
+    "manufacturing_ch22"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -1730,6 +1732,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch21"
+   ]
+  },
+  "lab:topic/manufacturing-ch22": {
+   "ko": "공정 개선안 도출 — 데이터로 쓰는 개선 제안서",
+   "en": "Writing data-driven process improvement proposals",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:concept/impact-effort-matrix": {
+   "ko": "우선순위 매트릭스",
+   "en": "impact–effort matrix",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:concept/a3-report": {
+   "ko": "A3 문제 해결 보고서",
+   "en": "A3 report",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:concept/benefit-and-payback": {
+   "ko": "개선 효과 · 회수 기간",
+   "en": "benefit and payback",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:concept/writing-persuasive-proposals": {
+   "ko": "제안서 작성과 검토",
+   "en": "writing persuasive proposals",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:term/a3-report": {
+   "ko": "A3 보고서",
+   "en": "a3 report",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:term/payback-period": {
+   "ko": "회수 기간",
+   "en": "payback period",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:work/shook": {
+   "ko": "Managing to Learn: Using the A3 Management Process",
+   "en": "Managing to Learn: Using the A3 Management Process",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:method/manufacturing_ch22-fly": {
+   "ko": "효과 × 쉬움 → A3 한 장 → 회수 기간 → 숫자 · 결정 요청",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch22"
+   ]
+  },
+  "lab:method/manufacturing_ch22-robo": {
+   "ko": "새 사출기 도입 요청 한 줄",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch22"
    ]
   }
  }
