@@ -27,7 +27,8 @@
     "management_ch08",
     "management_ch09",
     "management_ch10",
-    "management_ch11"
+    "management_ch11",
+    "management_ch12"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -93,7 +94,8 @@
     "management_ch08",
     "management_ch09",
     "management_ch10",
-    "management_ch11"
+    "management_ch11",
+    "management_ch12"
    ]
   },
   "lab:work/p1": {
@@ -904,6 +906,94 @@
    "type": "Method",
    "pages": [
     "management_ch11"
+   ]
+  },
+  "lab:topic/management-ch12": {
+   "ko": "문서 자동화 실무 ② — RAG 개념",
+   "en": "Retrieval-augmented generation, explained",
+   "type": "Topic",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:concept/why-retrieval": {
+   "ko": "RAG가 필요한 이유",
+   "en": "why retrieval",
+   "type": "Concept",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:concept/rag-pipeline": {
+   "ko": "RAG 파이프라인",
+   "en": "RAG pipeline",
+   "type": "Concept",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:concept/retrieval-by-hand": {
+   "ko": "검색(리트리벌)",
+   "en": "retrieval by hand",
+   "type": "Concept",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:concept/grounded-answers": {
+   "ko": "답변 품질",
+   "en": "grounded answers",
+   "type": "Concept",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:term/rag": {
+   "ko": "RAG",
+   "en": "rag",
+   "type": "Term",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:term/embedding": {
+   "ko": "임베딩",
+   "en": "embedding",
+   "type": "Term",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:term/chunk": {
+   "ko": "조각(청크)",
+   "en": "chunk",
+   "type": "Term",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:work/lewis": {
+   "ko": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "en": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "type": "Work",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:method/management_ch12-fly": {
+   "ko": "RAG: 찾고 → 근거로 답 → 출처",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch12"
+   ]
+  },
+  "lab:method/management_ch12-robo": {
+   "ko": "AI에게 그냥 질문",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch12"
    ]
   }
  }
