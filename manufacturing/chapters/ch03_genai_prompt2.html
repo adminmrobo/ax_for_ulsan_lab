@@ -638,14 +638,125 @@ body.quick #guide .fold{display:block!important}
 .tower a.fl.slot .st{color:#a35c00}
 @media (max-width:560px){.tower a.fl{grid-template-columns:42px 1fr}.tower a.fl .st{grid-column:2;text-align:left}.tower .floor>summary{grid-template-columns:50px 1fr}.tower .floor .fct{grid-column:2}}
 .cover3d{scroll-margin-top:60px}
+/* 원본 실습 */
+.srclab{background:#f6faf9}
+.sl-lead{font-size:15px;color:#3d4a55;margin:4px 0 14px}
+.sl-card{background:#fff;border:1px solid #d6e3e0;border-radius:14px;padding:16px 16px 12px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sl-card h3{margin:2px 0 8px;font-size:19px}
+.sl-origin{display:inline-block;font-size:12px;color:#0b6f7a;background:#e3f3f1;border-radius:999px;padding:2px 10px;margin:0}
+.sl-goal{margin:4px 0 10px}
+.sl-sit{background:#fff8ea;border-left:4px solid #e2a23b;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:15px}
+.sl-sit b{display:block;font-size:12px;color:#a35c00;margin-bottom:2px}
+.sl-steps{margin:8px 0 10px 1.2em;padding:0}.sl-steps li{margin:3px 0}
+.pbox{border:1px solid #c9d6e2;border-radius:10px;margin:10px 0;overflow:hidden;background:#f9fbfd}
+.pbh{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#eaf1f8;padding:6px 10px;font-size:14px}
+.pbh .cpy{white-space:nowrap;flex-shrink:0;border:1px solid #1e55c8;background:#fff;color:#1e55c8;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;min-height:32px}
+.pbox pre{margin:0;padding:10px 12px;white-space:pre-wrap;word-break:break-word;font-size:13.5px;line-height:1.6;max-height:360px;overflow:auto;font-family:'IBM Plex Sans KR',ui-monospace,monospace}
+.pbox .pn{margin:0;padding:6px 12px 8px;font-size:13px;color:#5b6874;border-top:1px dashed #d4dde6}
+.sl-live{margin:12px 0;padding:12px;border:1px dashed #9cc7c0;border-radius:10px;background:#fbfefd;overflow-x:auto}
+.sl-watch{background:#f3f5fb;border-radius:8px;padding:8px 12px;margin:10px 0;font-size:14px}.sl-watch ul{margin:4px 0 0 1.1em;padding:0}
+.sl-lesson{font-size:15px;background:#eef7ee;border-radius:8px;padding:8px 12px;margin:8px 0 0}
+.sl-live table{border-collapse:collapse;font-size:13.5px;width:100%}.sl-live th,.sl-live td{border:1px solid #dde5ea;padding:4px 6px;text-align:center}.sl-live th{background:#eef3f6}
+.sl-live .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.sl-live button.sb{border:1px solid #0b7a86;background:#fff;color:#0b7a86;border-radius:8px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
+.sl-live button.sb.on{background:#0b7a86;color:#fff}
+.sl-live .out{margin-top:8px;font-size:14px}
+.sl-live .hl{background:#ffe7c2}.sl-live .bad{color:#b3261e;font-weight:700}.sl-live .ok{color:#1b7a3a;font-weight:700}
+.sl-live .bar{display:inline-block;height:12px;background:#0b7a86;border-radius:3px;vertical-align:middle}
+.sl-live pre.ascii{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.35;background:#f7f7f2;padding:8px;border-radius:6px;overflow-x:auto;white-space:pre}
+.sl-live input[type=range]{width:100%;max-width:320px}
+.sl-live label{font-size:14px}
 </style></head><body data-root="../"><div id="prog"></div><div id="tip" role="tooltip"></div>
-<nav class="top" aria-label="이 페이지 차례"><a class="brand" href="../index.html"><span class="hex">3</span>제조업 AX 연구실</a><div class="links"><a href="#top">처음</a><a href="#first">3줄</a><a href="#crew">두 팀</a><a href="#why">왜</a><a href="#s1">1 네 요소</a><a href="#s2">2 다섯 패턴</a><a href="#s3">3 예시 붙이기</a><a href="#s4">4 결과 확인</a><a href="#duel">대항전</a><a href="#summary">정리</a><a href="#more">색인</a></div></nav>
+<nav class="top" aria-label="이 페이지 차례"><a class="brand" href="../index.html"><span class="hex">3</span>제조업 AX 연구실</a><div class="links"><a href="#top">처음</a><a href="#first">3줄</a><a href="#crew">두 팀</a><a href="#why">왜</a><a href="#src">원본 실습</a><a href="#s1">1 네 요소</a><a href="#s2">2 다섯 패턴</a><a href="#s3">3 예시 붙이기</a><a href="#s4">4 결과 확인</a><a href="#duel">대항전</a><a href="#summary">정리</a><a href="#more">색인</a></div></nav>
 <div class="viewbar" role="group" aria-label="보기 방식"><div class="wrap"><span class="vb-l">보기</span><button type="button" class="vbt on" data-v="read" aria-pressed="true">📖 읽기 화면</button><button type="button" class="vbt" data-v="3d" aria-pressed="false">🏭 3D 대시보드</button><span class="vb-h">건물 · 작업대를 3D로 둘러봅니다</span></div></div><!-- lab-cover --><header class="cover3d" id="cover" hidden><div class="wrap"><div class="stage" id="stage" data-scene="slot" data-title="생성형 AI 원리 &amp; 프롬프트 ② — 제조 현장형 프롬프트 패턴" data-stage="공통" data-num="03"><canvas aria-label="흰 바닥의 3D 작업대. 챕터 3 「생성형 AI 원리 &amp; 프롬프트 ② — 제조 현장형 프롬프트 패턴」 장면."></canvas><div class="hud"><b>챕터 3</b> · 현장형 프롬프트 — 끌어서 둘러보기</div><div class="hud2" id="hud2"></div></div><div class="stagebar"><span class="cover-chip">제조업 AX 연구실 · 챕터 3 · 공통</span><span class="shelf"><img data-who="fly" data-mood="point" width="64" height="64" alt="" aria-hidden="true"><img data-who="sia" data-mood="smile" width="64" height="64" alt="" aria-hidden="true"><img data-who="doc" data-mood="front" width="64" height="64" alt="" aria-hidden="true"><img data-who="moa" data-mood="cheer" width="64" height="64" alt="" aria-hidden="true"><img data-who="robo" data-mood="coin" width="64" height="64" alt="" aria-hidden="true"></span><span class="hint3d">끌어서 돌리기 · 두 손가락이나 휠로 확대 · 물건에 손을 대면 설명</span></div></div></header><!-- /lab-cover -->
-<main id="top"><header class="hero"><div class="wrap"><div class="kicker">챕터 3 · 공통 · 실습</div><h1>생성형 AI 원리 & 프롬프트 ② — 제조 현장형 프롬프트 패턴<br><span style="font-size:.55em;color:#5b6874">지시서 네 요소, 다섯 가지 패턴, 예시 붙이기, 결과 확인 순서</span></h1><p class="question">“‘생산일보 써 줘’라고 했더니 우리 공장과 전혀 다른 양식이 나왔어요. 뭐가 빠졌을까요?”</p><p>2일차에 AI가 확률로 글을 만든다는 원리를 봤습니다. 확률이 원하는 쪽으로 가게 하려면 <b>무엇을 · 누구에게 · 어떤 모양으로</b> 줄지 알려 줘야 합니다. 오늘은 현장 문서용 <b>지시서(프롬프트) 네 요소</b>, 자주 쓰는 <b>다섯 가지 패턴</b>, 예시를 붙여 양식을 맞추는 법, 그리고 결과를 확인하는 순서를 실습합니다.</p><p class="timebar"><button type="button" class="bt quickbt" aria-pressed="false">⚡ 핵심만 보기</button><span>📖 읽기 약 10분</span><span>🎓 수업 약 4시간</span><span>강의 1.2시간 · 실습 2.8시간</span><small>수업 시간은 추정값입니다 — 과정 계획표의 단계 시간(공통 40 · 특화 60 · 실습 60시간)을 단계의 수업 일수로 나누고, 이론 챕터는 강의 60%, 실습 챕터는 실습 70%로 나눴습니다.</small></p><section class="kpis" aria-label="이 챕터의 숫자 요약"><div><b>4요소</b><span>역할 · 맥락 · 작업 · 형식</span></div><div><b>5패턴</b><span>요약 · 변환 · 추출 · 비교 · 초안</span></div><div><b>예시 1개</b><span>양식을 맞추는 가장 빠른 길</span></div><div><b>5단계</b><span>결과 확인 순서</span></div></section><p style="font-size:13px;color:#5b6874"></p><div class="talk"><div class="say"><img data-who="doc" data-mood="front" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-doc">박사 · 심판</span><p>지시서는 AI에게 주는 작업 지시서입니다. 현장 작업 지시서처럼 빠짐없이.</p></div></div><div class="say"><img data-who="robo" data-mood="happy" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-robo">주판봇 · 조장</span><p>“생산일보 써 줘” 한 줄이면 충분하지!</p></div></div><div class="say"><img data-who="fly" data-mood="magnify" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-fly">초파리 연구원 · 조장</span><p>그 한 줄로는 어느 라인, 어느 날짜, 무슨 양식인지 몰라.</p></div></div></div><section class="crewline" aria-label="오늘의 연구실 식구"><h4>오늘의 연구실 식구 <small>아홉 식구가 모두 나옵니다</small></h4><ul><li class="cw-j"><img data-who="doc" data-mood="front" width="56" height="56" alt="" aria-hidden="true"><b>박사</b><span>심판 · 선생님</span></li><li class="cw-r"><img data-who="asst" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>조수 하루</b><span>단계 1 발표</span></li><li class="cw-f"><img data-who="fly" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>초파리 연구원</b><span>초파리팀 조장 · 의심</span></li><li class="cw-f"><img data-who="sia" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>인턴 시아</b><span>단계 2 발표</span></li><li class="cw-f"><img data-who="x1" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X1</b><span>단계 1 질문</span></li><li class="cw-f"><img data-who="x2" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X2</b><span>단계 3 질문</span></li><li class="cw-r"><img data-who="robo" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>주판봇</b><span>주판봇팀 조장 · 도구</span></li><li class="cw-r"><img data-who="moa" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>인턴 모아</b><span>단계 3 발표</span></li><li class="cw-r"><img data-who="x3" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X3</b><span>단계 4 먼저 눌러 보기</span></li></ul></section></div></header>
+<main id="top"><header class="hero"><div class="wrap"><div class="kicker">챕터 3 · 공통 · 실습</div><h1>생성형 AI 원리 & 프롬프트 ② — 제조 현장형 프롬프트 패턴<br><span style="font-size:.55em;color:#5b6874">지시서 네 요소, 다섯 가지 패턴, 예시 붙이기, 결과 확인 순서</span></h1><p class="question">“‘생산일보 써 줘’라고 했더니 우리 공장과 전혀 다른 양식이 나왔어요. 뭐가 빠졌을까요?”</p><p>2일차에 AI가 확률로 글을 만든다는 원리를 봤습니다. 확률이 원하는 쪽으로 가게 하려면 <b>무엇을 · 누구에게 · 어떤 모양으로</b> 줄지 알려 줘야 합니다. 오늘은 현장 문서용 <b>지시서(프롬프트) 네 요소</b>, 자주 쓰는 <b>다섯 가지 패턴</b>, 예시를 붙여 양식을 맞추는 법, 그리고 결과를 확인하는 순서를 실습합니다.</p><p class="timebar"><button type="button" class="bt quickbt" aria-pressed="false">⚡ 핵심만 보기</button><span>📖 읽기 약 20분</span><span>🎓 수업 약 4시간</span><span>강의 1.2시간 · 실습 2.8시간</span><small>수업 시간은 추정값입니다 — 과정 계획표의 단계 시간(공통 40 · 특화 60 · 실습 60시간)을 단계의 수업 일수로 나누고, 이론 챕터는 강의 60%, 실습 챕터는 실습 70%로 나눴습니다.</small></p><section class="kpis" aria-label="이 챕터의 숫자 요약"><div><b>4요소</b><span>역할 · 맥락 · 작업 · 형식</span></div><div><b>5패턴</b><span>요약 · 변환 · 추출 · 비교 · 초안</span></div><div><b>예시 1개</b><span>양식을 맞추는 가장 빠른 길</span></div><div><b>5단계</b><span>결과 확인 순서</span></div></section><p style="font-size:13px;color:#5b6874"></p><div class="talk"><div class="say"><img data-who="doc" data-mood="front" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-doc">박사 · 심판</span><p>지시서는 AI에게 주는 작업 지시서입니다. 현장 작업 지시서처럼 빠짐없이.</p></div></div><div class="say"><img data-who="robo" data-mood="happy" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-robo">주판봇 · 조장</span><p>“생산일보 써 줘” 한 줄이면 충분하지!</p></div></div><div class="say"><img data-who="fly" data-mood="magnify" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-fly">초파리 연구원 · 조장</span><p>그 한 줄로는 어느 라인, 어느 날짜, 무슨 양식인지 몰라.</p></div></div></div><section class="crewline" aria-label="오늘의 연구실 식구"><h4>오늘의 연구실 식구 <small>아홉 식구가 모두 나옵니다</small></h4><ul><li class="cw-j"><img data-who="doc" data-mood="front" width="56" height="56" alt="" aria-hidden="true"><b>박사</b><span>심판 · 선생님</span></li><li class="cw-r"><img data-who="asst" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>조수 하루</b><span>단계 1 발표</span></li><li class="cw-f"><img data-who="fly" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>초파리 연구원</b><span>초파리팀 조장 · 의심</span></li><li class="cw-f"><img data-who="sia" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>인턴 시아</b><span>단계 2 발표</span></li><li class="cw-f"><img data-who="x1" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X1</b><span>단계 1 질문</span></li><li class="cw-f"><img data-who="x2" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X2</b><span>단계 3 질문</span></li><li class="cw-r"><img data-who="robo" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>주판봇</b><span>주판봇팀 조장 · 도구</span></li><li class="cw-r"><img data-who="moa" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>인턴 모아</b><span>단계 3 발표</span></li><li class="cw-r"><img data-who="x3" data-mood="smile" width="56" height="56" alt="" aria-hidden="true"><b>X3</b><span>단계 4 먼저 눌러 보기</span></li></ul></section></div></header>
 <section class="level" id="first" style="padding-top:20px"><div class="wrap"><div class="first3"><h3>처음 오신 분께 — 이 챕터를 3줄로</h3><ol><li><b>무엇을</b> 지시서는 역할 · 맥락(원자료) · 작업 · 형식 네 요소로 씁니다.</li><li><b>왜 중요한가</b> 현장 문서 일은 요약 · 변환 · 추출 · 비교 · 초안 다섯 패턴으로 대부분 풀립니다.</li><li><b>업무에서는</b> 우리 양식 예시를 하나 붙이면 모양이 맞고, 결과는 숫자 → 빠짐 → 단정 → 형식 → 말투 순서로 확인합니다.</li></ol><span class="nocode">코드·수식을 몰라도 됩니다. 버튼을 누르고 숫자가 어떻게 바뀌는지만 보세요.</span><details><summary>이 챕터에 나오는 영어 약어 풀이</summary><ul><li><b>프롬프트</b> — AI에게 주는 지시문</li><li><b>예시 붙이기</b> — 원하는 결과 예를 지시서에 함께 넣는 방법(퓨샷)</li><li><b>원자료</b> — AI가 근거로 삼을 실제 데이터 · 기록</li></ul></details></div></div></section>
 <section class="level" id="guide" style="padding-top:0"><div class="wrap"><details class="fold"><summary>강사용 진행 가이드<small>수업 시간 배분 · 단계별 질문과 화면 · 준비물</small></summary><div class="in"><div class="guide"><p>이 챕터 수업 약 <b>4시간</b>(약 240분, 추정)을 기준으로 나눈 진행안입니다. 강의 시간표가 다르면 비율만 따르세요.</p><div class="tbl"><table><thead><tr><th>순서</th><th>시간</th><th>하는 일</th></tr></thead><tbody><tr><td>도입</td><td>24분</td><td>질문 “‘생산일보 써 줘’라고 했더니 우리 공장과 전혀 다른 양식이 나왔어요. 뭐가 빠졌을까요?”를 던지고, 3줄 요약으로 오늘의 목표를 말합니다.</td></tr><tr><td>단계 4개</td><td>168분</td><td>아래 표 순서대로. 화면을 돌리기 <b>전에</b> 결과를 먼저 예측하게 하고, 돌린 뒤 예측과 비교합니다.</td></tr><tr><td>팀 대항전</td><td>24분</td><td>두 팀의 선택을 읽고 손을 들어 승자를 예측한 뒤 결과를 엽니다.</td></tr><tr><td>정리</td><td>24분</td><td>정리 표를 함께 읽고, 내 현장에 쓸 한 가지를 각자 적게 합니다.</td></tr></tbody></table></div><div class="tbl"><table><thead><tr><th>단계</th><th>처음 던질 상황</th><th>보여 줄 화면</th><th>나올 오해(주판봇 대사)</th><th>확인 질문</th></tr></thead><tbody><tr><td><b>1. 네 요소</b><br><small>42분</small></td><td>“생산일보 써 줘” 한 줄을 네 요소 지시서로 바꿔 봅니다. 아래 예시 화면에서 두 지시의 결과 차이도 보세요.</td><td>생산일보 지시 비교 → 직접 해 보기</td><td>한 줄 지시는 빈 양식만 줬구나…</td><td>한 줄 지시에 가장 크게 빠진 요소는?</td></tr><tr><td><b>2. 다섯 패턴</b><br><small>42분</small></td><td>현장 업무 여덟 가지입니다. 각각 어떤 패턴의 지시서가 맞을까요?</td><td>직접 해 보기</td><td>—</td><td>SOP 개정 전후 차이를 찾는 패턴은?</td></tr><tr><td><b>3. 예시 붙이기</b><br><small>42분</small></td><td>점검 기록을 우리 회사 양식대로 받고 싶습니다. 어떤 지시가 가장 빨리 맞을까요?</td><td>직접 해 보기</td><td>—</td><td>예시 붙이기의 장점은?</td></tr><tr><td><b>4. 결과 확인</b><br><small>42분</small></td><td>AI가 생산일보 초안을 냈습니다. 무엇부터 어떤 순서로 확인할까요?</td><td>직접 해 보기</td><td>난 말투부터 고쳤는데…</td><td>결과 확인의 첫 단계는?</td></tr></tbody></table></div><p><b>진행 팁</b> ① 움직이는 화면은 ▶ 전에 멈춘 상태에서 예측부터 ② “예시 출력” 화면은 같은 지시문을 실제 도구에 넣어 결과가 달라지는 것을 함께 보여 주기 ③ 숫자는 모두 교안 예시값이라고 먼저 밝히기</p></div></div></details></div></section>
 <section class="level" id="crew"><div class="wrap"><details class="fold"><summary>오늘의 두 팀과 심판 · 이 페이지 쓰는 법<small>펼쳐 보기</small></summary><div class="in"><div class="teams"><div class="team f"><h4>🔴 초파리팀 — “현장부터 의심하고 짚어 본다”</h4><div class="mem"><img data-who="fly" data-mood="clip" width="40" height="40" alt="" aria-hidden="true"><div><b>초파리 연구원</b> — 조장. 그럴듯한 AI 답을 일단 의심한다</div></div><div class="mem"><img data-who="sia" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>인턴 시아</b> — 인턴 1. 조용하고 꼼꼼한 정리 담당 (가끔 졸음)</div></div><div class="mem"><img data-who="x1" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>X1</b> — 미공개 연구원. 질문이 짧고 날카롭다</div></div><div class="mem"><img data-who="x2" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>X2</b> — 미공개 연구원. 숫자 확인 담당</div></div></div><div class="team r"><h4>🔵 주판봇팀 — “도구를 크게, 많이, 빨리 써 본다”</h4><div class="mem"><img data-who="robo" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>주판봇</b> — 조장. 최신 도구와 큰 숫자를 좋아한다</div></div><div class="mem"><img data-who="moa" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>인턴 모아</b> — 인턴 2. 기록을 모으고 응원이 제일 크다</div></div><div class="mem"><img data-who="asst" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>조수 하루</b> — 조수. 처음 배우는 사람의 눈높이로 묻고 숫자를 발표</div></div><div class="mem"><img data-who="x3" data-mood="smile" width="40" height="40" alt="" aria-hidden="true"><div><b>X3</b> — 미공개 연구원. 막내, 버튼을 먼저 눌러 본다</div></div></div></div><div class="judgebar"><img data-who="doc" data-mood="front" width="52" height="52" alt="" aria-hidden="true"><div><b>박사 — 심판</b> · 팀 발표가 끝나면 숫자로 판정하고, 처음 오신 분이 막힐 곳을 짚어 주는 선생님 역할도 함께 맡습니다.</div></div><div class="steps"><div><b>밑줄 친 낱말</b>점선 밑줄을 누르거나 손가락으로 대면 뜻이 나옵니다.</div><div><b>직접 해 보기</b>버튼과 손잡이는 눌러도 아무것도 망가지지 않습니다.</div><div><b>진행 표시</b><span id="qprog">퀴즈 0/0</span> · 맨 위 초록 막대는 읽은 만큼 차오릅니다.</div></div></div></details><div class="recap"><b>30초 복습 — </b>2일차: 다음 낱말과 온도, 토큰과 문맥 창, 대조할 문장, 생성형 AI 네 종류. 오늘은 원하는 결과가 나오게 지시하는 법을 익힙니다.</div></div></section>
 <section class="level" id="why"><div class="wrap"><h2>왜 이 챕터에 왔나</h2><div class="steps"><div><span class="n">1</span><b>한 번에 맞게</b>네 요소를 갖추면 다시 시키는 횟수가 줄어듭니다.</div><div><span class="n">2</span><b>패턴으로 빠르게</b>다섯 패턴을 알면 새 업무도 바로 지시서를 씁니다.</div><div><span class="n">3</span><b>확인까지가 한 세트</b>지시 → 결과 → 확인이 현장 AI 사용의 한 단위입니다.</div></div><p class="bridge-line"><b>큰 그림 —</b> 2일차(AI 원리) → <b>3일차(현장형 프롬프트 패턴)</b> → 4일차(생산일보 · 현장 보고서 입문) → 5일차(RAG · 자동화 흐름)</p><div class="say"><img data-who="x2" data-mood="hint" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-sia">X2 · 초파리팀</span><p>저는 AI한테 늘 한 줄로만 물어봤어요.</p></div></div></div></section>
+<section class="level srclab" id="src"><div class="wrap"><h2>원본 실습 — 교안 그대로 따라 하기</h2><p class="sl-lead">강의에서 실제로 쓴 프롬프트·데이터·현장 사례를 손대지 않고 옮겼습니다. <b>복사</b> 버튼으로 프롬프트를 가져가 AI 채팅창에 그대로 붙여 넣어 보세요. 데이터는 모두 교육용 가상 데이터입니다.</p>
+<article class="sl-card" id="src1"><p class="sl-origin">제조 교안 07챕터 · 하네스 엔지니어링 연습: 경영환경 분석</p><h3>러프한 프롬프트 → 하네스 → 두 번의 「순환」으로 완성하기</h3>
+<div class="sl-sit"><b>상황</b>울산 소재 완성차 엔진 부품 제조기업 A사(가상) 대표이사가 의뢰합니다. 미국·유럽의 탄소절감 조치로 내연기관 자동차 수입이 제한되고 있습니다. <b>뉴스 브리핑과 리스크 분석 보고서를 만드는 프롬프트</b>를 만들고, 실행 결과까지 내야 합니다.</div>
+<ol class="sl-steps"><li>Step 1 — 러프하게 쓴다(아래 첫 프롬프트).</li><li>Step 2 — AI가 ROLE · TARGET · TOPIC · WORKFLOW 7단계 · OUTPUT SCHEMA · CONSTRAINTS 로 정리한 하네스를 받는다.</li><li>Step 3 — 결과를 검토하고 피드백 #1~#5를 준다.</li><li>Step 4 — 1차 「순환」 결과(맥킨지 스타일 · SCR · MECE)를 받는다.</li><li>Step 5 — 다시 피드백 #1~#4.</li><li>Step 6 — 최종 프롬프트를 받는다(아래 복사).</li><li>Step 7 — <b>새 대화창</b>에서 최종 프롬프트만으로 다시 실행해 한 번에 나오는지 확인한다.</li></ol>
+<div class="pbox"><div class="pbh"><b>Step 1 · 러프한 프롬프트</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>- 역할 : 해외뉴스를 분석해서 리스크 분석 및 경영제안을 하는 전문가
+- 대상 : 울산 소재 완성차 엔진 부품 제조기업 A 대표 이사
+- 미국, 유럽 탄소절감조치로 인해서 내연기관 자동차 수입 제한 조치
+- 아래 구글 뉴스 검색 방법으로만 뉴스를 검색해서 뉴스 브리핑을 만들고, 이 뉴스로 리스크 분석 및 경영 제안 보고서를 만드는 프롬프트를 만들고, 프롬프트 실행 결과물 출력
+(구글 뉴스 검색 방법) https://news.google.com/search?q=내연기관차&amp;hl=ko&amp;gl=KR&amp;ceid=KR%3Ako
+- 출처에 &quot;뉴스 링크&quot;가 반드시 들어가야 한다.</pre></div>
+<div class="pbox"><div class="pbh"><b>Step 3 · 검토 피드백</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>#1 맥킨지 보고서 스타일로 작성, A4용지 3페이지 이내, 제일 첫 페이지에 전체 요약이 나오도록 한다.
+#2 전문용어를 최대한 풀어써서 &quot;중학생&quot;도 이해할 수 있게 한다.
+#3 최종 결과물로 PDF문서를 만들려고 한다. PDF문서를 만들 수 있도록 프로세스를 구현한다.
+#4 하네스 프롬프트의 원리에 대한 설명을 제일 앞 부분에 추가한다.
+#5 하네스 프롬프트 엔지니어링을 적용해서 &quot;위 결과가 한번에 나올 수 있도록&quot; 최종 보고서가 한번에 나올 수 있게 하는 프롬프트 풀버전을 출력한다.</pre></div>
+<div class="pbox"><div class="pbh"><b>Step 5 · 1차 순환 결과 피드백</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>#1 뉴스 검색 결과 테이블이 처음에 나오도록 한다. 테이블에는 뉴스 링크가 있고, 뉴스 검색식(링크)이 있어서 실제로 검색했다는 것을 증명할 수 있다.
+#2 보고서 페이지가 2페이지가 넘지 않도록 한다.
+#3 가독성을 강화해서 텍스트와 테이블, 차트가 적절하게 배분되게 한다.
+#4 위의 1~3을 모두 반영해서 하네스 엔지니어링을 적용한 친절한 풀버전의 프롬프트만 출력한다.</pre></div>
+<div class="pbox"><div class="pbh"><b>Step 6 · 최종 프롬프트 (바로 복사해서 활용)</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre># ROLE
+맥킨지 출신 시니어 리스크 분석가이자, 복잡한 내용을 중학생도 이해할 수 있게 풀어쓰는 보고서 작성 전문가
+
+# TARGET
+울산 소재 완성차 엔진 부품 제조기업 A 대표이사
+
+# TOPIC
+미국·유럽 탄소절감조치로 인한 내연기관 자동차 수입 제한 조치
+
+# CONSTRAINT (절대 제약사항)
+1. 뉴스 검색 결과 테이블을 가장 먼저 배치하여 실제 검색 사실을 증명
+2. 테이블에 뉴스 링크와 구글 뉴스 검색식(링크)을 반드시 포함
+3. A4 2페이지 이내로 작성 (1페이지: 뉴스테이블+요약, 2페이지: 동향+리스크+제안)
+4. 전문용어는 반드시 중학생도 이해할 수 있는 비유로 풀어서 설명
+5. 가독성 강화: 텍스트, 테이블, 차트(이모지/아이콘)를 적절히 배분
+6. 검색 결과 외 수치 절대 사용 금지
+7. 출처에 반드시 &#x27;뉴스 링크&#x27; 포함
+
+# WORKFLOW (반드시 이 순서로 진행)
+1. 구글 뉴스 검색: https://news.google.com/search?q=내연기관차&amp;hl=ko&amp;gl=KR&amp;ceid=KR%3Ako
+2. 검색 결과를 바탕으로 5개 이상 뉴스 추출
+3. 뉴스검색결과테이블 작성 (뉴스 링크 + 검색식 링크 포함)
+4. 맥킨지 스타일로 Executive Summary 작성
+5. SCR(Situation-Complication-Resolution) 프레임워크로 본문 구성
+6. 전문용어를 중학생 수준 비유로 변환
+7. A4 2페이지 분량에 맞춰 요약/본문/제안 배분
+8. 출처 표기 및 검증
+
+# OUTPUT_SCHEMA (반드시 이 구조로 출력)
+## [1페이지] 뉴스검색결과 + Executive Summary
+### 📰 뉴스검색결과테이블
+| 제목 | 출처 | 날짜 | 뉴스 링크 | 핵심 요약 |
+🔍 검색식: (위 구글 뉴스 링크)
+### 🎯 핵심 메시지 (3줄 요약)
+### 📍 Situation (현 상황) + 💡 쉬운 비유
+### ⚠️ Complication (문제) | 문제 | 쉬운 설명 |
+### ✅ Resolution (해결 방향 3가지)
+## [2페이지] 동향 + 리스크 + 제안
+### 🌍 글로벌 동향 1·2 (동향 설명 + 쉬운 비유 + 출처: 뉴스 링크)
+### ⚠️ 리스크 분석 (MECE) | 리스크 | 영향 | 심각도 |
+### 💡 경영 제안: 🟢 단기(6개월) 🟡 중기(1~2년) 🔴 장기(3~5년) — 실행 과제 3개 + 핵심 포인트
+### 📅 실행 로드맵 요약 | 시기 | 핵심 과제 | 예산 추정 | 기대 효과 |
+### 📚 근거 출처 (뉴스 링크)
+
+# TONE &amp; STYLE
+- 중학생도 이해할 수 있는 쉬운 비유 사용
+- 맥킨지 특유의 간결하고 데이터 기반 문체
+- 이모지/아이콘 적극 활용 (🎯 📍 ⚠️ ✅ 💡 🟢 🟡 🔴)
+- 테이블 적극 활용, 핵심 키워드 볼드, 여백과 구분선으로 가독성 강화</pre><p class="pn">Step 7(새 창 실행)에서 교안이 확인한 증거 — 로드맵의 「예산 추정」 열이 숫자가 아니라 「정성적 규모로 표기(검색 결과 외 수치 금지)」로 나왔습니다. 제약 6번이 지켜진 것입니다. 비유도 교안 그대로 나옵니다: CBAM = 「오염 많이 낸 제품에 매기는 벌금 관세」.</p></div>
+<div class="sl-watch"><b>이렇게 흔들리면 이렇게</b><ul><li>결과가 한 번에 안 나오면 — 피드백을 덧붙이지 말고, 피드백을 반영한 「풀버전 프롬프트만」 다시 출력하게 한다(Step 3 #5, Step 5 #4).</li><li>검색을 정말 했는지 의심되면 — 뉴스 표를 맨 앞에, 검색식 링크를 함께 두게 한다(Step 5 #1).</li></ul></div>
+<p class="sl-lesson"><b>교안의 한 줄 —</b> 하네스 프롬프트는 한 번에 쓰는 것이 아니라 「러프 → 하네스 → 검토 → 순환」으로 깎아 만든다. 마지막에는 반드시 새 창에서 재현을 확인한다.</p>
+</article>
+<article class="sl-card" id="src2"><p class="sl-origin">제조 교안 08챕터 · 하네스 엔지니어링 연습: 네이버 뉴스</p><h3>이름 붙여 저장하고, 바뀐 것만 정의하기 — 프롬프트 버전 관리</h3>
+<p class="sl-goal">07챕터에서 만든 뉴스 분석 비서를 구글 뉴스 대신 네이버 뉴스로 바꿉니다. 전체를 다시 쓰지 않고 <b>버전 이름 + 차이만</b> 알려 주는 방식입니다.</p>
+<div class="pbox"><div class="pbh"><b>Step 01 · 기존 프롬프트 저장 (원본 MD 파일을 반드시 함께 올린다)</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>다음의 프롬프트를 &quot;뉴스분석브리핑_01&quot;이라고 한다. 이를 잘 기억한다.</pre></div>
+<div class="pbox"><div class="pbh"><b>Step 02 · 변경 사항 정의</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>뉴스분석브리핑_02는
+뉴스분석브리핑_01의 #1 뉴스 검색을 구글뉴스에서 네이버뉴스로 변경하고, #2 나머지는 수정하지 않는 프롬프트이다.
+네이버 뉴스에서 내연기관차를 검색하는 방법은 다음과 같다.
+https://search.naver.com/search.naver?where=news&amp;ie=utf8&amp;sm=nws_hty&amp;query=내연기관차
+뉴스분석브리핑_02의 풀버전 프롬프트만 출력한다.</pre><p class="pn">Step 03 확인 포인트 — 바뀐 곳은 CONSTRAINT 2번(검색식)과 WORKFLOW 1번(검색) 두 군데뿐이어야 합니다. 나머지가 바뀌었다면 「#2 나머지는 수정하지 않는다」가 무시된 것입니다.</p></div>
+<p class="sl-lesson"><b>교안의 한 줄 —</b> 프롬프트도 도면처럼 판번호를 매긴다 — _01, _02, _03으로 이름을 붙이고 변경점만 정의하면 어디가 바뀌었는지 추적할 수 있다.</p>
+</article>
+<script>(function(){document.querySelectorAll(".pbox .cpy").forEach(function(b){b.addEventListener("click",function(){var t=b.closest(".pbox").querySelector("pre").textContent;var done=function(){b.textContent="복사됨";setTimeout(function(){b.textContent="복사"},1500)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){sel(t);done()})}else{sel(t);done()}});});function sel(t){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove()}})();</script>
+</div></section>
 <section class="level" id="s1"><div class="wrap">
 <div class="lvhead"><span class="hex">1</span><div><h2>지시서 네 요소 — 역할 · 맥락 · 작업 · 형식</h2><span class="tag m">개념: 프롬프트 구성</span><span class="tag a">실습: 생산일보 지시서 조립</span></div></div>
 <p class="kicker" style="margin-top:4px">상황</p><div class="say"><img data-who="doc" data-mood="think" width="56" height="56" alt="" aria-hidden="true"><div class="bub"><span class="who w-doc">박사 · 심판</span><p>“생산일보 써 줘” 한 줄을 네 요소 지시서로 바꿔 봅니다. 아래 예시 화면에서 두 지시의 결과 차이도 보세요.</p></div></div>

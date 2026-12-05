@@ -353,6 +353,33 @@ def guide_html(P):
 
 CEO_SEC = CFG['CEO_SEC']; ROI_CFG = CFG['ROI_CFG']
 
+def srclab_html(P):
+    """원본 실습 — 교안·노션 원문 프롬프트와 데이터를 그대로 따라 하는 블록 (src/srclab.py 의 SRCLAB[num])"""
+    blocks = P.get('srclab') or []
+    if not blocks: return ''
+    h = ['<section class="level srclab" id="src"><div class="wrap"><h2>원본 실습 — 교안 그대로 따라 하기</h2>'
+         '<p class="sl-lead">강의에서 실제로 쓴 프롬프트·데이터·현장 사례를 손대지 않고 옮겼습니다. <b>복사</b> 버튼으로 프롬프트를 가져가 AI 채팅창에 그대로 붙여 넣어 보세요. 데이터는 모두 교육용 가상 데이터입니다.</p>']
+    for k, b in enumerate(blocks):
+        h.append('<article class="sl-card" id="src%d"><p class="sl-origin">%s</p><h3>%s</h3>' % (k + 1, b.get('origin', '교안 원문'), b['title']))
+        if b.get('goal'): h.append('<p class="sl-goal">%s</p>' % b['goal'])
+        if b.get('situation'): h.append('<div class="sl-sit"><b>상황</b>%s</div>' % b['situation'])
+        if b.get('talk'): h.append('<div class="stalk">%s</div>' % ''.join(say(*t) for t in b['talk']))
+        if b.get('steps'): h.append('<ol class="sl-steps">%s</ol>' % ''.join('<li>%s</li>' % x for x in b['steps']))
+        if b.get('html'): h.append('<div class="sl-live">%s</div>' % b['html'])
+        for pr in b.get('prompts', []):
+            lab, txt = pr[0], pr[1]; note = pr[2] if len(pr) > 2 else ''
+            h.append('<div class="pbox"><div class="pbh"><b>%s</b><button type="button" class="cpy" aria-label="프롬프트 복사">복사</button></div><pre>%s</pre>%s</div>' % (lab, E(txt), ('<p class="pn">%s</p>' % note) if note else ''))
+        if b.get('watch'): h.append('<div class="sl-watch"><b>이렇게 흔들리면 이렇게</b><ul>%s</ul></div>' % ''.join('<li>%s</li>' % x for x in b['watch']))
+        if b.get('lesson'): h.append('<p class="sl-lesson"><b>교안의 한 줄 —</b> %s</p>' % b['lesson'])
+        if b.get('js'): h.append('<script>(function(){%s})();</script>' % b['js'])
+        h.append('</article>')
+    h.append('<script>(function(){document.querySelectorAll(".pbox .cpy").forEach(function(b){b.addEventListener("click",function(){var t=b.closest(".pbox").querySelector("pre").textContent;'
+             'var done=function(){b.textContent="복사됨";setTimeout(function(){b.textContent="복사"},1500)};'
+             'if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){sel(t);done()})}else{sel(t);done()}});});'
+             'function sel(t){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove()}})();</script>')
+    h.append('</div></section>')
+    return '\n'.join(h)
+
 def page_html(P, prev, nxt, fname):
     import widgets; widgets.expand(P)
     P['links'] = [l for l in P.get('links', []) if 'notion' not in l[1]]  # 노션 링크는 지금은 싣지 않음 (나중에 바로가기만)
@@ -369,7 +396,7 @@ def page_html(P, prev, nxt, fname):
         c.setdefault('type', 'document'); c['lab'] = {'work': 'lab:work/' + r['id'], 'role': r.get('role', 'background'), 'supports': [], 'verified': {'title': True, 'authors': True, 'year': True}, 'checkedBy': '저자 자료 확인 ' + TODAY, 'note': r.get('note', '')}
         refs.append(c)
     B = []
-    navs = [('top', '처음'), ('first', '3줄'), ('crew', '두 팀'), ('why', '왜')] + [(s['id'], '%d %s' % (i + 1, s['short'])) for i, s in enumerate(P['steps'])] + [('duel', '대항전'), ('summary', '정리'), ('more', '색인')]
+    navs = [('top', '처음'), ('first', '3줄'), ('crew', '두 팀'), ('why', '왜')] + ([('src', '원본 실습')] if P.get('srclab') else []) + [(s['id'], '%d %s' % (i + 1, s['short'])) for i, s in enumerate(P['steps'])] + [('duel', '대항전'), ('summary', '정리'), ('more', '색인')]
     B.append(topnav(P, navs))
     B.append(stage3d(P['scene'], P['cover_alt'], P['hud'], '%s · %s' % (SERIES, P['chip']), P.get('cover_cast', (('fly', 'point'), ('sia', 'smile'), ('doc', 'front'), ('moa', 'cheer'), ('robo', 'coin'))),
                        ' data-title="%s" data-stage="%s" data-num="%s"' % (E(P['title']), P['_stage'], P['num'])))
@@ -386,6 +413,7 @@ def page_html(P, prev, nxt, fname):
         teams_html(), ('<div class="recap"><b>30초 복습 — </b>%s</div>' % P['recap']) if P.get('recap') else '', notion))
     why = ''.join('<div><span class="n">%d</span><b>%s</b>%s</div>' % (i + 1, a, b) for i, (a, b) in enumerate(P['why']))
     B.append('<section class="level" id="why"><div class="wrap"><h2>%s</h2><div class="steps">%s</div>%s%s</div></section>' % (P.get('why_title', '왜 이 챕터에 왔나'), why, P.get('bigpicture', ''), say(*P['why_say']) if P.get('why_say') else ''))
+    B.append(srclab_html(P))
     for i, s in enumerate(P['steps']):
         B.append(step_html(P, i, s))
     for xs in P.get('extra_sections', []): B.append(xs)
@@ -478,6 +506,10 @@ def main():
     for num, d in FX.items():
         for st in built.get(num, {}).get('steps', []):
             if st['id'] in d: st['fx'] = d[st['id']]
+    SL = {}; slp = os.path.join(SRC, 'srclab.py')
+    if os.path.exists(slp): exec(open(slp, encoding='utf-8').read(), {'SRCLAB': SL, 'json': json, 'E': E, '__file__': slp})
+    for num, blocks in SL.items():
+        if num in built: built[num]['srclab'] = blocks
     chaps = []
     for row in PLAN:
         num, label, stage, title, content, kind, slug = row[:7]

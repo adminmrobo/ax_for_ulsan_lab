@@ -1,0 +1,4 @@
+﻿케이스,Width,Height,Web_Thickness,Flange_Thickness,Weight,Surface_Roughness,UT_Value,Carbon_Content,Silicon_Content,Manganese_Content
+정상예상,300.1,299.9,10.0,15.1,94.2,3.1,19.5,0.18,0.35,1.2
+의심,303.2,300.4,10.1,15.0,95.0,4.9,27.0,0.18,0.36,1.22
+하자예상,305.8,299.2,9.9,14.8,93.5,6.2,34.5,0.19,0.34,1.18

@@ -240,3 +240,31 @@ body.quick #guide .fold{display:block!important}
 .tower a.fl.slot .st{color:#a35c00}
 @media (max-width:560px){.tower a.fl{grid-template-columns:42px 1fr}.tower a.fl .st{grid-column:2;text-align:left}.tower .floor>summary{grid-template-columns:50px 1fr}.tower .floor .fct{grid-column:2}}
 .cover3d{scroll-margin-top:60px}
+/* 원본 실습 */
+.srclab{background:#f6faf9}
+.sl-lead{font-size:15px;color:#3d4a55;margin:4px 0 14px}
+.sl-card{background:#fff;border:1px solid #d6e3e0;border-radius:14px;padding:16px 16px 12px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.sl-card h3{margin:2px 0 8px;font-size:19px}
+.sl-origin{display:inline-block;font-size:12px;color:#0b6f7a;background:#e3f3f1;border-radius:999px;padding:2px 10px;margin:0}
+.sl-goal{margin:4px 0 10px}
+.sl-sit{background:#fff8ea;border-left:4px solid #e2a23b;border-radius:8px;padding:10px 12px;margin:8px 0;font-size:15px}
+.sl-sit b{display:block;font-size:12px;color:#a35c00;margin-bottom:2px}
+.sl-steps{margin:8px 0 10px 1.2em;padding:0}.sl-steps li{margin:3px 0}
+.pbox{border:1px solid #c9d6e2;border-radius:10px;margin:10px 0;overflow:hidden;background:#f9fbfd}
+.pbh{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#eaf1f8;padding:6px 10px;font-size:14px}
+.pbh .cpy{white-space:nowrap;flex-shrink:0;border:1px solid #1e55c8;background:#fff;color:#1e55c8;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;min-height:32px}
+.pbox pre{margin:0;padding:10px 12px;white-space:pre-wrap;word-break:break-word;font-size:13.5px;line-height:1.6;max-height:360px;overflow:auto;font-family:'IBM Plex Sans KR',ui-monospace,monospace}
+.pbox .pn{margin:0;padding:6px 12px 8px;font-size:13px;color:#5b6874;border-top:1px dashed #d4dde6}
+.sl-live{margin:12px 0;padding:12px;border:1px dashed #9cc7c0;border-radius:10px;background:#fbfefd;overflow-x:auto}
+.sl-watch{background:#f3f5fb;border-radius:8px;padding:8px 12px;margin:10px 0;font-size:14px}.sl-watch ul{margin:4px 0 0 1.1em;padding:0}
+.sl-lesson{font-size:15px;background:#eef7ee;border-radius:8px;padding:8px 12px;margin:8px 0 0}
+.sl-live table{border-collapse:collapse;font-size:13.5px;width:100%}.sl-live th,.sl-live td{border:1px solid #dde5ea;padding:4px 6px;text-align:center}.sl-live th{background:#eef3f6}
+.sl-live .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.sl-live button.sb{border:1px solid #0b7a86;background:#fff;color:#0b7a86;border-radius:8px;padding:6px 10px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
+.sl-live button.sb.on{background:#0b7a86;color:#fff}
+.sl-live .out{margin-top:8px;font-size:14px}
+.sl-live .hl{background:#ffe7c2}.sl-live .bad{color:#b3261e;font-weight:700}.sl-live .ok{color:#1b7a3a;font-weight:700}
+.sl-live .bar{display:inline-block;height:12px;background:#0b7a86;border-radius:3px;vertical-align:middle}
+.sl-live pre.ascii{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.35;background:#f7f7f2;padding:8px;border-radius:6px;overflow-x:auto;white-space:pre}
+.sl-live input[type=range]{width:100%;max-width:320px}
+.sl-live label{font-size:14px}
