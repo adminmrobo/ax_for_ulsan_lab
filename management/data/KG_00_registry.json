@@ -52,7 +52,8 @@
     "management_ch33",
     "management_ch34",
     "management_ch35",
-    "management_ch36"
+    "management_ch36",
+    "management_ch37"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -143,7 +144,8 @@
     "management_ch33",
     "management_ch34",
     "management_ch35",
-    "management_ch36"
+    "management_ch36",
+    "management_ch37"
    ]
   },
   "lab:work/p1": {
@@ -2203,7 +2205,8 @@
    "en": "normalized gain",
    "type": "Term",
    "pages": [
-    "management_ch28"
+    "management_ch28",
+    "management_ch37"
    ]
   },
   "lab:term/output-chain": {
@@ -2228,7 +2231,8 @@
    "en": "Interactive-engagement versus traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses",
    "type": "Work",
    "pages": [
-    "management_ch28"
+    "management_ch28",
+    "management_ch37"
    ]
   },
   "lab:method/management_ch28-fly": {
@@ -2861,6 +2865,70 @@
    "type": "Method",
    "pages": [
     "management_ch36"
+   ]
+  },
+  "lab:topic/management-ch37": {
+   "ko": "Demo Day 리허설 — 모의강의 2차",
+   "en": "Mock lecture, round 2",
+   "type": "Topic",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:concept/gain-and-normalized-gain": {
+   "ko": "향상도 계산",
+   "en": "gain and normalized gain",
+   "type": "Concept",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:concept/handling-the-unexpected": {
+   "ko": "돌발 상황 대응",
+   "en": "handling the unexpected",
+   "type": "Concept",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:concept/pre-lecture-routine": {
+   "ko": "발표 전 준비 습관",
+   "en": "pre-lecture routine",
+   "type": "Concept",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:concept/final-adjustments": {
+   "ko": "최종 보완 계획",
+   "en": "final adjustments",
+   "type": "Concept",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:term/backup-screen": {
+   "ko": "예비 화면",
+   "en": "backup screen",
+   "type": "Term",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:method/management_ch37-fly": {
+   "ko": "향상도 계산 + 돌발 상황 카드 + 10분 습관 + 유지 · 연습 · 수정",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch37"
+   ]
+  },
+  "lab:method/management_ch37-robo": {
+   "ko": "1차와 똑같이, 밤엔 슬라이드 전부 다시",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch37"
    ]
   }
  }
