@@ -43,7 +43,8 @@
     "manufacturing_ch24",
     "manufacturing_ch25",
     "manufacturing_ch26",
-    "manufacturing_ch27"
+    "manufacturing_ch27",
+    "manufacturing_ch28"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -125,7 +126,8 @@
     "manufacturing_ch24",
     "manufacturing_ch25",
     "manufacturing_ch26",
-    "manufacturing_ch27"
+    "manufacturing_ch27",
+    "manufacturing_ch28"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2200,6 +2202,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch27"
+   ]
+  },
+  "lab:topic/manufacturing-ch28": {
+   "ko": "출강 커리큘럼 설계 ① — 대상별 맞춤 교육과정",
+   "en": "Designing tailored courses for each audience",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:concept/audience-segmentation": {
+   "ko": "대상 세분화",
+   "en": "audience segmentation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:concept/audience-specific-course-mix": {
+   "ko": "대상별 과정 구성",
+   "en": "audience-specific course mix",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:concept/course-proposal": {
+   "ko": "과정 기획서",
+   "en": "course proposal",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:concept/naming-a-course-by-outcome": {
+   "ko": "과정명 짓기",
+   "en": "naming a course by outcome",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:term/curriculum": {
+   "ko": "커리큘럼",
+   "en": "curriculum",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:term/course-proposal": {
+   "ko": "과정 기획서",
+   "en": "course proposal",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:method/manufacturing_ch28-fly": {
+   "ko": "질문으로 대상 나누기 → 대상별 비중 → 기획서 → 결과 약속 이름",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch28"
+   ]
+  },
+  "lab:method/manufacturing_ch28-robo": {
+   "ko": "전 직원 통합 21시간 과정",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch28"
    ]
   }
  }
