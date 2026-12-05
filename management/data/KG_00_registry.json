@@ -53,7 +53,8 @@
     "management_ch34",
     "management_ch35",
     "management_ch36",
-    "management_ch37"
+    "management_ch37",
+    "management_ch38"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -145,7 +146,8 @@
     "management_ch34",
     "management_ch35",
     "management_ch36",
-    "management_ch37"
+    "management_ch37",
+    "management_ch38"
    ]
   },
   "lab:work/p1": {
@@ -2929,6 +2931,78 @@
    "type": "Method",
    "pages": [
     "management_ch37"
+   ]
+  },
+  "lab:topic/management-ch38": {
+   "ko": "Demo Day 본 발표 ① — 전문강사 시연과 평가",
+   "en": "Demo Day: instructor showcase",
+   "type": "Topic",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:concept/demo-day-criteria": {
+   "ko": "심사 루브릭",
+   "en": "demo day criteria",
+   "type": "Concept",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:concept/demo-day-flow": {
+   "ko": "Demo Day 운영",
+   "en": "demo day flow",
+   "type": "Concept",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:concept/trimmed-mean": {
+   "ko": "심사 점수 집계",
+   "en": "trimmed mean",
+   "type": "Concept",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:concept/learning-from-peers": {
+   "ko": "관찰 학습",
+   "en": "learning from peers",
+   "type": "Concept",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:term/trimmed-mean": {
+   "ko": "양 끝 뺀 평균",
+   "en": "trimmed mean",
+   "type": "Term",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:term/transfer": {
+   "ko": "현장 적용",
+   "en": "transfer",
+   "type": "Term",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:method/management_ch38-fly": {
+   "ko": "네 영역 대표 장면 + 여섯 걸음 + 양 끝 뺀 평균 + 관찰 노트",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch38"
+   ]
+  },
+  "lab:method/management_ch38-robo": {
+   "ko": "심사위원 한 명만 감동시키기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch38"
    ]
   }
  }
