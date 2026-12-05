@@ -38,7 +38,8 @@
     "management_ch19",
     "management_ch20",
     "management_ch21",
-    "management_ch22"
+    "management_ch22",
+    "management_ch23"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -115,7 +116,8 @@
     "management_ch19",
     "management_ch20",
     "management_ch21",
-    "management_ch22"
+    "management_ch22",
+    "management_ch23"
    ]
   },
   "lab:work/p1": {
@@ -1759,6 +1761,78 @@
    "type": "Method",
    "pages": [
     "management_ch22"
+   ]
+  },
+  "lab:topic/management-ch23": {
+   "ko": "No-code 자동화 ② — 문서 · 데이터 파이프라인",
+   "en": "Building no-code pipelines",
+   "type": "Topic",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:concept/building-blocks": {
+   "ko": "노코드 블록",
+   "en": "building blocks",
+   "type": "Concept",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:concept/pipeline-simulation": {
+   "ko": "파이프라인 시뮬레이션",
+   "en": "pipeline simulation",
+   "type": "Concept",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:concept/error-handling": {
+   "ko": "오류 처리",
+   "en": "error handling",
+   "type": "Concept",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:concept/rollout-and-cost": {
+   "ko": "배포와 운영",
+   "en": "rollout and cost",
+   "type": "Concept",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:term/pipeline": {
+   "ko": "파이프라인",
+   "en": "pipeline",
+   "type": "Term",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:term/exception-branch": {
+   "ko": "예외 분기",
+   "en": "exception branch",
+   "type": "Term",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:method/management_ch23-fly": {
+   "ko": "조건 + 예외 분기 + 시험 → 소량 → 전체",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch23"
+   ]
+  },
+  "lab:method/management_ch23-robo": {
+   "ko": "블록 잇고 바로 전체 켜기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch23"
    ]
   }
  }
