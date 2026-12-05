@@ -18,7 +18,8 @@
    "type": "Area",
    "pages": [
     "common_ch01",
-    "common_ch02"
+    "common_ch02",
+    "common_ch03"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -107,7 +108,8 @@
    "type": "Work",
    "pages": [
     "common_ch01",
-    "common_ch02"
+    "common_ch02",
+    "common_ch03"
    ]
   },
   "lab:work/fish": {
@@ -236,6 +238,102 @@
    "type": "Method",
    "pages": [
     "common_ch02"
+   ]
+  },
+  "lab:topic/common-ch03": {
+   "ko": "프롬프트 엔지니어링 기초",
+   "en": "Prompt engineering basics",
+   "type": "Topic",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:concept/five-principles-of-a-good-prompt": {
+   "ko": "프롬프트 5원칙",
+   "en": "five principles of a good prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:concept/structured-prompt-sections": {
+   "ko": "프롬프트 구조화",
+   "en": "structured prompt sections",
+   "type": "Concept",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:concept/examples-and-output-format": {
+   "ko": "예시와 출력 형식 지정",
+   "en": "examples and output format",
+   "type": "Concept",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:concept/stepwise-prompting-and-follow-up": {
+   "ko": "단계별 접근과 후속 질문",
+   "en": "stepwise prompting and follow-up",
+   "type": "Concept",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:concept/prompt-safety-cautions": {
+   "ko": "프롬프트 작성 주의사항",
+   "en": "prompt safety cautions",
+   "type": "Concept",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:term/work-order": {
+   "ko": "작업 지시서",
+   "en": "work order",
+   "type": "Term",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:term/follow-up": {
+   "ko": "후속 질문",
+   "en": "follow up",
+   "type": "Term",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:term/hallucination": {
+   "ko": "환각",
+   "en": "hallucination",
+   "type": "Term",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:work/p3": {
+   "ko": "사전교육 3차 교안 「ChatGPT 대학생 공식 가이드로 본 프롬프트 엔지니어링의 기초 및 프롬프트 디자인 최적화」(MODULE 01-03)",
+   "en": "사전교육 3차 교안 「ChatGPT 대학생 공식 가이드로 본 프롬프트 엔지니어링의 기초 및 프롬프트 디자인 최적화」(MODULE 01-03)",
+   "type": "Work",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:method/common_ch03-fly": {
+   "ko": "네 구역 양식 (단계 2에서 켠 만큼)",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch03"
+   ]
+  },
+  "lab:method/common_ch03-robo": {
+   "ko": "한 줄 요청 + 받고 나서 고치기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch03"
    ]
   }
  }
