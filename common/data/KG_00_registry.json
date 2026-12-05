@@ -30,7 +30,8 @@
     "common_ch11",
     "common_ch12",
     "common_ch13",
-    "common_ch14"
+    "common_ch14",
+    "common_ch15"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -1404,6 +1405,102 @@
    "type": "Method",
    "pages": [
     "common_ch14"
+   ]
+  },
+  "lab:topic/common-ch15": {
+   "ko": "종합 실습 2",
+   "en": "Capstone practice",
+   "type": "Topic",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:concept/scoping-the-capstone": {
+   "ko": "과제 범위 정하기",
+   "en": "scoping the capstone",
+   "type": "Concept",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:concept/designing-the-master-prompt": {
+   "ko": "종합 지시서 설계",
+   "en": "designing the master prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:concept/iterative-refinement-with-a-rubric": {
+   "ko": "반복 개선과 채점 기준표",
+   "en": "iterative refinement with a rubric",
+   "type": "Concept",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:concept/final-checklist": {
+   "ko": "최종 점검표",
+   "en": "final checklist",
+   "type": "Concept",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:concept/measuring-and-presenting-results": {
+   "ko": "성과 측정과 결과 발표",
+   "en": "measuring and presenting results",
+   "type": "Concept",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:term/rubric": {
+   "ko": "채점 기준표",
+   "en": "rubric",
+   "type": "Term",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:term/prompt-template": {
+   "ko": "지시서 틀",
+   "en": "prompt template",
+   "type": "Term",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:term/annual-time-saved": {
+   "ko": "연간 절약 시간",
+   "en": "annual time saved",
+   "type": "Term",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:work/plan": {
+   "ko": "공통과정 15회차 계획표 — 15회차 종합 실습 2",
+   "en": "공통과정 15회차 계획표 — 15회차 종합 실습 2",
+   "type": "Work",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:method/common_ch15-fly": {
+   "ko": "짧게 여러 번, 판마다 점수 기록",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch15"
+   ]
+  },
+  "lab:method/common_ch15-robo": {
+   "ko": "혼자 한 번에 완벽하게",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch15"
    ]
   }
  }
