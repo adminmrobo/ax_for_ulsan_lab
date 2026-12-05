@@ -56,7 +56,8 @@
     "manufacturing_ch37",
     "manufacturing_ch38",
     "manufacturing_ch39",
-    "manufacturing_ch40"
+    "manufacturing_ch40",
+    "manufacturing_ch41"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -151,7 +152,8 @@
     "manufacturing_ch37",
     "manufacturing_ch38",
     "manufacturing_ch39",
-    "manufacturing_ch40"
+    "manufacturing_ch40",
+    "manufacturing_ch41"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -3206,6 +3208,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch40"
+   ]
+  },
+  "lab:topic/manufacturing-ch41": {
+   "ko": "수료식 · 예비일 — 41일을 돌아보고 강사로 첫걸음",
+   "en": "Graduation and buffer day",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:concept/course-retrospective": {
+   "ko": "과정 회고",
+   "en": "course retrospective",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:concept/completion-check": {
+   "ko": "수료 요건",
+   "en": "completion check",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:concept/using-the-buffer-day": {
+   "ko": "예비일 활용",
+   "en": "using the buffer day",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:concept/closing-reflection": {
+   "ko": "수료 소감",
+   "en": "closing reflection",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:term/buffer-day": {
+   "ko": "예비일",
+   "en": "buffer day",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:term/reflection": {
+   "ko": "수료 소감",
+   "en": "reflection",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:method/manufacturing_ch41-fly": {
+   "ko": "41일 지도 + 수료 조건 확인 + 예비일 + 날짜 있는 다음 약속",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch41"
+   ]
+  },
+  "lab:method/manufacturing_ch41-robo": {
+   "ko": "“끝! AI는 잊고 라인 복귀”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch41"
    ]
   }
  }
