@@ -669,6 +669,42 @@ body.quick #guide .fold{display:block!important}
 .srcb{font-style:normal;font-size:.72em;font-weight:700;color:#0f766e;border:1px solid #0f766e;border-radius:999px;padding:0 .45em;margin-left:.3em;white-space:nowrap}
 .srcl{padding-left:1.2em}.srcl>li{margin:.5em 0}.srcl ul{margin:.2em 0 0;padding-left:1.1em;font-size:.92em}.srcl small{color:#5b6874}
 .srcpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0}.srcpts>div{border:1px solid #d6e3e1;border-radius:10px;padding:10px 12px;background:#f6fbfa}.srcpts b{display:block;color:#0f766e;margin-bottom:4px}
+
+.illus{margin:26px auto;max-width:780px;background:#fff;border:1px solid #d8e2e6;border-radius:18px;padding:10px 10px 12px;box-shadow:0 6px 18px rgba(20,50,60,.07)}
+.il-stage{position:relative;aspect-ratio:760/300;border-radius:12px;overflow:hidden}
+.il-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.il-c{position:absolute;bottom:2%;width:20%;max-width:170px;animation:ilbob 3.2s ease-in-out infinite}
+.il-c img{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 3px rgba(0,0,0,.18))}
+.il-bubs{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.il-b{flex:1 1 200px;position:relative;background:#f3f8f8;border:2px solid #cfe2e2;border-radius:14px;padding:8px 12px;font-size:15px;line-height:1.5;color:#21323f}
+.il-b:before{content:"";position:absolute;top:-9px;left:22px;width:14px;height:14px;background:inherit;border-left:2px solid #cfe2e2;border-top:2px solid #cfe2e2;transform:rotate(45deg)}
+.il-b b{display:block;font-size:12px;color:#0f7b7b;margin-bottom:1px}
+.il-b.il-robo,.il-b.il-moa,.il-b.il-asst,.il-b.il-x3{background:#fdf3ef;border-color:#f1d2c8}.il-b.il-robo:before,.il-b.il-moa:before,.il-b.il-asst:before,.il-b.il-x3:before{border-color:#f1d2c8}
+.il-b.il-robo b,.il-b.il-moa b,.il-b.il-asst b,.il-b.il-x3 b{color:#c4553e}
+.il-b.il-doc{background:#fbf6e6;border-color:#eadcb0}.il-b.il-doc:before{border-color:#eadcb0}.il-b.il-doc b{color:#9a7a1c}
+.illus figcaption{font-size:13px;color:#5b6874;margin-top:8px;text-align:center}
+.il-belt{animation:ilbelt 9s linear infinite}
+.il-lamp{animation:illamp 1.6s steps(2) infinite}
+.il-needle{transform-origin:53px 150px;animation:ilneedle 2.4s ease-in-out infinite alternate}
+.il-smoke,.il-note{animation:ilfloat 3s ease-in-out infinite alternate}
+.il-spot{animation:illamp 4s ease-in-out infinite alternate}
+.il-star{animation:illamp 2.2s ease-in-out infinite alternate}
+.il-bar{transform-box:fill-box;transform-origin:bottom;animation:ilgrow 1.2s ease-out both}
+.il-pop{animation:ilpop .6s ease-out both}
+.il-ping{transform-box:fill-box;transform-origin:center;animation:ilping 1.6s ease-in-out infinite}
+.il-hand,.il-hand2{transform-origin:672px 88px;animation:ilspin 12s linear infinite}
+.il-hand2{animation-duration:6s}
+@keyframes ilbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes ilbelt{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+@keyframes illamp{from{opacity:1}to{opacity:.35}}
+@keyframes ilneedle{from{transform:rotate(-30deg)}to{transform:rotate(40deg)}}
+@keyframes ilfloat{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+@keyframes ilgrow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ilpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes ilping{0%,100%{transform:scale(1)}50%{transform:scale(1.5)}}
+@keyframes ilspin{to{transform:rotate(360deg)}}
+@media (max-width:560px){.il-b{flex-basis:100%;font-size:14px}.il-c{width:26%}}
+@media (prefers-reduced-motion:reduce){.illus *{animation:none!important}}
 </style></head><body data-root="./"><div id="prog"></div><div id="tip"></div><nav class="top"><a class="brand" href="index.html"><span class="hex">AX</span>경영지원 AX 연구실</a><div class="links"><a href="#course">강좌 안내</a><a href="#srcmap">원본 실습 지도</a><a href="#chapters">건물 안내도</a><a href="#check">원자료 점검</a><a href="#teams">두 팀</a><a href="#how">공부하는 법</a><a href="../index.html">↖ 울산 AX 연구소</a></div></nav><div class="viewbar" role="group" aria-label="보기 방식"><div class="wrap"><span class="vb-l">보기</span><button type="button" class="vbt on" data-v="read" aria-pressed="true">📖 읽기 화면</button><button type="button" class="vbt" data-v="3d" aria-pressed="false">🏭 3D 대시보드</button><span class="vb-h">층마다 단계, 방마다 챕터인 건물 대시보드</span></div></div><!-- lab-cover --><header class="cover3d" id="cover" hidden><div class="wrap"><div class="stage" id="stage" data-scene="hub" data-series="경영지원 AX 연구실" data-practice="0"><canvas aria-label="단면으로 자른 3D 건물. 공통 · 심화 · 실습 세 층에 40개 방이 놓여 있고, 건물 앞에 연구실 식구 아홉 명이 서 있다."></canvas><div class="hud"><b>40챕터 건물</b> · 공통 · 심화 · 실습 — 방을 누르면 그 챕터로 갑니다</div><div class="hud2" id="hud2"></div></div><div class="stagebar"><span class="cover-chip">경영지원 AX 연구실 · 연구실 지도</span><span class="shelf"><img data-who="fly" data-mood="point" width="64" height="64" alt="" aria-hidden="true"><img data-who="sia" data-mood="smile" width="64" height="64" alt="" aria-hidden="true"><img data-who="x1" data-mood="smile" width="64" height="64" alt="" aria-hidden="true"><img data-who="doc" data-mood="front" width="64" height="64" alt="" aria-hidden="true"><img data-who="x3" data-mood="smile" width="64" height="64" alt="" aria-hidden="true"><img data-who="moa" data-mood="cheer" width="64" height="64" alt="" aria-hidden="true"><img data-who="robo" data-mood="coin" width="64" height="64" alt="" aria-hidden="true"></span><span class="hint3d">끌어서 돌리기 · 두 손가락이나 휠로 확대 · 물건에 손을 대면 설명</span></div></div></header><!-- /lab-cover --><main id="top"><div class="wrap" style="padding-top:14px"></div>
 <header class="hero"><div class="wrap">
 <div class="kicker">현장형 AX 전문강사 양성 과정(울산권) · 오전 과정 · 해설 연구실</div>

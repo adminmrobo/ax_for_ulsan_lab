@@ -16,6 +16,9 @@ if SITE_KEY == 'all':
 ROOT = os.path.join(REPO_ROOT, SITE_KEY); SRC = os.path.join(ROOT, 'src')
 sys.path.insert(0, HERE)
 CSS = ''.join(open(os.path.join(HERE, f), encoding='utf-8').read() for f in ('lab.css', 'ml.css', 'ax.css'))
+import sys as _sys; _sys.path.insert(0, HERE)
+import illus as ILL
+CSS += ILL.CSS
 JS = open(os.path.join(HERE, 'lab.js'), encoding='utf-8').read() + '\n' + open(os.path.join(HERE, 'fx.js'), encoding='utf-8').read()
 KGX = open(os.path.join(HERE, 'kgx.js'), encoding='utf-8').read()
 # 사이트별 설정 (src/site.py) — 빠진 값은 아래 기본값
@@ -414,8 +417,11 @@ def page_html(P, prev, nxt, fname):
     why = ''.join('<div><span class="n">%d</span><b>%s</b>%s</div>' % (i + 1, a, b) for i, (a, b) in enumerate(P['why']))
     B.append('<section class="level" id="why"><div class="wrap"><h2>%s</h2><div class="steps">%s</div>%s%s</div></section>' % (P.get('why_title', '왜 이 챕터에 왔나'), why, P.get('bigpicture', ''), say(*P['why_say']) if P.get('why_say') else ''))
     B.append(srclab_html(P))
+    IL = P.get('illus') or []
     for i, s in enumerate(P['steps']):
         B.append(step_html(P, i, s))
+        if IL and i == 1: B.append('<div class="wrap">' + ILL.illus_html(IL[0], face) + '</div>')
+    if len(IL) > 1: B.append('<div class="wrap">' + ILL.illus_html(IL[1], face, 1) + '</div>')
     for xs in P.get('extra_sections', []): B.append(xs)
     B.append(duel_html(P['duel']))
     B.append('<section class="level" id="summary"><div class="wrap"><h2>정리 — 한 장으로</h2>%s</div></section>' % P['summary'])
@@ -518,6 +524,10 @@ def main():
     if os.path.exists(slp): exec(open(slp, encoding='utf-8').read(), {'SRCLAB': SL, 'json': json, 'E': E, '__file__': slp})
     for num, blocks in SL.items():
         if num in built: built[num]['srclab'] = blocks
+    ILD = {}; ilp = os.path.join(SRC, 'illus.py')
+    if os.path.exists(ilp): exec(open(ilp, encoding='utf-8').read(), {'ILLUS': ILD, 'Sc': ILL.Sc, '__file__': ilp})
+    for num, sc in ILD.items():
+        if num in built: built[num]['illus'] = sc
     chaps = []
     for row in PLAN:
         num, label, stage, title, content, kind, slug = row[:7]
