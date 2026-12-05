@@ -29,7 +29,8 @@
     "management_ch10",
     "management_ch11",
     "management_ch12",
-    "management_ch13"
+    "management_ch13",
+    "management_ch14"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -97,7 +98,8 @@
     "management_ch10",
     "management_ch11",
     "management_ch12",
-    "management_ch13"
+    "management_ch13",
+    "management_ch14"
    ]
   },
   "lab:work/p1": {
@@ -1069,6 +1071,78 @@
    "type": "Method",
    "pages": [
     "management_ch13"
+   ]
+  },
+  "lab:topic/management-ch14": {
+   "ko": "AI 기획 · 보고 고도화 ① — 기획서와 제안서",
+   "en": "Structured prompts for proposals",
+   "type": "Topic",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:concept/proposal-skeleton": {
+   "ko": "기획서 구조",
+   "en": "proposal skeleton",
+   "type": "Concept",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:concept/ask-before-answer": {
+   "ko": "역질문 프롬프트",
+   "en": "ask-before-answer",
+   "type": "Concept",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:concept/cost-benefit-and-payback": {
+   "ko": "투자 효과 계산",
+   "en": "cost-benefit and payback",
+   "type": "Concept",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:concept/audience-tailoring": {
+   "ko": "독자 맞춤",
+   "en": "audience tailoring",
+   "type": "Concept",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:term/clarifying-questions": {
+   "ko": "역질문",
+   "en": "clarifying questions",
+   "type": "Term",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:term/payback-period": {
+   "ko": "회수 기간",
+   "en": "payback period",
+   "type": "Term",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:method/management_ch14-fly": {
+   "ko": "여섯 부분 + 역질문 + 계산한 숫자",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch14"
+   ]
+  },
+  "lab:method/management_ch14-robo": {
+   "ko": "“기획서 써 줘” 한 줄",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch14"
    ]
   }
  }
