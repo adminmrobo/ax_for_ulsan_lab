@@ -268,3 +268,6 @@ body.quick #guide .fold{display:block!important}
 .sl-live pre.ascii{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.35;background:#f7f7f2;padding:8px;border-radius:6px;overflow-x:auto;white-space:pre}
 .sl-live input[type=range]{width:100%;max-width:320px}
 .sl-live label{font-size:14px}
+.srcb{font-style:normal;font-size:.72em;font-weight:700;color:#0f766e;border:1px solid #0f766e;border-radius:999px;padding:0 .45em;margin-left:.3em;white-space:nowrap}
+.srcl{padding-left:1.2em}.srcl>li{margin:.5em 0}.srcl ul{margin:.2em 0 0;padding-left:1.1em;font-size:.92em}.srcl small{color:#5b6874}
+.srcpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0}.srcpts>div{border:1px solid #d6e3e1;border-radius:10px;padding:10px 12px;background:#f6fbfa}.srcpts b{display:block;color:#0f766e;margin-bottom:4px}

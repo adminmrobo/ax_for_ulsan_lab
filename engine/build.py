@@ -462,7 +462,7 @@ def index_html(chaps, IDX):
         k, col = STAGE[st]
         L = [c for c in chaps if c['stage'] == st]
         rows = ''.join('<a class="fl %s" href="chapters/%s"><span class="no">%s</span><span class="ti"><b>%s</b><span>%s</span></span><span class="st">%s<small>%s</small></span></a>' % (
-            'built' if c['built'] else 'slot', c['file'], c['label'], E(c['title']), E(c['content']), '해설 열림' if c['built'] else '준비 중', c['kind_ko']) for c in L)
+            'built' if c['built'] else 'slot', c['file'], c['label'], E(c['title']) + (' <em class="srcb">원본 실습 %d</em>' % len(c['srclab']) if c.get('srclab') else ''), E(c['content']), '해설 열림' if c['built'] else '준비 중', c['kind_ko']) for c in L)
         nb = sum(1 for c in L if c['built'])
         floors += ('<details class="floor %s" open><summary><span class="fno">%dF</span><span class="fnm"><b>%s</b> · 챕터 %s ~ %s <small>%s</small></span><span class="fct">%d개 중 %d개 열림</span></summary><div class="rooms">%s</div></details>') % (
             k, fi + 1, st, L[0]['label'], L[-1]['label'], IDX['stage_desc'].get(st, ''), len(L), nb, rows)
@@ -472,12 +472,20 @@ def index_html(chaps, IDX):
     chaps_js = [{'num': c['label'], 'n': int(c['num']), 'title': c['title'], 'stage': c['stage'], 'built': c['built'], 'href': 'chapters/' + c['file'], 'kind': c['kind_ko']} for c in chaps]
     nch = len(chaps)
     body = IDX['body'].replace('{{CHAPTERS}}', grid).replace('{{CREW}}', crewline(IDX.get('crew'), '연구실 식구 아홉 명')).replace('{{TEAMS}}', teams_html()).replace('{{N}}', str(nch))
+    SC = [c for c in chaps if c.get('srclab')]
+    if SC:
+        items = ''.join('<li><a href="chapters/%s"><b>%s</b> %s</a><ul>%s</ul></li>' % (c['file'], c['label'], E(c['title']), ''.join('<li>%s <small>— %s</small></li>' % (E(b['title']), E(b.get('origin', ''))) for b in c['srclab'])) for c in SC)
+        nb = sum(len(c['srclab']) for c in SC)
+        srcsec = ('<section class="level" id="srcmap"><div class="wrap"><h2>원본 실습 지도 — 교안 그대로 따라 하기</h2>%s'
+                  '<p>%d개 챕터에 원본 실습 %d개가 있습니다. 각 챕터의 「원본 실습」 부분에는 교안의 실제 프롬프트 · 실습 데이터 · 사례가 그대로 들어 있고, 숫자는 브라우저가 교안 데이터로 다시 계산합니다.</p>'
+                  '<details class="srcmap"><summary>챕터별 목록 펼치기</summary><ol class="srcl">%s</ol></details></div></section>') % (IDX.get('src_intro', ''), len(SC), nb, items)
+        body = body.replace('<section class="level" id="chapters"', srcsec + '<section class="level" id="chapters"', 1)
     if CEO_SEC:
         body = body.replace('<section class="level" id="chapters"', CEO_SEC.replace('{{ROI}}', E(json.dumps(ROI_CFG, ensure_ascii=False))) + '<section class="level" id="chapters"', 1)
     cov = stage3d('hub', IDX['cover_alt'], '<b>%d챕터 건물</b> · %s — 방을 누르면 그 챕터로 갑니다' % (nch, ' · '.join(STAGE)), SERIES + ' · 연구실 지도',
                   (('fly', 'point'), ('sia', 'smile'), ('x1', 'smile'), ('doc', 'front'), ('x3', 'smile'), ('moa', 'cheer'), ('robo', 'coin')),
                   ' data-series="%s" data-practice="%d"' % (E(SERIES), 1 if HAS_PRACTICE else 0), '층마다 단계, 방마다 챕터인 건물 대시보드')
-    links = [('#course', '강좌 안내')] + ([('#ceo', '대표님용')] if CEO_SEC else []) + [('#chapters', '건물 안내도')] + ([('#check', '원자료 점검')] if 'id="check"' in body else []) + [('#teams', '두 팀'), ('#how', '공부하는 법')] + ([('practice/index.html', '실전 연습장')] if HAS_PRACTICE else []) + [(CFG['HUB_URL'], '↖ ' + CFG['HUB_TITLE'])]
+    links = [('#course', '강좌 안내')] + ([('#ceo', '대표님용')] if CEO_SEC else []) + ([('#srcmap', '원본 실습 지도')] if 'id="srcmap"' in body else []) + [('#chapters', '건물 안내도')] + ([('#check', '원자료 점검')] if 'id="check"' in body else []) + [('#teams', '두 팀'), ('#how', '공부하는 법')] + ([('practice/index.html', '실전 연습장')] if HAS_PRACTICE else []) + [(CFG['HUB_URL'], '↖ ' + CFG['HUB_TITLE'])]
     full = ('<nav class="top"><a class="brand" href="index.html"><span class="hex">AX</span>%s</a><div class="links">%s</div></nav>%s<main id="top"><div class="wrap" style="padding-top:14px">%s</div>%s</main>') % (
         SERIES, ''.join('<a href="%s">%s</a>' % (h, t) for h, t in links), cov, pxcover('cover_index', IDX.get('pxcover_alt', '연구실 지도 표지 그림'), ''), body)
     full += footer({'refs': [{k: v for k, v in r.items() if not (k == 'URL' and 'notion' in v)} for r in IDX['refs']], 'models': IDX['models']}, None, None, '')
@@ -513,7 +521,7 @@ def main():
     chaps = []
     for row in PLAN:
         num, label, stage, title, content, kind, slug = row[:7]
-        c = {'num': num, 'label': label, 'stage': stage, 'title': title, 'content': content, 'kind_ko': kind, 'slug': slug, 'built': num in built}
+        c = {'num': num, 'label': label, 'stage': stage, 'title': title, 'content': content, 'kind_ko': kind, 'slug': slug, 'built': num in built, 'srclab': (built.get(num) or {}).get('srclab') or []}
         c['file'] = 'ch%s_%s.html' % (num, slug)
         chaps.append(c)
     os.makedirs(os.path.join(ROOT, 'chapters'), exist_ok=True)
