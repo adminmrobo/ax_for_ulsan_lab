@@ -17,7 +17,8 @@
    "en": "manufacturing digital transformation",
    "type": "Area",
    "pages": [
-    "manufacturing_ch01"
+    "manufacturing_ch01",
+    "manufacturing_ch02"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -73,7 +74,8 @@
    "en": "AI 활용 제조현장 DX 실무 전문강사 양성과정 — 일자 별 강의 계획",
    "type": "Work",
    "pages": [
-    "manufacturing_ch01"
+    "manufacturing_ch01",
+    "manufacturing_ch02"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -90,6 +92,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch01"
+   ]
+  },
+  "lab:topic/manufacturing-ch02": {
+   "ko": "생성형 AI 원리 & 프롬프트 ① — LLM은 어떻게 글을 만드나",
+   "en": "How LLMs work",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:concept/next-token-prediction": {
+   "ko": "다음 토큰 예측",
+   "en": "next token prediction",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:concept/tokens-and-context-window": {
+   "ko": "토큰과 문맥 창",
+   "en": "tokens and context window",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:concept/hallucination-check": {
+   "ko": "환각과 확인",
+   "en": "hallucination check",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:concept/types-of-generative-ai": {
+   "ko": "생성형 AI 유형",
+   "en": "types of generative AI",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:term/llm": {
+   "ko": "LLM",
+   "en": "llm",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:term/context-window": {
+   "ko": "문맥 창",
+   "en": "context window",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:work/liu": {
+   "ko": "Lost in the Middle: How Language Models Use Long Contexts",
+   "en": "Lost in the Middle: How Language Models Use Long Contexts",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:method/manufacturing_ch02-fly": {
+   "ko": "확률 · 온도 + 문맥 창 + 대조 습관 + 종류 구분",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch02"
+   ]
+  },
+  "lab:method/manufacturing_ch02-robo": {
+   "ko": "AI는 다 아니까 그대로 쓰기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch02"
    ]
   }
  }
