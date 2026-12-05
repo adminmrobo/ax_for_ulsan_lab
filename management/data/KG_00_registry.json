@@ -22,7 +22,8 @@
     "management_ch03",
     "management_ch04",
     "management_ch05",
-    "management_ch06"
+    "management_ch06",
+    "management_ch07"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -83,7 +84,8 @@
     "management_ch03",
     "management_ch04",
     "management_ch05",
-    "management_ch06"
+    "management_ch06",
+    "management_ch07"
    ]
   },
   "lab:work/p1": {
@@ -502,6 +504,102 @@
    "type": "Method",
    "pages": [
     "management_ch06"
+   ]
+  },
+  "lab:topic/management-ch07": {
+   "ko": "단기 교육 설계 기초 ① — ADDIE와 학습목표",
+   "en": "ADDIE and learning objectives",
+   "type": "Topic",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:concept/addie-model": {
+   "ko": "ADDIE 모형",
+   "en": "ADDIE model",
+   "type": "Concept",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:concept/abcd-objectives": {
+   "ko": "학습목표 작성",
+   "en": "ABCD objectives",
+   "type": "Concept",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:concept/revised-bloom-taxonomy": {
+   "ko": "블룸 분류",
+   "en": "revised Bloom taxonomy",
+   "type": "Concept",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:concept/constructive-alignment": {
+   "ko": "정렬",
+   "en": "constructive alignment",
+   "type": "Concept",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:term/addie": {
+   "ko": "ADDIE",
+   "en": "addie",
+   "type": "Term",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:term/abcd-objectives": {
+   "ko": "ABCD 목표",
+   "en": "abcd objectives",
+   "type": "Term",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:term/revised-bloom": {
+   "ko": "블룸 개정 분류",
+   "en": "revised bloom",
+   "type": "Term",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:work/bloom": {
+   "ko": "A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom’s Taxonomy",
+   "en": "A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom’s Taxonomy",
+   "type": "Work",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:work/mager": {
+   "ko": "Preparing Instructional Objectives",
+   "en": "Preparing Instructional Objectives",
+   "type": "Work",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:method/management_ch07-fly": {
+   "ko": "ABCD + 보이는 동사",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch07"
+   ]
+  },
+  "lab:method/management_ch07-robo": {
+   "ko": "“AI를 이해한다”",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch07"
    ]
   }
  }
