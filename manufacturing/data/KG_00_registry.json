@@ -51,7 +51,8 @@
     "manufacturing_ch32",
     "manufacturing_ch33",
     "manufacturing_ch34",
-    "manufacturing_ch35"
+    "manufacturing_ch35",
+    "manufacturing_ch36"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -141,7 +142,8 @@
     "manufacturing_ch32",
     "manufacturing_ch33",
     "manufacturing_ch34",
-    "manufacturing_ch35"
+    "manufacturing_ch35",
+    "manufacturing_ch36"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -2352,7 +2354,8 @@
    "en": "Evaluating Training Programs: The Four Levels",
    "type": "Work",
    "pages": [
-    "manufacturing_ch29"
+    "manufacturing_ch29",
+    "manufacturing_ch36"
    ]
   },
   "lab:work/hake": {
@@ -2841,6 +2844,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch35"
+   ]
+  },
+  "lab:topic/manufacturing-ch36": {
+   "ko": "강의 포트폴리오 ② — 성과 증거 · 강사 소개 · 공개 전 점검",
+   "en": "Completing the lecture portfolio",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:concept/evidence-of-impact": {
+   "ko": "성과 증거",
+   "en": "evidence of impact",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:concept/before-after-metrics": {
+   "ko": "개선 효과 계산",
+   "en": "before-after metrics",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:concept/instructor-bio": {
+   "ko": "강사 소개문",
+   "en": "instructor bio",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:concept/pre-release-review": {
+   "ko": "포트폴리오 점검",
+   "en": "pre-release review",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:term/evidence": {
+   "ko": "성과 증거",
+   "en": "evidence",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:term/reduction-rate": {
+   "ko": "절감률",
+   "en": "reduction rate",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:method/manufacturing_ch36-fly": {
+   "ko": "증거 네 종류 + 전후 숫자 + 다섯 문장 소개 + 점검",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch36"
+   ]
+  },
+  "lab:method/manufacturing_ch36-robo": {
+   "ko": "“울산 최고의 강사” 형용사 가득",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch36"
    ]
   }
  }
