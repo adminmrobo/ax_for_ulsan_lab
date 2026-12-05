@@ -48,7 +48,8 @@
     "management_ch29",
     "management_ch30",
     "management_ch31",
-    "management_ch32"
+    "management_ch32",
+    "management_ch33"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -135,7 +136,8 @@
     "management_ch29",
     "management_ch30",
     "management_ch31",
-    "management_ch32"
+    "management_ch32",
+    "management_ch33"
    ]
   },
   "lab:work/p1": {
@@ -2050,7 +2052,8 @@
    "en": "rubric",
    "type": "Term",
    "pages": [
-    "management_ch26"
+    "management_ch26",
+    "management_ch33"
    ]
   },
   "lab:method/management_ch26-fly": {
@@ -2563,6 +2566,78 @@
    "type": "Method",
    "pages": [
     "management_ch32"
+   ]
+  },
+  "lab:topic/management-ch33": {
+   "ko": "강의 시연 준비 ② — 리허설과 상호 피드백",
+   "en": "Rehearsal and peer feedback",
+   "type": "Topic",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:concept/rehearsal-observation": {
+   "ko": "리허설 설계",
+   "en": "rehearsal observation",
+   "type": "Concept",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:concept/situation-behavior-impact-feedback": {
+   "ko": "상황 · 행동 · 영향 피드백",
+   "en": "situation-behavior-impact feedback",
+   "type": "Concept",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:concept/rubric-scoring": {
+   "ko": "수행 평가 루브릭",
+   "en": "rubric scoring",
+   "type": "Concept",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:concept/prioritizing-feedback": {
+   "ko": "피드백 우선순위",
+   "en": "prioritizing feedback",
+   "type": "Concept",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:term/sbi-feedback": {
+   "ko": "상황 · 행동 · 영향",
+   "en": "sbi feedback",
+   "type": "Term",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:work/ccl": {
+   "ko": "Situation-Behavior-Impact (SBI) Feedback Model",
+   "en": "Situation-Behavior-Impact (SBI) Feedback Model",
+   "type": "Work",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:method/management_ch33-fly": {
+   "ko": "관찰 영역 + 상황 · 행동 · 영향 + 루브릭 + 세 개 고치기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch33"
+   ]
+  },
+  "lab:method/management_ch33-robo": {
+   "ko": "“최고예요!” 칭찬만",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch33"
    ]
   }
  }
