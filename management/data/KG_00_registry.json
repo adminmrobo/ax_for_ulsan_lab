@@ -33,7 +33,8 @@
     "management_ch14",
     "management_ch15",
     "management_ch16",
-    "management_ch17"
+    "management_ch17",
+    "management_ch18"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -105,7 +106,8 @@
     "management_ch14",
     "management_ch15",
     "management_ch16",
-    "management_ch17"
+    "management_ch17",
+    "management_ch18"
    ]
   },
   "lab:work/p1": {
@@ -1373,6 +1375,86 @@
    "type": "Method",
    "pages": [
     "management_ch17"
+   ]
+  },
+  "lab:topic/management-ch18": {
+   "ko": "데이터 분석 실습 ① — 재무 · 매출 추세",
+   "en": "Exploring finance and sales trends",
+   "type": "Topic",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:concept/income-statement-layers": {
+   "ko": "손익 구조",
+   "en": "income statement layers",
+   "type": "Concept",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:concept/mom-vs-yoy": {
+   "ko": "비교 기준",
+   "en": "MoM vs YoY",
+   "type": "Concept",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:concept/moving-average": {
+   "ko": "이동평균",
+   "en": "moving average",
+   "type": "Concept",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:concept/checking-anomalies": {
+   "ko": "원인 점검",
+   "en": "checking anomalies",
+   "type": "Concept",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:term/yoy": {
+   "ko": "전년 동월 대비",
+   "en": "yoy",
+   "type": "Term",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:term/moving-average": {
+   "ko": "이동평균",
+   "en": "moving average",
+   "type": "Term",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:term/operating-margin": {
+   "ko": "영업이익률",
+   "en": "operating margin",
+   "type": "Term",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:method/management_ch18-fly": {
+   "ko": "전년 동월 · 이동평균 · 네 후보 확인",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch18"
+   ]
+  },
+  "lab:method/management_ch18-robo": {
+   "ko": "전월 대비만 보고 위기 보고",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch18"
    ]
   }
  }
