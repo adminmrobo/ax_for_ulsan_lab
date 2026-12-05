@@ -27,7 +27,8 @@
     "common_ch08",
     "common_ch09",
     "common_ch10",
-    "common_ch11"
+    "common_ch11",
+    "common_ch12"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -538,7 +539,8 @@
    "en": "self consistency",
    "type": "Term",
    "pages": [
-    "common_ch05"
+    "common_ch05",
+    "common_ch12"
    ]
   },
   "lab:work/p5": {
@@ -1133,6 +1135,102 @@
    "type": "Method",
    "pages": [
     "common_ch11"
+   ]
+  },
+  "lab:topic/common-ch12": {
+   "ko": "생성형 AI 실습",
+   "en": "Generative AI lab",
+   "type": "Topic",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:concept/rtpaskfc-prompt-framework": {
+   "ko": "RTPASKFC 프레임워크",
+   "en": "RTPASKFC prompt framework",
+   "type": "Concept",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:concept/chain-of-thought-comparison": {
+   "ko": "생각의 사슬로 비교하기",
+   "en": "chain-of-thought comparison",
+   "type": "Concept",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:concept/self-consistency": {
+   "ko": "자기 일관성(Self-Consistency)",
+   "en": "self-consistency",
+   "type": "Concept",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:concept/sampling-and-voting": {
+   "ko": "샘플링 투표",
+   "en": "sampling and voting",
+   "type": "Concept",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:concept/react-cycle-and-tool-chaining": {
+   "ko": "ReAct 순환과 도구 연결",
+   "en": "ReAct cycle and tool chaining",
+   "type": "Concept",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:term/rtpaskfc": {
+   "ko": "RTPASKFC",
+   "en": "rtpaskfc",
+   "type": "Term",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:term/react": {
+   "ko": "ReAct",
+   "en": "react",
+   "type": "Term",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:work/p6": {
+   "ko": "사전교육 6차 교안 「프롬프트 엔지니어링 실전 — 카페 창업 & 패션 쇼핑몰 사례」",
+   "en": "사전교육 6차 교안 「프롬프트 엔지니어링 실전 — 카페 창업 & 패션 쇼핑몰 사례」",
+   "type": "Work",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:work/yao": {
+   "ko": "ReAct: Synergizing Reasoning and Acting in Language Models (ICLR 2023)",
+   "en": "ReAct: Synergizing Reasoning and Acting in Language Models (ICLR 2023)",
+   "type": "Work",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:method/common_ch12-fly": {
+   "ko": "결정마다 기법 하나씩",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch12"
+   ]
+  },
+  "lab:method/common_ch12-robo": {
+   "ko": "“창업 계획 다 짜 줘” 한 줄",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch12"
    ]
   }
  }
