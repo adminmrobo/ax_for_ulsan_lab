@@ -28,7 +28,8 @@
     "manufacturing_ch09",
     "manufacturing_ch10",
     "manufacturing_ch11",
-    "manufacturing_ch12"
+    "manufacturing_ch12",
+    "manufacturing_ch13"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -95,7 +96,8 @@
     "manufacturing_ch09",
     "manufacturing_ch10",
     "manufacturing_ch11",
-    "manufacturing_ch12"
+    "manufacturing_ch12",
+    "manufacturing_ch13"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -976,6 +978,86 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch12"
+   ]
+  },
+  "lab:topic/manufacturing-ch13": {
+   "ko": "제조 핵심지표 — 생산량 · 불량률 · OEE",
+   "en": "Manufacturing KPIs and OEE",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:concept/defining-kpis": {
+   "ko": "지표 정의",
+   "en": "defining KPIs",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:concept/six-big-losses": {
+   "ko": "6대 로스",
+   "en": "six big losses",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:concept/oee-calculation": {
+   "ko": "OEE 계산",
+   "en": "OEE calculation",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:concept/kpi-pitfalls": {
+   "ko": "지표 해석",
+   "en": "KPI pitfalls",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:term/oee": {
+   "ko": "OEE",
+   "en": "oee",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:term/six-big-losses": {
+   "ko": "6대 손실",
+   "en": "six big losses",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:work/nakajima": {
+   "ko": "Introduction to TPM: Total Productive Maintenance",
+   "en": "Introduction to TPM: Total Productive Maintenance",
+   "type": "Work",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:method/manufacturing_ch13-fly": {
+   "ko": "분모 정의 + 6대 손실 + OEE 세 곱 + 함정 피하기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch13"
+   ]
+  },
+  "lab:method/manufacturing_ch13-robo": {
+   "ko": "켜져 있으면 가동률 100%",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch13"
    ]
   }
  }
