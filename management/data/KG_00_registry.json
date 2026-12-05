@@ -45,7 +45,8 @@
     "management_ch26",
     "management_ch27",
     "management_ch28",
-    "management_ch29"
+    "management_ch29",
+    "management_ch30"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -129,7 +130,8 @@
     "management_ch26",
     "management_ch27",
     "management_ch28",
-    "management_ch29"
+    "management_ch29",
+    "management_ch30"
    ]
   },
   "lab:work/p1": {
@@ -2301,6 +2303,94 @@
    "type": "Method",
    "pages": [
     "management_ch29"
+   ]
+  },
+  "lab:topic/management-ch30": {
+   "ko": "AI 활용 교안 제작 ② — 실습 예제와 평가 자료",
+   "en": "Practice tasks and assessment items",
+   "type": "Topic",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:concept/designing-practice-tasks": {
+   "ko": "실습 예제 설계",
+   "en": "designing practice tasks",
+   "type": "Concept",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:concept/self-guided-task-sheet": {
+   "ko": "실습 안내문",
+   "en": "self-guided task sheet",
+   "type": "Concept",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:concept/writing-good-items": {
+   "ko": "문항 작성",
+   "en": "writing good items",
+   "type": "Concept",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:concept/item-analysis": {
+   "ko": "문항 분석",
+   "en": "item analysis",
+   "type": "Concept",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:term/item-difficulty": {
+   "ko": "정답률",
+   "en": "item difficulty",
+   "type": "Term",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:term/item-discrimination": {
+   "ko": "변별도",
+   "en": "item discrimination",
+   "type": "Term",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:term/task-sheet": {
+   "ko": "실습 안내문",
+   "en": "task sheet",
+   "type": "Term",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:work/ebel": {
+   "ko": "Essentials of Educational Measurement",
+   "en": "Essentials of Educational Measurement",
+   "type": "Work",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:method/management_ch30-fly": {
+   "ko": "함정 하나 예제 + 안내문 + 판단 문항 + 분석",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "management_ch30"
+   ]
+  },
+  "lab:method/management_ch30-robo": {
+   "ko": "용어 맞히기 퀴즈 열 개",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "management_ch30"
    ]
   }
  }
