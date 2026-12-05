@@ -19,7 +19,8 @@
    "pages": [
     "common_ch01",
     "common_ch02",
-    "common_ch03"
+    "common_ch03",
+    "common_ch04"
    ]
   },
   "lab:concept/three-stages-of-digital-transformation": {
@@ -334,6 +335,110 @@
    "type": "Method",
    "pages": [
     "common_ch03"
+   ]
+  },
+  "lab:topic/common-ch04": {
+   "ko": "프롬프트 디자인 및 최적화",
+   "en": "Prompt design and optimization",
+   "type": "Topic",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:concept/purpose-based-generative-ai-tools": {
+   "ko": "목적별 생성형 AI 도구",
+   "en": "purpose-based generative AI tools",
+   "type": "Concept",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:concept/image-prompt-components": {
+   "ko": "이미지 프롬프트 구성",
+   "en": "image prompt components",
+   "type": "Concept",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:concept/consistency-and-negative-prompts": {
+   "ko": "모순 회피와 부정 프롬프트",
+   "en": "consistency and negative prompts",
+   "type": "Concept",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:concept/presentation-structure-prompt": {
+   "ko": "슬라이드 구조 프롬프트",
+   "en": "presentation structure prompt",
+   "type": "Concept",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:concept/music-prompt-and-iterative-refinement": {
+   "ko": "음악 프롬프트와 반복 개선",
+   "en": "music prompt and iterative refinement",
+   "type": "Concept",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:term/negative-prompt": {
+   "ko": "부정 프롬프트",
+   "en": "negative prompt",
+   "type": "Term",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:term/remix": {
+   "ko": "리믹스",
+   "en": "remix",
+   "type": "Term",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:term/upscale": {
+   "ko": "업스케일",
+   "en": "upscale",
+   "type": "Term",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:term/typography": {
+   "ko": "타이포그래피",
+   "en": "typography",
+   "type": "Term",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:work/p4": {
+   "ko": "사전교육 4차 교안 「다양한 생성형 AI 도구 및 프롬프트를 활용한 강의 콘텐트(이미지, 강의 슬라이드, 배경음악) 만들기」(MODULE 02-01)",
+   "en": "사전교육 4차 교안 「다양한 생성형 AI 도구 및 프롬프트를 활용한 강의 콘텐트(이미지, 강의 슬라이드, 배경음악) 만들기」(MODULE 02-01)",
+   "type": "Work",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:method/common_ch04-fly": {
+   "ko": "항목을 채운 지시서 + 부딪치는 말 빼기",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "common_ch04"
+   ]
+  },
+  "lab:method/common_ch04-robo": {
+   "ko": "“예쁜 포스터”로 열 번 뽑기",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "common_ch04"
    ]
   }
  }
