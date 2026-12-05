@@ -55,7 +55,8 @@
     "manufacturing_ch36",
     "manufacturing_ch37",
     "manufacturing_ch38",
-    "manufacturing_ch39"
+    "manufacturing_ch39",
+    "manufacturing_ch40"
    ]
   },
   "lab:concept/course-roadmap": {
@@ -149,7 +150,8 @@
     "manufacturing_ch36",
     "manufacturing_ch37",
     "manufacturing_ch38",
-    "manufacturing_ch39"
+    "manufacturing_ch39",
+    "manufacturing_ch40"
    ]
   },
   "lab:method/manufacturing_ch01-fly": {
@@ -3132,6 +3134,78 @@
    "type": "Method",
    "pages": [
     "manufacturing_ch39"
+   ]
+  },
+  "lab:topic/manufacturing-ch40": {
+   "ko": "Demo Day 본 발표 ② — 최종 피드백과 포트폴리오 완성",
+   "en": "Final feedback and portfolio completion",
+   "type": "Topic",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:concept/synthesizing-feedback": {
+   "ko": "피드백 종합",
+   "en": "synthesizing feedback",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:concept/growth-chart": {
+   "ko": "성장 기록",
+   "en": "growth chart",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:concept/finalizing-the-portfolio": {
+   "ko": "포트폴리오 완성",
+   "en": "finalizing the portfolio",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:concept/90-day-plan": {
+   "ko": "수료 뒤 실행 계획",
+   "en": "90-day plan",
+   "type": "Concept",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:term/growth-chart": {
+   "ko": "성장 그래프",
+   "en": "growth chart",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:term/90-day-plan": {
+   "ko": "90일 계획",
+   "en": "90 day plan",
+   "type": "Term",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:method/manufacturing_ch40-fly": {
+   "ko": "세 분류 정리 + 성장 그래프 + 포트폴리오 v1.0 + 90일 계획",
+   "en": "option A (team fruit fly)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch40"
+   ]
+  },
+  "lab:method/manufacturing_ch40-robo": {
+   "ko": "평가지는 서랍에",
+   "en": "option B (team abacus bot)",
+   "type": "Method",
+   "pages": [
+    "manufacturing_ch40"
    ]
   }
  }
