@@ -166,6 +166,10 @@ def illus_html(sc, face, k=0):
     cast = [c.split(':', 1) for c in sc['cast']]
     who = [(c[0].split('.')[0], c[0].split('.')[1], c[1]) for c in cast]
     pos = POS[min(3, max(2, len(who)))]
+    if sc.get('img'):
+        bubs = ''.join('<div class="il-b il-%s"><b>%s</b>%s</div>' % (w, NAMES[w], _e(t)) for w, m, t in who)
+        return ('<figure class="illus il-photo"><div class="il-stage"><img src="%s" width="1200" height="675" loading="lazy" alt="%s"></div><div class="il-bubs">%s</div><figcaption>%s</figcaption></figure>'
+                % (sc['img'], _e('쉬어 가는 그림: ' + sc['cap'] + ' — ' + ', '.join(NAMES[w] for w, m, t in who) + '이(가) 나오는 장면'), bubs, _e(sc['cap'])))
     imgs = ''.join('<span class="il-c" style="left:%g%%;animation-delay:%gs">%s</span>' % (pos[i][0], i * .4, face(w, m, 160)) for i, (w, m, _) in enumerate(who))
     bubs = ''.join('<div class="il-b il-%s"><b>%s</b>%s</div>' % (w, NAMES[w], _e(t)) for w, m, t in who)
     svg = '<svg viewBox="0 0 760 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">%s%s</svg>' % (_bg(sc['bg']), _board(sc['board']))
@@ -175,6 +179,7 @@ def illus_html(sc, face, k=0):
 CSS = r'''
 .illus{margin:26px auto;max-width:780px;background:#fff;border:1px solid #d8e2e6;border-radius:18px;padding:10px 10px 12px;box-shadow:0 6px 18px rgba(20,50,60,.07)}
 .il-stage{position:relative;aspect-ratio:760/300;border-radius:12px;overflow:hidden}
+.il-photo .il-stage{aspect-ratio:16/9}.il-photo .il-stage img{width:100%;height:100%;object-fit:cover;display:block}
 .il-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .il-c{position:absolute;bottom:2%;width:20%;max-width:170px;animation:ilbob 3.2s ease-in-out infinite}
 .il-c img{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 3px rgba(0,0,0,.18))}

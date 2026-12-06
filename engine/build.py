@@ -526,7 +526,12 @@ def main():
         if num in built: built[num]['srclab'] = blocks
     ILD = {}; ilp = os.path.join(SRC, 'illus.py')
     if os.path.exists(ilp): exec(open(ilp, encoding='utf-8').read(), {'ILLUS': ILD, 'Sc': ILL.Sc, '__file__': ilp})
+    _pre = {'manufacturing': 'mf', 'management': 'mg', 'common': 'cm'}.get(os.path.basename(os.path.normpath(ROOT)), 'x')
     for num, sc in ILD.items():
+        for k, one in enumerate(sc):
+            key = 'il_%s_%s_%d' % (_pre, num, k)
+            one['key'] = key
+            if os.path.exists(os.path.join(ROOT, 'assets', 'img', 'illus', key + '.webp')): one['img'] = '../assets/img/illus/%s.webp' % key
         if num in built: built[num]['illus'] = sc
     chaps = []
     for row in PLAN:
