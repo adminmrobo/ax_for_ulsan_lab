@@ -293,7 +293,7 @@ def footer(P, prev, nxt, rel='../'):
     pager = '<div class="pager">%s%s</div>' % (('<a href="%s"><small>← 앞 챕터</small>%s</a>' % (prev[0], E(prev[1]))) if prev else '<span></span>',
                                                ('<a href="%s" style="text-align:right"><small>다음 챕터 →</small>%s</a>' % (nxt[0], E(nxt[1]))) if nxt else (('<a href="%spractice/index.html" style="text-align:right"><small>마지막 장 →</small>실전 연습장</a>' % rel) if HAS_PRACTICE else '<span></span>'))
     return ('<footer id="sources"><div class="wrap">%s<h4>예시값 · 설명용 모형인 것</h4><ul>%s</ul><h4>이 페이지</h4>'
-            '<p>글 · %s (<a href="%s" target="_blank" rel="noopener">소개</a>) · %s · 시리즈 「%s」 · 라이선스 %s · <a href="%s">저장소</a> · <a href="%sindex.html">연구실 지도</a> · <a href="%s%s">%s</a></p>'
+            '<p>글 · %s (<a href="%s" target="_blank" rel="noopener">소개</a>) · %s · <a href="https://ahnboat.xyz" target="_blank" rel="noopener">ahnboat.xyz</a> · 시리즈 「%s」 · 라이선스 %s · <a href="%s">저장소</a> · <a href="%sindex.html">연구실 지도</a> · <a href="%s%s">%s</a></p>'
             '<p>캐릭터 그림: 연구실 캐릭터 팩(fruitfly-lab-expressions, 저작권자 허락 없이 재사용 불가). 3D 무대: three.js 0.170(MIT) · 스마트 제조 연구실 3D 모듈을 흰 배경용으로 고친 판. 페이지 안 실험은 브라우저에서 계산하는 교육용 모형입니다.</p>%s</div></footer>') % (
         ('<h4>출처</h4><div class="tbl"><table><thead><tr><th>자료</th><th>저자·발행</th><th>링크</th></tr></thead><tbody>%s</tbody></table></div>' % src_rows) if src_rows else '',
         ''.join('<li>%s</li>' % x for x in P.get('models', ['페이지 안 실험의 숫자는 설명용 예시입니다.'])), AUTHOR, AUTHOR_URL, AFFIL, SERIES, LICENSE, REPO, rel, rel, CFG['HUB_URL'], E(CFG['HUB_TITLE']), pager)

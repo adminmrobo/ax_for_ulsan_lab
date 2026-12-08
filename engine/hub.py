@@ -103,7 +103,7 @@ footer{border-top:1px solid var(--rule);padding:18px 0 34px;font-size:14px;color
 %s
 %s
 </main>
-<footer><div class="wrap">글 · 안상선 (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html" target="_blank" rel="noopener">소개</a>) · (주)M-Robo 대표 · 라이선스 CC BY-NC 4.0 · <a href="https://github.com/adminmrobo/ax_for_ulsan_lab">저장소</a><br>기준 형식: <a href="https://adminmrobo.github.io/ax_for_product_lab/">제조 AX 연구실</a> · 캐릭터 그림: 연구실 캐릭터 팩(저작권자 허락 없이 재사용 불가)</div></footer>
+<footer><div class="wrap">글 · 안상선 (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html" target="_blank" rel="noopener">소개</a>) · (주)M-Robo 대표 · <a href="https://ahnboat.xyz" target="_blank" rel="noopener">ahnboat.xyz</a> · 라이선스 CC BY-NC 4.0 · <a href="https://github.com/adminmrobo/ax_for_ulsan_lab">저장소</a><br>기준 형식: <a href="https://adminmrobo.github.io/ax_for_product_lab/">제조 AX 연구실</a> · 캐릭터 그림: 연구실 캐릭터 팩(저작권자 허락 없이 재사용 불가)</div></footer>
 <script>window.SITES3D=%s;</script>
 <script type="importmap">{"imports":{"three":"./common/assets/vendor/three/three.module.min.js","three/addons/":"./common/assets/vendor/three/addons/"}}</script>
 <script type="module">import {mount} from "./common/assets/sf3d.js";import {scenes} from "./common/assets/scenes.js";
