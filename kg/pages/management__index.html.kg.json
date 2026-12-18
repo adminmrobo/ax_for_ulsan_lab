@@ -1,0 +1,445 @@
+{
+ "version": "1.0",
+ "page": "management__index",
+ "nodes": [
+  {
+   "id": "lab:concept/training-development",
+   "type": "Concept",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "management__index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "biz",
+    "acct"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/prompt",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트",
+    "en": "prompt"
+   },
+   "page": "management__index",
+   "anchor": "#srcmap",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "dl",
+    "llm",
+    "genai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "AI에게 무엇을 만들지 알려 주는 글."
+   }
+  },
+  {
+   "id": "lab:concept/rag",
+   "type": "Concept",
+   "label": {
+    "ko": "RAG",
+    "en": "Retrieval-augmented generation"
+   },
+   "page": "management__index",
+   "anchor": "#course",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "ml",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "찾아온 자료를 붙여 LLM이 답하게 하는 방식."
+   }
+  },
+  {
+   "id": "lab:concept/harness",
+   "type": "Term",
+   "label": {
+    "ko": "하네스",
+    "en": "Agent harness"
+   },
+   "page": "management__index",
+   "anchor": "#srcmap",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "llm",
+    "ai"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음"
+   }
+  },
+  {
+   "id": "lab:concept/dashboards",
+   "type": "Concept",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "management__index",
+   "anchor": "#top",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "ml",
+    "dl",
+    "data"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:concept/llm-agent",
+   "type": "Concept",
+   "label": {
+    "ko": "에이전트",
+    "en": "LLM agent"
+   },
+   "page": "management__index",
+   "anchor": "#srcmap",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "crime",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템."
+   }
+  },
+  {
+   "id": "lab:concept/scalable-identity",
+   "type": "Concept",
+   "label": {
+    "ko": "규모(대량 생산)",
+    "en": "Scalable"
+   },
+   "page": "management__index",
+   "anchor": "#srcmap",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "econ",
+    "crime"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "신원을 공장처럼 만들고 시험·반복한다"
+   }
+  },
+  {
+   "id": "lab:concept/recruitment",
+   "type": "Concept",
+   "label": {
+    "ko": "채용",
+    "en": "Recruitment"
+   },
+   "page": "management__index",
+   "anchor": "#srcmap",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24"
+  },
+  {
+   "id": "lab:method/prompt-engineering",
+   "type": "Concept",
+   "label": {
+    "ko": "프롬프트 엔지니어링",
+    "en": "prompt engineering"
+   },
+   "page": "management__index",
+   "anchor": "#chapters",
+   "level": 2,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "explained",
+   "domain": [
+    "biz",
+    "llm"
+   ],
+   "match": [],
+   "auto": "autokg-2026-11-24",
+   "definition": {
+    "ko": "모델이 원하는 출력을 내도록 지시문을 설계하는 기술."
+   }
+  },
+  {
+   "id": "lab:topic/training-development",
+   "type": "Topic",
+   "label": {
+    "ko": "교육",
+    "en": "Training and development"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompting",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프팅",
+    "en": "Prompting"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/rag",
+   "type": "Topic",
+   "label": {
+    "ko": "검색 증강 생성",
+    "en": "Retrieval-augmented generation"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/deployment",
+   "type": "Topic",
+   "label": {
+    "ko": "배포",
+    "en": "Deployment"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/dashboards",
+   "type": "Topic",
+   "label": {
+    "ko": "대시보드",
+    "en": "Dashboards"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 1,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "data"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/mdp",
+   "type": "Topic",
+   "label": {
+    "ko": "마르코프 결정 과정",
+    "en": "Markov decision process"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/ai-safety",
+   "type": "Topic",
+   "label": {
+    "ko": "안전성",
+    "en": "AI safety"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 4,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "ai"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/recruitment",
+   "type": "Topic",
+   "label": {
+    "ko": "채용",
+    "en": "Recruitment"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "biz"
+   ],
+   "match": []
+  },
+  {
+   "id": "lab:topic/prompt-patterns",
+   "type": "Topic",
+   "label": {
+    "ko": "프롬프트 패턴",
+    "en": "Prompt patterns"
+   },
+   "page": "management__index",
+   "anchor": "#kg",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "domain": [
+    "llm"
+   ],
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/training-development",
+   "p": "lab:broader",
+   "o": "lab:topic/training-development",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/prompt",
+   "p": "lab:broader",
+   "o": "lab:topic/prompting",
+   "anchor": "#srcmap",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/rag",
+   "p": "lab:broader",
+   "o": "lab:topic/rag",
+   "anchor": "#course",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/harness",
+   "p": "lab:broader",
+   "o": "lab:topic/deployment",
+   "anchor": "#srcmap",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/dashboards",
+   "p": "lab:broader",
+   "o": "lab:topic/dashboards",
+   "anchor": "#top",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/llm-agent",
+   "p": "lab:broader",
+   "o": "lab:topic/mdp",
+   "anchor": "#srcmap",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/scalable-identity",
+   "p": "lab:broader",
+   "o": "lab:topic/ai-safety",
+   "anchor": "#srcmap",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:concept/recruitment",
+   "p": "lab:broader",
+   "o": "lab:topic/recruitment",
+   "anchor": "#srcmap",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/prompt-engineering",
+   "p": "lab:broader",
+   "o": "lab:topic/prompt-patterns",
+   "anchor": "#chapters",
+   "confidence": "medium"
+  },
+  {
+   "s": "lab:method/prompt-engineering",
+   "p": "lab:uses",
+   "o": "lab:concept/prompt",
+   "anchor": "#chapters",
+   "confidence": "medium",
+   "note": "다른 해설 페이지에서 확인된 관계"
+  }
+ ]
+}
