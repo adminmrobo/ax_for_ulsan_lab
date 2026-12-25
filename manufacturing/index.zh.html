@@ -36,7 +36,7 @@ function mount(){if(document.getElementById('i18nSel'))return;
   document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
   b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>制造业 AX 研究室 —— AI应用制造现场DX实务专业讲师培养课程解读</title><meta name="description" content="面向初次接触AI应用制造现场DX实务专业讲师培养课程的人员的解读研究室。工厂结构图、3D建筑仪表板、分章节实验 · 测验 · 团队对抗赛。"><meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6"><meta property="og:title" content="制造业 AX 研究室"><meta property="og:type" content="article"><meta property="og:url" content="https://adminmrobo.github.io/ax_for_ulsan_lab/manufacturing/"><meta property="og:image" content="https://adminmrobo.github.io/ax_for_ulsan_lab/manufacturing/assets/img/og/cover_index.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>制造业 AX 研究室 —— AI应用制造现场DX实务专业讲师培养课程解读</title><meta name="description" content="面向初次接触AI应用制造现场DX实务专业讲师培养课程的人员的解读研究室。工厂结构图、3D建筑仪表板、分章节实验 · 测验 · 团队对抗赛。"><meta name="ahnboat:skill" content="ai-lab-explainer-plain 1.6"><meta property="og:title" content="制造业 AX 研究室"><meta property="og:type" content="article"><meta property="og:url" content="https://adminmrobo.github.io/ax_for_ulsan_lab/manufacturing/index.zh.html"><meta property="og:image" content="https://adminmrobo.github.io/ax_for_ulsan_lab/manufacturing/assets/img/og/cover_index.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{
   --bg:#ffffff; --panel:#f6f8fa; --panel2:#eef2f6; --rule:#d5dbe2;
   --text:#16212b; --muted:#5b6874;
   --stain:#9b3fb5; --gfp:#13733a; --eye:#c9302c; --amber:#a35c00; --info:#1e55c8;
@@ -744,6 +744,7 @@ body.quick #guide .fold{display:block!important}
 @media (max-width:560px){.il-b{flex-basis:100%;font-size:14px}.il-c{width:26%}}
 @media (prefers-reduced-motion:reduce){.illus *{animation:none!important}}
 </style><!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
+
 <!-- lab-kg:head -->
 <meta name="citation_title" content="制造业 AX 研究室 —— AI应用制造现场DX实务专业讲师培养课程解读">
 <meta name="dc.title" content="制造业 AX 研究室 —— AI应用制造现场DX实务专业讲师培养课程解读">
@@ -1206,7 +1207,7 @@ function OEE(el){
   B.innerHTML='<div class="oe-tl"><div class="oe-bar" data-k="bar"></div><span data-k="clk"></span></div>'+
    '<div class="oe-ctl"><label>停机时间 <b data-v="down"></b><input type="range" min="0" max="150" step="5" data-c="down"></label><label>生产数量 <b data-v="count"></b><input type="range" min="500" max="1000" step="10" data-c="count"></label><label>不良 <b data-v="bad"></b><input type="range" min="0" max="90" data-c="bad"></label></div>'+
    '<div class="oe-g">'+['时间开动率','性能开动率','良品率','OEE'].map(function(t,i){return '<div class="oe-k'+(i===3?' oe-all':'')+'"><span>'+t+'</span><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="#e6edf3" stroke-width="3.5"/><circle data-g="'+i+'" cx="18" cy="18" r="15.9" fill="none" stroke-width="3.5" stroke-dasharray="0 100" transform="rotate(-90 18 18)"/></svg><b data-gv="'+i+'">–</b></div>';}).join('')+'</div>'+
-   '<div class="oe-cnt"><span>🔩 Produced <b data-k="made">0</b></span><span>✅ Good <b data-k="good">0</b></span><span>❌ Defective <b data-k="nb">0</b></span></div>';
+   '<div class="oe-cnt"><span>🔩 生产数 <b data-k="made">0</b></span><span>✅ 良品 <b data-k="good">0</b></span><span>❌ 不良 <b data-k="nb">0</b></span></div>';
   var P={down:C.down,count:C.count,bad:C.bad}, t;
   [].forEach.call(B.querySelectorAll('[data-c]'),function(i){i.value=P[i.dataset.c]; i.oninput=function(){P[i.dataset.c]=+i.value; reset();};});
   function stops(){var d=P.down; return [[C.plan*.3,C.plan*.3+d*.6],[C.plan*.72,C.plan*.72+d*.4]];}
@@ -1219,14 +1220,14 @@ function OEE(el){
     var A=t?run/t:0, Pf=run?made*C.ict/(run*60):0, Q=made?good/made:0; ring(0,A);ring(1,Pf);ring(2,Q);ring(3,A*Pf*Q);
     B.querySelector('[data-k=made]').textContent=made; B.querySelector('[data-k=good]').textContent=good; B.querySelector('[data-k=nb]').textContent=bad;
     var stop=stops().some(function(s){return t>=s[0]&&t<s[1];});
-    say(el,t>=C.plan?'Shift end — OEE = time '+(A*100).toFixed(1)+'% × performance '+(Pf*100).toFixed(1)+'% × quality '+(Q*100).toFixed(1)+'% = <b>'+(A*Pf*Q*100).toFixed(1)+'%</b>. Of the three, the lowest gauge is the first thing to fix.'+(Pf>1?' (If performance exceeds 100%, suspect the ideal cycle time or quantity input.)':''):(stop?'<b style="color:#c0392b">Machine stopped</b> — the time availability gauge drops.':'Running — ideal cycle '+C.ict+' s is used to measure performance.'));}
+    say(el,t>=C.plan?'班次结束 — OEE = 时间 '+(A*100).toFixed(1)+'% × performance '+(Pf*100).toFixed(1)+'% × quality '+(Q*100).toFixed(1)+'% = <b>'+(A*Pf*Q*100).toFixed(1)+'%</b>。三者中最低的表条是首先要改善的地方。'+(Pf>1?' （性能超过100%时，请怀疑标准节拍时间或数量输入有误。）':''):(stop?'<b style="color:#c0392b">设备停机中</b> — 时间开动率表条会下降。':'运行中 — 理想节拍 '+C.ict+'秒为基准计算性能。'));}
   runner(el,function(dt){t=Math.min(C.plan,t+dt*(C.speed||40)); draw(); return t>=C.plan;}, reset, {finish:function(){t=C.plan;draw();}});
 }
 
 /* ── 학습: 경계선이 반복마다 조금씩 움직인다 ── */
 function Train(el){
-  var C=JSON.parse(el.dataset.cfg), B=shell(el,'View learning process',C.title), D=C.pts;
-  B.innerHTML='<div class="tn-row"><svg class="tn-svg" viewBox="0 0 300 220"></svg><div class="tn-side"><div><span>Epoch</span><b data-k="ep">0</b></div><div><span>Loss (error)</span><b data-k="loss">–</b></div><div><span>Caught faults / all faults</span><b data-k="tp">–</b></div><div><span>False alarms</span><b data-k="fp">–</b></div><svg class="tn-loss" viewBox="0 0 120 50" preserveAspectRatio="none"><polyline data-k="lc" fill="none" stroke="#a35c00" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><small>Loss curve — lower means a better fit</small></div></div>';
+  var C=JSON.parse(el.dataset.cfg), B=shell(el,'查看学习过程',C.title), D=C.pts;
+  B.innerHTML='<div class="tn-row"><svg class="tn-svg" viewBox="0 0 300 220"></svg><div class="tn-side"><div><span>轮次</span><b data-k="ep">0</b></div><div><span>损失（错误程度）</span><b data-k="loss">–</b></div><div><span>捕获故障 / 全部故障</span><b data-k="tp">–</b></div><div><span>误报</span><b data-k="fp">–</b></div><svg class="tn-loss" viewBox="0 0 120 50" preserveAspectRatio="none"><polyline data-k="lc" fill="none" stroke="#a35c00" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><small>损失曲线 — 下降越多拟合越好</small></div></div>';
   var svg=B.querySelector('.tn-svg'), xr=C.xr, yr=C.yr, X=function(v){return 30+(v-xr[0])/(xr[1]-xr[0])*262;}, Y=function(v){return 200-(v-yr[0])/(yr[1]-yr[0])*190;};
   var mx=[0,0],sd=[0,0]; D.forEach(function(p){mx[0]+=p[0];mx[1]+=p[1];}); mx[0]/=D.length; mx[1]/=D.length; D.forEach(function(p){sd[0]+=Math.pow(p[0]-mx[0],2);sd[1]+=Math.pow(p[1]-mx[1],2);}); sd=sd.map(function(s){return Math.sqrt(s/D.length);});
   var npos=D.filter(function(p){return p[2];}).length, wpos=(D.length-npos)/Math.max(1,npos);
@@ -1245,7 +1246,7 @@ function Train(el){
     B.querySelector('[data-k=ep]').textContent=ep; B.querySelector('[data-k=loss]').textContent=hist.length?hist[hist.length-1].toFixed(3):'–';
     B.querySelector('[data-k=tp]').textContent=tp+' / '+npos; B.querySelector('[data-k=fp]').textContent=fp+'个';
     var m=Math.max.apply(null,hist.concat([1e-6])); B.querySelector('[data-k=lc]').setAttribute('points',hist.map(function(h,i){return (i/Math.max(1,(C.epochs||120)-1)*120).toFixed(1)+','+(48-h/m*44).toFixed(1);}).join(' '));
-    say(el,ep===0?'The initial boundary is placed arbitrarily. Press ▶ and the AI moves the line little by little to reduce the error (loss).':(ep>=(C.epochs||120)?'Training done — the area above the boundary (toward the red dots) is judged as “fault risk.” The purple dashed line is the human rule from the lesson (torque 45 · tool 220 min). Compare the two.':'Epoch '+ep+' — as the loss decreases, the line settles toward the red dots (faults).'));}
+    say(el,ep===0?'最初的分界线是随意放置的。按下 ▶ 后，AI 会朝着减少错误程度（损失）的方向一点点移动分界线。':(ep>=(C.epochs||120)?'学习结束 — 分界线上方（红点一侧）判定为“故障风险”。紫色虚线是教案中的人工规则（扭矩45 · 工具220分钟）。对比一下两者吧。':'Epoch '+ep+'轮 — 随着损失下降，分界线逐渐移向红点（故障）一侧。'));}
   var acc=0; runner(el,function(dt){acc+=dt*(C.speed||30); while(acc>=1&&ep<(C.epochs||120)){acc-=1;step();} draw(); return ep>=(C.epochs||120);}, reset, {finish:function(){while(ep<(C.epochs||120))step();draw();}});
 }
 
@@ -1278,14 +1279,14 @@ function Pareto(el){
   var svg=B.querySelector('svg'), mx=it[0][1], bw=260/n, cum=0, cp=it.map(function(x){cum+=x[1];return cum/tot;}), t;
   var cut=cp.findIndex(function(c){return c>=(C.cut||.8);});
   function reset(){t=0;draw();}
-  function draw(){var h='<line x1="30" y1="180" x2="300" y2="180" stroke="#9aa7b4"/><line x1="30" x2="300" y1="'+(180-.8*170)+'" y2="'+(180-.8*170)+'" stroke="#c0392b" stroke-dasharray="4 3"/><text x="300" y="'+(180-.8*170-3)+'" text-anchor="end" class="tr-tx" fill="#c0392b">Cumulative 80%</text>';
+  function draw(){var h='<line x1="30" y1="180" x2="300" y2="180" stroke="#9aa7b4"/><line x1="30" x2="300" y1="'+(180-.8*170)+'" y2="'+(180-.8*170)+'" stroke="#c0392b" stroke-dasharray="4 3"/><text x="300" y="'+(180-.8*170-3)+'" text-anchor="end" class="tr-tx" fill="#c0392b">累计80%</text>';
     var pts=[];
     it.forEach(function(x,i){var g=Math.max(0,Math.min(1,t-i)), bh=x[1]/mx*150*g, xx=34+i*bw;
       h+='<rect x="'+xx+'" y="'+(180-bh)+'" width="'+(bw-8)+'" height="'+bh+'" fill="'+(i<=cut?'#c0392b':'#9aa7b4')+'" rx="2"/><text x="'+(xx+(bw-8)/2)+'" y="194" text-anchor="middle" class="tr-tx">'+esc(x[0])+'</text>'+(g>.9?'<text x="'+(xx+(bw-8)/2)+'" y="'+(176-bh)+'" text-anchor="middle" class="tr-tx">'+x[1]+'</text>':'');
       if(g>=1)pts.push((xx+(bw-8)/2)+','+(180-cp[i]*170));});
     h+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="#1e55c8" stroke-width="2"/>'+pts.map(function(p){var q=p.split(',');return '<circle cx="'+q[0]+'" cy="'+q[1]+'" r="3" fill="#1e55c8"/>';}).join('');
     svg.innerHTML=h;
-    var shown=Math.min(n,Math.floor(t)); say(el,shown<n?'Building causes in order from the largest — the blue line is the cumulative ratio added from the front.':'Top <b>'+(cut+1)+' items</b> ('+it.slice(0,cut+1).map(function(x){return esc(x[0]);}).join(' · ')+') make up <b>'+Math.round(cp[cut]*100)+'%</b> of the total. Fixing these first reduces the most with the least effort.');}
+    var shown=Math.min(n,Math.floor(t)); say(el,shown<n?'正在按主要原因从大到小排列 — 蓝线是从前往后累加的累计比例。':'Top <b>'+(cut+1)+' items</b> ('+it.slice(0,cut+1).map(function(x){return esc(x[0]);}).join(' · ')+') make up <b>'+Math.round(cp[cut]*100)+'%</b>。从这里改善，同样的力气能减少最多。');}
   runner(el,function(dt){t+=dt*1.6; draw(); return t>=n+.5;}, reset, {finish:function(){t=n+1;draw();}});
 }
 /* ── 막대 비교: 탭마다 막대가 자라고 가장 큰 값이 표시된다 ── */
@@ -1303,11 +1304,11 @@ function Bars(el){
 
 /* ── 투자 회수 계산기 ── */
 function ROI(el){
-  var C=JSON.parse(el.dataset.cfg), B=shell(el,'Investment payback calculator',C.title);
+  var C=JSON.parse(el.dataset.cfg), B=shell(el,'投资回收计算器',C.title);
   el.querySelector('.fx-ctl').style.display='none';
   B.innerHTML='<div class="roi-in">'+C.inputs.map(function(x){return '<label>'+esc(x[1])+' <b data-v="'+x[0]+'"></b><input type="range" data-c="'+x[0]+'" min="'+x[3]+'" max="'+x[4]+'" step="'+x[5]+'" value="'+x[2]+'"></label>';}).join('')+'</div>'+
-   '<div class="ls-kpi"><div><span>Time saved per month</span><b data-k="h">–</b></div><div><span>Monthly savings</span><b data-k="won">–</b></div><div><span>Monthly net effect (after operating cost)</span><b data-k="net">–</b></div><div><span>Initial cost payback</span><b data-k="pb">–</b></div></div>'+
-   '<svg class="roi-svg" viewBox="0 0 300 90" preserveAspectRatio="none"><line x1="0" x2="300" y1="45" y2="45" stroke="#9aa7b4"/><polyline data-k="cum" fill="none" stroke="#1f8a4c" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><small class="roi-cap">Green line: cumulative net effect (12 months). The month where it rises above the gray center line is the payback point.</small>';
+   '<div class="ls-kpi"><div><span>每月减少的时间</span><b data-k="h">–</b></div><div><span>每月节省金额</span><b data-k="won">–</b></div><div><span>每月净效果（扣除运营费）</span><b data-k="net">–</b></div><div><span>初始成本回收期</span><b data-k="pb">–</b></div></div>'+
+   '<svg class="roi-svg" viewBox="0 0 300 90" preserveAspectRatio="none"><line x1="0" x2="300" y1="45" y2="45" stroke="#9aa7b4"/><polyline data-k="cum" fill="none" stroke="#1f8a4c" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><small class="roi-cap">绿线：12个月的累计净效果。越过中间灰线的月份即为回收时点。</small>';
   var P={}; C.inputs.forEach(function(x){P[x[0]]=x[2];});
   function draw(){ C.inputs.forEach(function(x){B.querySelector('[data-v='+x[0]+']').textContent=fmt(P[x[0]])+x[6];});
     var h=P.hours*P.save/100, won=h*P.wage, net=won-P.run, pb=net>0?P.init/net:Infinity;
@@ -1315,7 +1316,7 @@ function ROI(el){
     B.querySelector('[data-k=net]').textContent=fmt(net/10000,1)+' KRW'; B.querySelector('[data-k=pb]').textContent=isFinite(pb)?fmt(pb,1)+' months':'Not recovered';
     var pts=[],mn=-P.init,mxv=Math.max(net*12-P.init,1); for(var m=0;m<=12;m++){var v=net*m-P.init; pts.push((m/12*300).toFixed(1)+','+(45-v/Math.max(Math.abs(mn),Math.abs(mxv))*40).toFixed(1));}
     B.querySelector('[data-k=cum]').setAttribute('points',pts.join(' '));
-    say(el,isFinite(pb)?'Under these conditions, the initial cost is recovered in <b>'+fmt(pb,1)+' months</b>. Replace the reduction rate with the value measured in your pilot.':'Operating cost exceeds savings, so it is not recovered. Change the target task to something more repetitive, or reduce operating cost.');}
+    say(el,isFinite(pb)?'在此条件下，<b>'+fmt(pb,1)+'个月</b>可回收初始成本。请将节省率替换为试点中测得的值。':'运营费高于节省额，无法回收。请把对象业务改为更重复性的工作，或降低运营费。');}
   [].forEach.call(B.querySelectorAll('[data-c]'),function(i){i.oninput=function(){P[i.dataset.c]=+i.value; draw();};});
   draw();
 }
